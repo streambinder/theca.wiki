@@ -1,4 +1,4 @@
-1. [About](About.md)
-2. [Installation](Installation.md)
-3. [Infrastructure](Infrastructure.md)
+1. [About](About)
+2. [Installation](Installation)
+3. [Infrastructure](Infrastructure)
 4. [Solbump](Solbump)
