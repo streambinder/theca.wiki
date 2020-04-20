@@ -1,6 +1,6 @@
 # Solbump
 
-Solbump is a tool to automatically upgrade `eopkg` YAML-formatted source files to latest releases. Hence, the naming similarity with `solbuild` , the tool made from Solus project core team to build `eopkg` packages.
+Solbump is a tool to automatically upgrade `eopkg` YAML-formatted source files to latest releases. Hence, the naming similarity with `solbuild`, the tool made from Solus Project core team to build `eopkg` packages.
 
 Based on the amount of defined (and pluggable) providers, it tries to recognize the format of the tarballs or archives defined as source files from the YAML file and find a matching provider. Then it's able to query for a more updated release and, if so, it fetches the asset, calculates the hashsum and update the original `package.yml` coherently.
 
@@ -32,7 +32,7 @@ solbump package1.yml package2/package.yml
 
 ### Package manager
 
-Installation from repositories is only available for Solus-Project users which have enabled [`ashtray`](./) repository:
+Installation from repositories is only available for Solus Project users which have enabled [`ashtray`](./) repository:
 
 ```bash
 eopkg it -y solbump
