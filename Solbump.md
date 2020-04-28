@@ -32,7 +32,7 @@ solbump package1.yml package2/package.yml
 
 ### Package manager
 
-Installation from repositories is only available for Solus Project users which have enabled [`ashtray`](./) repository:
+Installation from repositories is only available for Solus Project users which have enabled `ashtray` repository:
 
 ```bash
 eopkg it -y solbump
