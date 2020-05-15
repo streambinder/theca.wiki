@@ -51,7 +51,7 @@ These two issues led to the additional headache of configuring a custom web serv
 
 if (strlen($_SERVER['REQUEST_URI']) == 0
         || strcmp($_SERVER['REQUEST_URI'], '/') == 0) {
-    header("location: https://doc.davidepucci.it/p/ashtray");
+    header("location: https://davidepucci.it/doc/ashtray");
     return;
 }
 
