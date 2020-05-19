@@ -17,3 +17,4 @@ eopkg add-repo Ashtray "${tag}/eopkg-index.xml.xz
 
 ```bash
 eopkg add-repo Unstable https://unstable.solus.davidepucci.it/eopkg-index.xml.xz
+```
