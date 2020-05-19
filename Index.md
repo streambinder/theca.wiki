@@ -1,6 +1,7 @@
 | Name | Summary | Version |
  | ---- | ------- | :-----: |
 | appstream | Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.12.10` |
+| arc-theme | Arc GTK Theme | `20200513` |
 | at-libxfce4util | Xfce4 utility library | `4.15.0` |
 | avfs | AVFS enables all programs to access archived, compressed, or remote files transparently. | `1.1.1` |
 | awesomewm | Awesome window manager | `4.3` |
@@ -94,7 +95,7 @@
 | iceauth | ICE authority file utility | `1.0.8` |
 | imwheel | A tool for tweaking mouse wheel behavior | `1.0.0_pre12` |
 | libfm-extra | A glib/gio-based lib used to develop file managers | `1.3.1` |
-| libfm-qt | Core library of PCManFM-Qt (Qt binding for libfm) | `0.15.0` |
+| libfm-qt | Core library of PCManFM-Qt (Qt binding for libfm) | `0.15.1` |
 | libgsignon-glib | gSSO client library | `2.4.1` |
 | libhandy | A library full of GTK+ widgets for mobile phones | `0.0.13` |
 | liblightdm-qt5 | LightDM Qt client library. | `1.30.0` |
@@ -158,7 +159,7 @@
 | pantheon-videos | Pantheon video player app | `2.7.1` |
 | pantheon-wallpapers | Pantheon wallpapers | `5.5.0` |
 | paperboy | IMAP email checker and GTK notifier | `4` |
-| pcmanfm-qt | File manager and desktop icon manager (Qt port of PCManFM and libfm) | `0.15.0` |
+| pcmanfm-qt | File manager and desktop icon manager (Qt port of PCManFM and libfm) | `0.15.1` |
 | pdfarranger | Small application to merge or split pdf documents and rotate, crop and rearrange their pages using an interactive and intuitive graphical interface | `1.5.2` |
 | perl-config-tiny | Read/Write .ini style files with as little code as possible. | `2.24` |
 | pocillo-gtk-theme | Material Design GTK Theme | `0.6` |
