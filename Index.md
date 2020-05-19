@@ -160,12 +160,12 @@
 | `pantheon-wallpapers` | Pantheon wallpapers | `5.5.0` |
 | `paperboy` | IMAP email checker and GTK notifier | `4` |
 | `pcmanfm-qt` | File manager and desktop icon manager (Qt port of PCManFM and libfm) | `0.15.1` |
-| `pdfarranger` | Small application to merge or split pdf documents and rotate, crop and rearrange their pages using an interactive and intuitive graphical interface | `1.5.2` |
+| `pdfarranger` | Small application to merge or split pdf documents and rotate, crop and rearrange their pages using an interactive and intuitive graphical interface | `1.5.3` |
 | `perl-config-tiny` | Read/Write .ini style files with as little code as possible. | `2.24` |
 | `pocillo-gtk-theme` | Material Design GTK Theme | `0.6` |
 | `proxychains-ng` | A preloader which hooks calls to sockets in dynamically linked programs and redirects it through one or more socks/http proxies | `4.14` |
 | `python-pam` | Python PAM module | `1.8.4` |
-| `python-pikepdf` | A Python library for reading and writing PDF, powered by qpdf | `1.12.0` |
+| `python-pikepdf` | A Python library for reading and writing PDF, powered by qpdf | `1.13.0` |
 | `python-setuptools-scm-git-archive` | setuptools_scm plugin for git archives | `1.1` |
 | `python-tinycss` | CSS parser for Python | `0.4` |
 | `qt5-xcb-private-headers` | Private headers for Qt5 Xcb | `5.13.2` |
