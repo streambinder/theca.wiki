@@ -1,6 +1,6 @@
 | Name | Summary | Version |
  | ---- | ------- | :-----: |
-| `appstream` | Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.12.10` |
+| `appstream` | Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.12.11` |
 | `arc-theme` | Arc GTK Theme | `20200513` |
 | `at-libxfce4util` | Xfce4 utility library | `4.15.0` |
 | `avfs` | AVFS enables all programs to access archived, compressed, or remote files transparently. | `1.1.1` |
@@ -144,7 +144,7 @@
 | `pantheon-dpms-helper` | DPMS settings found in org.pantheon.dpms | `1.0` |
 | `pantheon-files` | The simple, powerful, and sexy file manager from elementary | `4.4.2` |
 | `pantheon-greeter` | LightDM Greeter for Pantheon | `5.0.3` |
-| `pantheon-icons` | Named, vector icons for elementary OS | `5.3.0` |
+| `pantheon-icons` | Named, vector icons for elementary OS | `5.3.1` |
 | `pantheon-music` | Pantheon music app | `5.0.5` |
 | `pantheon-onboarding` | Pantheon onboarding app | `1.2.0` |
 | `pantheon-photos` | Pantheon photos app | `2.7.0` |
@@ -179,13 +179,13 @@
 | `spotitube` | Shell application to incrementally download from Spotify into local folder | `27` |
 | `startdde` | Starter of deepin desktop environment | `5.3.0.1` |
 | `stemmer` | Snowball stemming algorithms, development kit | `2.0.0` |
-| `subnetcalc` | IP address calculator | `2.4.15` |
+| `subnetcalc` | IP address calculator | `2.4.16` |
 | `switchboard` | Pantheon extensible System Settings app designed | `2.3.9` |
 | `switchboard-plug-a11y` | Switchboard Universal Access plug | `2.2.0` |
 | `switchboard-plug-about` | Switchboard about plug | `2.6.2` |
 | `switchboard-plug-applications` | Switchboard applications plug | `2.1.7` |
 | `switchboard-plug-bluetooth` | Switchboard bluetooth plug | `2.3.1` |
-| `switchboard-plug-datetime` | Switchboard date and time plug | `2.1.7` |
+| `switchboard-plug-datetime` | Switchboard date and time plug | `2.1.8` |
 | `switchboard-plug-display` | Switchboard display plug | `2.2.1` |
 | `switchboard-plug-keyboard` | Switchboard keyboard plug | `2.3.6` |
 | `switchboard-plug-locale` | Switchboard locale plug | `2.5.1` |
@@ -195,7 +195,7 @@
 | `switchboard-plug-onlineaccounts` | Switchboard online accounts plug | `2.0.1` |
 | `switchboard-plug-pantheon-shell` | Switchboard desktop plug | `2.8.4` |
 | `switchboard-plug-parental-controls` | Switchboard parental controls plug | `3.0.0` |
-| `switchboard-plug-power` | Switchboard power plug | `2.4.1` |
+| `switchboard-plug-power` | Switchboard power plug | `2.4.2` |
 | `switchboard-plug-printers` | Switchboard printers plug | `2.1.8` |
 | `switchboard-plug-security-privacy` | Switchboard security and privacy plug | `2.2.3` |
 | `switchboard-plug-sharing` | Switchboard sharing plug | `2.1.4` |
@@ -206,12 +206,12 @@
 | `treefrog-framework` | High-speed C++ MVC Framework for Web Application | `1.28.0` |
 | `udisks2-qt5` | UDisks2 Library with Qt5 | `5.0.3` |
 | `variety-slideshow` | A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
-| `vscodium` | Visual Studio Code without MS branding, telemetry and licensing | `1.45.0` |
+| `vscodium` | Visual Studio Code without MS branding, telemetry and licensing | `1.45.1` |
 | `webpin` | A simple app to pin websites on the desktop | `1.0.4` |
 | `wingpanel` | Stylish top panel that holds indicators and spawns the application launcher | `2.3.1` |
 | `wingpanel-indicator-a11y` | Wingpanel universal access indicator | `1` |
 | `wingpanel-indicator-bluetooth` | Wingpanel bluetooth indicator | `2.1.5` |
-| `wingpanel-indicator-datetime` | Wingpanel date and time indicator | `2.2.2` |
+| `wingpanel-indicator-datetime` | Wingpanel date and time indicator | `2.2.3` |
 | `wingpanel-indicator-keyboard` | Wingpanel keyboard indicator | `2.2.1` |
 | `wingpanel-indicator-network` | Wingpanel network indicator | `2.2.3` |
 | `wingpanel-indicator-nightlight` | Wingpanel nightlight indicator | `2.0.3` |
