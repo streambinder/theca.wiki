@@ -1,4 +1,6 @@
-| Name | Summary | Version |
+ # Index
+
+ | Name | Summary | Version |
  | ---- | ------- | :-----: |
 | `appstream` | Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.12.11` |
 | `arc-theme` | Arc GTK Theme | `20200513` |
