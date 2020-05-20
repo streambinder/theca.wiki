@@ -1,4 +1,4 @@
- # Index
+# Index
 
  | Name | Summary | Version |
  | ---- | ------- | :-----: |
