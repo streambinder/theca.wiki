@@ -73,7 +73,7 @@
 | `deepin-wallpapers` | Deepin Wallpapers | `1.6.14` |
 | `deepin-wm` | Deepin Window Manager | `1.9.38` |
 | `deepin-wm-switcher` | Deepin window manager monitoring and auto-switching service. | `1.1.9` |
-| `disomaster` | Library to manipulate DISC burning. | `5.0.0` |
+| `disomaster` | Library to manipulate DISC burning. | `5.0.1` |
 | `dtkcore` | Deepin Tool Kit (Dtk) is the base devlopment tool of all C++/Qt Developer work on Deepin. | `5.2.0` |
 | `dtkgui` | Deepin Toolkit, gui module for DDE look and feel | `5.2.0` |
 | `dtkwidget` | Base development tool of all C++/Qt Developer work on Deepin. | `5.2.0` |
