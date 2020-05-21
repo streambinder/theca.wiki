@@ -39,12 +39,11 @@ uri = "https://mirrors.rit.edu/solus/packages/shannon/eopkg-index.xml.xz"
 
 The whole repository is hosted on GitHub: the packages templates and build instructions in the Git repository itself, while the built `eopkg` files and the indexes are kept in dedicated repository releases.
 
-Sticking to a GitHub release only had few issues, though:
+Furtermore, iin order to deal with the growth of the packages supported by the repository and be able to test them in a simpler and more flawless way, an unstable variant of the repository has been introduced.
 
-1. the repository URL was way too long and complicated to be easily remembered;
-2. `eopkg` repository management does not support repository URL redirections: this means `github.com/.../releases/latest` could not be used as repository URL and that the only way to offer the repository without additional headaches was to create a single fixed release, which would have been filled with any package updates everytime it was needed.
+From the hosting point of view, nothing really changes: instead of a single release, the projects relies on two different ones, each for a different variant of the repository.
 
-These two issues led to the additional headache of configuring a custom web server which translates the requests made to `https://solus.davidepucci.it` to the latest GitHub repository release, by rewriting the request `Location` header. This gets done with this little PHP snippet:
+To proxy requests from `davidepucci.it` subdomain to the corresponding GitHub release, the following PHP engine is used:
 
 ```php
 <?php
@@ -79,79 +78,3 @@ RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^.*$ /index.php [L,QSA]
 ```
 
-### Supporting both stable and unstable versions
-
-In order to deal with the growth of the packages supported by the repository and be able to test them in a simpler and more flawless way, an unstable variant of the repository has been introduced.
-
-From the hosting point of view, nothing really changes: what was being done for the stable repository before, has been assigned to the unstable instead, which will be always pointing to the latest release. On the other hand, the stable version shifted down to point to the latest release which is not a `prerelease` or a `draft` release.
-
-To do this, the PHP engine has been extended a bit (adding support for a very bare cache system, to reduce the amount of queries made against GitHub):
-
-```php
-<?php
-
-const CACHE = '/tmp/.ashtray.cache';
-const PROJECT = 'streambinder/ashtray';
-const RELEASE = 'https://github.com/'.PROJECT.'/releases/download/';
-const FALLBACK = 'https://davidepucci.it/doc/ashtray';
-const DOM_STABLE = 'solus.davidepucci.it';
-const DOM_UNSTABLE = 'unstable.solus.davidepucci.it';
-
-function do_redirect($variants) {
-    $tag = $variants['stable'];
-    if (strcmp($_SERVER['SERVER_NAME'], DOM_UNSTABLE) == 0) {
-        print('unstable');
-        $tag = $variants['unstable'];
-    }
-    header('location: '.RELEASE.$tag.$_SERVER['REQUEST_URI']);
-}
-
-if (strlen($_SERVER['REQUEST_URI']) == 0
-        || strcmp($_SERVER['REQUEST_URI'], '/') == 0) {
-    header('location: '.FALLBACK);
-    return;
-}
-
-$timestamp = (new DateTime())->getTimestamp();
-$variants = array(
-    'stable' => null,
-    'unstable' => null,
-    'timestamp' => 0,
-);
-
-try {
-    $cache = @file_get_contents(CACHE);
-    if ($cache !== false) {
-        $variants = unserialize($cache);
-    }
-} catch (Exception $e) {}
-
-if ($timestamp - $variants['timestamp'] < 60) {
-    return do_redirect($variants);
-}
-
-$variants['timestamp'] = $timestamp;
-$context = stream_context_create(array("http" => array(
-    "header" => "User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/50.0.2661.102 Safari/537.36"
-)));
-$releases = file_get_contents('https://api.github.com/repos/'.PROJECT.'/releases', false, $context);
-$json = json_decode($releases, true);
-foreach ($json as $release) {
-    if ($variants['unstable'] == null) {
-        $variants['unstable'] = $release['tag_name'];
-    }
-    if ($variants['stable'] == null && !($release['prerelease'] || $release['draft'])) {
-        $variants['stable'] = $release['tag_name'];
-    }
-    if ($variants['stable'] != null) {
-        break;
-    }
-}
-
-$fp = fopen(CACHE, 'w+');
-fwrite($fp, serialize($variants));
-fclose($fp);
-return do_redirect($variants);
-
-?>
-```
