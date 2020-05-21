@@ -46,7 +46,7 @@
 | `deepin-gettext-tools` | Deepin Gettext Tools | `1.0.8` |
 | `deepin-go-dbus-factory` | GO DBus factory for Deepin | `1.6.4` |
 | `deepin-go-gir-generator` | Static golang bindings for GObject. | `2.0.2` |
-| `deepin-go-lib` | A library containing many useful go routines for things such as glib, gettext, archive, graphic, etc. | `5.0.0` |
+| `deepin-go-lib` | A library containing many useful go routines for things such as glib, gettext, archive, graphic, etc. | `5.4.5` |
 | `deepin-gtk-theme` | Deepin GTK Theme. | `17.10.11` |
 | `deepin-kwin` | Deepin Kwin | `5.0.14.1` |
 | `deepin-launcher` | Launcher for the Deepin Desktop Environment. | `5.2.0.0` |
