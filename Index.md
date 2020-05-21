@@ -63,7 +63,7 @@
 | `deepin-qt5dxcb-plugin` | Qt platform plugins for DDE | `5.0.1` |
 | `deepin-qt5integration` | Qt platform theme integration plugins for DDE | `5.1.0.1` |
 | `deepin-screen-recorder` | Default screen recorder application for Deepin. | `5.8.0` |
-| `deepin-screensaver` | Deepin Screensaver | `5.0.0` |
+| `deepin-screensaver` | Deepin Screensaver | `5.0.3` |
 | `deepin-session-ui` | Deepin desktop-environment - Session UI module | `5.1.0.5` |
 | `deepin-shortcut-viewer` | Deepin Shortcut Viewer | `5.0.2` |
 | `deepin-sound-theme` | The freedesktop sound theme for Deepin. | `15.10.6` |
