@@ -28,15 +28,13 @@
 | `crond` | crond (Dillon's lightweight cron daemon) | `4.5` |
 | `deepin-anything` | Something like everything, but nothing is really like anything... | `5.0.1` |
 | `deepin-api` | Go-lang bindings for deepin-daemon | `5.0.0` |
-| `deepin-calculator` | An easy to use calculator for ordinary users. | `5.5.9` |
+| `deepin-calculator` | An easy to use calculator for ordinary users. | `5.5.10` |
 | `deepin-clutter` | Deepin fork of clutter. | `1.26.2` |
 | `deepin-clutter-gtk` | Clutter GTK+ API, build for Deepin | `1.8.4` |
 | `deepin-cogl` | An object oriented GL/GLES Abstraction/Utility Layer for Deepin | `1.22.5` |
 | `deepin-control-center` | Control panel of the Deepin Desktop Environment. | `5.1.0.12` |
 | `deepin-daemon` | Daemon handling the DDE session settings | `5.0.0` |
 | `deepin-dbus-factory` | GO DBus factory for Deepin | `3.1.17` |
-| `deepin-dbus-generator` | Convert dbus interfaces to go-lang or qml wrapper code. | `5.0.0` |
-| `deepin-dbus-generator` | Convert dbus interfaces to go-lang or qml wrapper code. | `5.0.0` |
 | `deepin-default-settings` | Deepin default settings | `2020.04.18` |
 | `deepin-desktop-base` | Base component for Deepin. | `2020.04.12.2` |
 | `deepin-desktop-schemas` | GSettings Deepin desktop-wide schemas | `5.5.0.0` |
@@ -60,7 +58,7 @@
 | `deepin-picker` | Simplest color picker. | `5.0.6` |
 | `deepin-polkit-agent` | Deepin Polkit Agent | `5.1.0` |
 | `deepin-qt-dbus-factory` | Automatically storing of automatically generated Qt DBus code used by Deepin. | `5.1.0.1` |
-| `deepin-qt5dxcb-plugin` | Qt platform plugins for DDE | `5.0.1` |
+| `deepin-qt5dxcb-plugin` | Qt platform plugins for DDE | `5.0.11` |
 | `deepin-qt5integration` | Qt platform theme integration plugins for DDE | `5.1.0.1` |
 | `deepin-screen-recorder` | Default screen recorder application for Deepin. | `5.8.0` |
 | `deepin-screensaver` | Deepin Screensaver | `5.0.3` |
@@ -205,7 +203,7 @@
 | `switchboard-plug-useraccounts` | Switchboard user accounts plug | `2.3.1` |
 | `thunar` | Thunar File Manager | `1.8.14` |
 | `timeshift` | System restore tool for Linux. | `20.03` |
-| `treefrog-framework` | High-speed C++ MVC Framework for Web Application | `1.28.0` |
+| `treefrog-framework` | High-speed C++ MVC Framework for Web Application | `1.29.0` |
 | `udisks2-qt5` | UDisks2 Library with Qt5 | `5.0.3` |
 | `variety-slideshow` | A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
 | `vscodium` | Visual Studio Code without MS branding, telemetry and licensing | `1.45.1` |
