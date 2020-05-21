@@ -38,7 +38,7 @@
 | `deepin-dbus-generator` | Convert dbus interfaces to go-lang or qml wrapper code. | `5.0.0` |
 | `deepin-dbus-generator` | Convert dbus interfaces to go-lang or qml wrapper code. | `5.0.0` |
 | `deepin-default-settings` | Deepin default settings | `2020.04.18` |
-| `deepin-desktop-base` | Base component for Deepin. | `2019.06.14` |
+| `deepin-desktop-base` | Base component for Deepin. | `2020.04.12.2` |
 | `deepin-desktop-schemas` | GSettings Deepin desktop-wide schemas | `5.5.0.0` |
 | `deepin-dock` | Deepin Dock is the dock of Deepin Desktop Environment. | `5.1.0.9` |
 | `deepin-editor` | Deepin Editor. | `5.6.7` |
