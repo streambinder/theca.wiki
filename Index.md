@@ -54,15 +54,14 @@
 | `deepin-music` | Music player for the Deepin DE | `6.0.1.8` |
 | `deepin-mutter` | Base window manager for Deepin, fork of Gnome Mutter | `3.20.38` |
 | `deepin-network-utils` | Deepin network utilities | `5.1.0.0` |
-| `deepin-notifications` | An implementation of Gnome Desktop Notifications Specification | `3.3.4` |
 | `deepin-picker` | Simplest color picker. | `5.0.6` |
 | `deepin-polkit-agent` | Deepin Polkit Agent | `5.1.0` |
 | `deepin-qt-dbus-factory` | Automatically storing of automatically generated Qt DBus code used by Deepin. | `5.1.0.1` |
 | `deepin-qt5dxcb-plugin` | Qt platform plugins for DDE | `5.0.11` |
 | `deepin-qt5integration` | Qt platform theme integration plugins for DDE | `5.1.0.1` |
-| `deepin-screen-recorder` | Default screen recorder application for Deepin. | `5.8.0` |
+| `deepin-screen-recorder` | Default screen recorder application for Deepin. | `5.8.0.11` |
 | `deepin-screensaver` | Deepin Screensaver | `5.0.3` |
-| `deepin-session-ui` | Deepin desktop-environment - Session UI module | `5.1.0.5` |
+| `deepin-session-ui` | Deepin desktop-environment - Session UI module | `5.1.0.7` |
 | `deepin-shortcut-viewer` | Deepin Shortcut Viewer | `5.0.2` |
 | `deepin-sound-theme` | The freedesktop sound theme for Deepin. | `15.10.6` |
 | `deepin-system-monitor` | A more user-friendly system monitor. | `5.6.2` |
