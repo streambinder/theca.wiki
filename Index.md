@@ -32,7 +32,7 @@
 | `deepin-clutter` | Deepin fork of clutter. | `1.26.2` |
 | `deepin-clutter-gtk` | Clutter GTK+ API, build for Deepin | `1.8.4` |
 | `deepin-cogl` | An object oriented GL/GLES Abstraction/Utility Layer for Deepin | `1.22.5` |
-| `deepin-control-center` | Control panel of the Deepin Desktop Environment. | `5.1.0101.0` |
+| `deepin-control-center` | Control panel of the Deepin Desktop Environment. | `5.1.0.12` |
 | `deepin-daemon` | Daemon handling the DDE session settings | `5.0.0` |
 | `deepin-dbus-factory` | GO DBus factory for Deepin | `3.1.17` |
 | `deepin-default-settings` | Deepin default settings | `2020.04.18` |
