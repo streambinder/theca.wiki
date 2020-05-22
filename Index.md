@@ -39,7 +39,7 @@
 | `deepin-desktop-base` | Base component for Deepin. | `2020.04.12.2` |
 | `deepin-desktop-schemas` | GSettings Deepin desktop-wide schemas | `5.5.0.0` |
 | `deepin-dock` | Deepin Dock is the dock of Deepin Desktop Environment. | `5.1.0.9` |
-| `deepin-editor` | Deepin Editor. | `5.6.7` |
+| `deepin-editor` | Deepin Editor. | `5.6.9` |
 | `deepin-file-manager` | ['Deepin File Manager is a file management tool developed for Deepin'] | `5.1.1.25` |
 | `deepin-gettext-tools` | Deepin Gettext Tools | `1.0.8` |
 | `deepin-go-dbus-factory` | GO DBus factory for Deepin | `1.6.4` |
