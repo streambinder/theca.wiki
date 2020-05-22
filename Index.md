@@ -27,7 +27,7 @@
 | `contractor` | A desktop-wide extension service | `0.3.4` |
 | `crond` | crond (Dillon's lightweight cron daemon) | `4.5` |
 | `deepin-anything` | Something like everything, but nothing is really like anything... | `5.0.1` |
-| `deepin-api` | Go-lang bindings for deepin-daemon | `5.0.0` |
+| `deepin-api` | Go-lang bindings for deepin-daemon | `5.1.11.1` |
 | `deepin-calculator` | An easy to use calculator for ordinary users. | `5.5.10` |
 | `deepin-clutter` | Deepin fork of clutter. | `1.26.2` |
 | `deepin-clutter-gtk` | Clutter GTK+ API, build for Deepin | `1.8.4` |
