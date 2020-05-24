@@ -5,12 +5,10 @@
 | `appstream` | Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.12.11` |
 | `arc-theme` | Arc GTK Theme | `20200513` |
 | `at-libxfce4util` | Xfce4 utility library | `4.15.0` |
-| `avfs` | AVFS enables all programs to access archived, compressed, or remote files transparently. | `1.1.2` |
 | `awesomewm` | Awesome window manager | `4.3` |
 | `bcc` | Tools for BPF-based Linux IO analysis, networking, monitoring, and more | `0.14.0` |
 | `binwalk` | Firmware Analysis Tool | `2.2.0` |
 | `blackbox` | An X11 Window manager | `0.70.1` |
-| `blur-effect` | Offscreen image blurring tool | `1.1.3` |
 | `cerbere` | A simple service to ensure uptime of essential processes | `2.5.1` |
 | `cinnamon` | A Linux desktop featuring a traditional layout, built from modern technology and introducing brand new innovative features | `4.6.0` |
 | `cinnamon-applet-qredshift` | Redshift applet for Linux Cinnamon | `20190829` |
@@ -26,55 +24,6 @@
 | `conky-manager2` | Conky Manager 2 - a newer conky config manager | `2.7` |
 | `contractor` | A desktop-wide extension service | `0.3.4` |
 | `crond` | crond (Dillon's lightweight cron daemon) | `4.5` |
-| `deepin-anything` | Something like everything, but nothing is really like anything... | `5.0.1` |
-| `deepin-api` | Go-lang bindings for deepin-daemon | `5.1.11.1` |
-| `deepin-calculator` | An easy to use calculator for ordinary users. | `5.5.10` |
-| `deepin-clutter` | Deepin fork of clutter. | `1.26.2` |
-| `deepin-clutter-gtk` | Clutter GTK+ API, build for Deepin | `1.8.4` |
-| `deepin-cogl` | An object oriented GL/GLES Abstraction/Utility Layer for Deepin | `1.22.5` |
-| `deepin-control-center` | Control panel of the Deepin Desktop Environment. | `5.1.0.12` |
-| `deepin-daemon` | Daemon handling the DDE session settings | `5.10.0.10` |
-| `deepin-dbus-factory` | GO DBus factory for Deepin | `3.1.17` |
-| `deepin-default-settings` | Deepin default settings | `2020.04.18` |
-| `deepin-desktop-base` | Base component for Deepin. | `2020.04.12.2` |
-| `deepin-desktop-schemas` | GSettings Deepin desktop-wide schemas | `5.5.0.0` |
-| `deepin-dock` | Deepin Dock is the dock of Deepin Desktop Environment. | `5.1.0.9` |
-| `deepin-editor` | Deepin Editor. | `5.6.9` |
-| `deepin-file-manager` | ['Deepin File Manager is a file management tool developed for Deepin'] | `5.1.1.25` |
-| `deepin-gettext-tools` | Deepin Gettext Tools | `1.0.8` |
-| `deepin-go-dbus-factory` | GO DBus factory for Deepin | `1.6.4` |
-| `deepin-go-gir-generator` | Static golang bindings for GObject. | `2.0.2` |
-| `deepin-go-lib` | A library containing many useful go routines for things such as glib, gettext, archive, graphic, etc. | `5.4.5` |
-| `deepin-gtk-theme` | Deepin GTK Theme. | `17.10.11` |
-| `deepin-kwin` | Deepin Kwin | `5.0.14.1` |
-| `deepin-launcher` | Launcher for the Deepin Desktop Environment. | `5.2.0.0` |
-| `deepin-menu` | Deepin Menu is the unified menu service for Deepin Desktop Environment. | `5.0.1` |
-| `deepin-metacity` | 2D window manager for Deepin | `3.22.24` |
-| `deepin-movie` | Deepin Movie Player. | `5.7.6.29` |
-| `deepin-music` | Music player for the Deepin DE | `6.0.1.8` |
-| `deepin-mutter` | Base window manager for Deepin, fork of Gnome Mutter | `3.20.38` |
-| `deepin-network-utils` | Deepin network utilities | `5.1.0.0` |
-| `deepin-picker` | Simplest color picker. | `5.0.6` |
-| `deepin-polkit-agent` | Deepin Polkit Agent | `5.1.0` |
-| `deepin-qt-dbus-factory` | Automatically storing of automatically generated Qt DBus code used by Deepin. | `5.1.0.1` |
-| `deepin-qt5dxcb-plugin` | Qt platform plugins for DDE | `5.0.11` |
-| `deepin-qt5integration` | Qt platform theme integration plugins for DDE | `5.1.0.1` |
-| `deepin-screen-recorder` | Default screen recorder application for Deepin. | `5.8.0.11` |
-| `deepin-screensaver` | Deepin Screensaver | `5.0.3` |
-| `deepin-session-ui` | Deepin desktop-environment - Session UI module | `5.1.0.7` |
-| `deepin-shortcut-viewer` | Deepin Shortcut Viewer | `5.0.2` |
-| `deepin-sound-theme` | The freedesktop sound theme for Deepin. | `15.10.6` |
-| `deepin-system-monitor` | A more user-friendly system monitor. | `5.6.2` |
-| `deepin-terminal` | This is default terminal emulation application for Deepin. | `5.0.4.1` |
-| `deepin-turbo` | deepin-trubo is a deepin project that derives from Applauncherd. | `0.0.3` |
-| `deepin-wallpapers` | Deepin Wallpapers | `1.6.14` |
-| `deepin-wm` | Deepin Window Manager | `1.9.38` |
-| `deepin-wm-switcher` | Deepin window manager monitoring and auto-switching service. | `1.1.9` |
-| `disomaster` | Library to manipulate DISC burning. | `5.0.1` |
-| `dtkcore` | Deepin Tool Kit (Dtk) is the base devlopment tool of all C++/Qt Developer work on Deepin. | `5.2.0` |
-| `dtkgui` | Deepin Toolkit, gui module for DDE look and feel | `5.2.0` |
-| `dtkwidget` | Base development tool of all C++/Qt Developer work on Deepin. | `5.2.0` |
-| `dtkwm` | Deepin Tool Kit Wm. | `2.0.12` |
 | `dwm` | dwm is a dynamic window manager for X | `6.2` |
 | `exo` | Application library for the Xfce desktop environment | `0.12.11` |
 | `figlet` | FIGlet - display large characters made up of ordinary screen characters | `2.2.5` |
@@ -83,23 +32,18 @@
 | `font-roboto-mono-ttf` | Google's signature family of fonts | `20200115` |
 | `gala` | Pantheon window and compositing manager | `3.3.2` |
 | `garcon` | Xfce freedesktop.org compliant menu library | `0.7.0` |
-| `geoip` | Enables the user to find geographical and network information of an IP address. | `1.6.12` |
 | `gsasl` | GNU SASL command line utility | `1.8.0` |
-| `gsettings-qt` | Qml bindings for GSettings. | `0.1.20170824` |
 | `gsignond` | SignOn Daemon (GLib) | `1.2.0` |
 | `gsignond-plugin-lastfm` | LastFM plugin for gSSO | `0.2.0` |
 | `gsignond-plugin-oauth` | OAuth plugin for gSSO | `1` |
 | `gsignond-plugin-sasl` | SASL plugin for gSSO | `1` |
 | `hydra` | A very fast network logon cracker which support many different services | `9.0` |
 | `iceauth` | ICE authority file utility | `1.0.8` |
-| `imwheel` | A tool for tweaking mouse wheel behavior | `1.0.0_pre12` |
 | `libfm-extra` | A glib/gio-based lib used to develop file managers | `1.3.1` |
 | `libfm-qt` | Core library of PCManFM-Qt (Qt binding for libfm) | `0.15.1` |
 | `libgsignon-glib` | gSSO client library | `2.4.1` |
 | `libhandy` | A library full of GTK+ widgets for mobile phones | `0.0.13` |
-| `liblightdm-qt5` | LightDM Qt client library. | `1.30.0` |
 | `liblxqt` | Core utility library for all LXQt components | `0.15.0` |
-| `libmongoc` | A high-performance MongoDB driver for C | `1.16.2` |
 | `libqtxdg` | Qt implementation of freedesktop.org xdg specs | `3.5.0` |
 | `libsignon-glib` | GLib library to interface with the Signon Daemon | `2.1` |
 | `libstatgrab` | A cross platform library for accessing system statistics | `0.92` |
@@ -160,14 +104,11 @@
 | `paperboy` | IMAP email checker and GTK notifier | `4` |
 | `pcmanfm-qt` | File manager and desktop icon manager (Qt port of PCManFM and libfm) | `0.15.1` |
 | `pdfarranger` | Small application to merge or split pdf documents and rotate, crop and rearrange their pages using an interactive and intuitive graphical interface | `1.5.3` |
-| `perl-config-tiny` | Read/Write .ini style files with as little code as possible. | `2.24` |
 | `pocillo-gtk-theme` | Material Design GTK Theme | `0.6` |
-| `proxychains-ng` | A preloader which hooks calls to sockets in dynamically linked programs and redirects it through one or more socks/http proxies | `4.14` |
 | `python-pam` | Python PAM module | `1.8.4` |
 | `python-pikepdf` | A Python library for reading and writing PDF, powered by qpdf | `1.13.0` |
 | `python-setuptools-scm-git-archive` | setuptools_scm plugin for git archives | `1.1` |
 | `python-tinycss` | CSS parser for Python | `0.4` |
-| `qt5-xcb-private-headers` | Private headers for Qt5 Xcb | `5.13.2` |
 | `qterminal` | A lightweight Qt-based terminal emulator | `0.15.0` |
 | `qtermwidget` | The terminal widget for QTerminal | `0.15.0` |
 | `qview` | qView Image Viewer | `3.0` |
@@ -176,7 +117,6 @@
 | `sleuthkit` | The Sleuth Kit (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data. | `4.9.0` |
 | `solbump` | Automatic eopkg package files updating system | `3` |
 | `spotitube` | Shell application to incrementally download from Spotify into local folder | `27` |
-| `startdde` | Starter of deepin desktop environment | `5.3.0.1` |
 | `stemmer` | Snowball stemming algorithms, development kit | `2.0.0` |
 | `subnetcalc` | IP address calculator | `2.4.16` |
 | `switchboard` | Pantheon extensible System Settings app designed | `2.3.9` |
@@ -202,8 +142,6 @@
 | `switchboard-plug-useraccounts` | Switchboard user accounts plug | `2.3.1` |
 | `thunar` | Thunar File Manager | `1.8.14` |
 | `timeshift` | System restore tool for Linux. | `20.03` |
-| `treefrog-framework` | High-speed C++ MVC Framework for Web Application | `1.29.0` |
-| `udisks2-qt5` | UDisks2 Library with Qt5 | `5.0.3` |
 | `variety-slideshow` | A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
 | `vscodium` | Visual Studio Code without MS branding, telemetry and licensing | `1.45.1` |
 | `webpin` | A simple app to pin websites on the desktop | `1.0.4` |
@@ -220,7 +158,6 @@
 | `wingpanel-indicator-session` | Wingpanel session indicator | `2.2.8` |
 | `wingpanel-indicator-sound` | Wingpanel sound indicator | `2.1.5` |
 | `xapps` | Cross-desktop libraries and common resources | `1.8.2` |
-| `xcur2png` | Converter from X cursor to PNG image. | `0.7.1` |
 | `xfce-default-settings` | XFCE Default Settings | `1` |
 | `xfce4-appfinder` | Xfce aplication launcher and finder | `4.14.0` |
 | `xfce4-dev-tools` | Xfce Developer Tools | `4.14.0` |
