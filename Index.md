@@ -236,4 +236,5 @@
 | `xfdesktop` | Xfce's desktop manager | `4.14.2` |
 | `xfwm4` | Xfce's window manager | `4.14.2` |
 | `xfwm4-themes` | Xfwm Themes | `4.10.0` |
+| `youtube-dlg` | youtube-dlg (or youtube-dl-gui), is a GUI of the popular youtube-dl. | `0.4` |
 | `zeus` | An electrifying build system | `0.8.6` |
