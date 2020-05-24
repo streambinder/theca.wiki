@@ -21,14 +21,14 @@ Also, in order to make the whole process work, `solbuild` (the tool used to buil
 image = "main-x86_64"
 
 remove_repos = ["Solus"]
-add_repos = ["Local", "Ashtray", "Solus"]
+add_repos = ["Theca-Local", "Theca-Upstream", "Solus"]
 
-[repo.Local]
-uri = "/path/to/ashtray/bin"
+[repo.Theca-Local]
+uri = "/path/to/theca/build"
 local = true
 autoindex = true
 
-[repo.Ashtray]
+[repo.Theca-Upstream]
 uri = "https://solus.davidepucci.it/eopkg-index.xml.xz"
 
 [repo.Solus]
