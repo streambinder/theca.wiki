@@ -78,7 +78,7 @@
 | `dwm` | dwm is a dynamic window manager for X | `6.2` |
 | `exo` | Application library for the Xfce desktop environment | `0.12.11` |
 | `figlet` | FIGlet - display large characters made up of ordinary screen characters | `2.2.5` |
-| `fondo` | Wallpaper app for Gnome | `1.3.8` |
+| `fondo` | Wallpaper app for Gnome | `1.3.9` |
 | `font-open-sans-ttf` | Google's sans-serif family Open Sans font | `20200115` |
 | `font-roboto-mono-ttf` | Google's signature family of fonts | `20200115` |
 | `gala` | Pantheon window and compositing manager | `3.3.2` |
