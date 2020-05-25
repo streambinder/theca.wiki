@@ -47,6 +47,7 @@
 | `deepin-go-gir-generator` | Static golang bindings for GObject. | `2.0.2` |
 | `deepin-go-lib` | A library containing many useful go routines for things such as glib, gettext, archive, graphic, etc. | `5.4.5` |
 | `deepin-gtk-theme` | Deepin GTK Theme. | `17.10.11` |
+| `deepin-icon-theme` | Deepin Icon Theme | `2020.05.21` |
 | `deepin-kwin` | Deepin Kwin | `5.0.14.1` |
 | `deepin-launcher` | Launcher for the Deepin Desktop Environment. | `5.2.0.0` |
 | `deepin-menu` | Deepin Menu is the unified menu service for Deepin Desktop Environment. | `5.0.1` |
