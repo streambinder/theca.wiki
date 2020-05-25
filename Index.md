@@ -26,6 +26,7 @@
 | `conky-manager2` | Conky Manager 2 - a newer conky config manager | `2.7` |
 | `contractor` | A desktop-wide extension service | `0.3.4` |
 | `crond` | crond (Dillon's lightweight cron daemon) | `4.5` |
+| `dde-session-shell` | dde-session-shell module | `5.0.0.5` |
 | `deepin-anything` | Something like everything, but nothing is really like anything... | `5.0.1` |
 | `deepin-api` | Go-lang bindings for deepin-daemon | `5.1.11.1` |
 | `deepin-calculator` | An easy to use calculator for ordinary users. | `5.5.10` |
