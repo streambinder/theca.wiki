@@ -107,7 +107,7 @@
 | `libsignon-glib` | GLib library to interface with the Signon Daemon | `2.1` |
 | `libstatgrab` | A cross platform library for accessing system statistics | `0.92` |
 | `libsysstat` | Library used to query system info and statistics | `0.4.3` |
-| `libxfce4ui` | Widgets library for the Xfce desktop environment | `4.15.2` |
+| `libxfce4ui` | Widgets library for the Xfce desktop environment | `4.14.1` |
 | `light-locker` | A simple session-locker for LightDM | `1.8.0` |
 | `lightrss` | A simple qt based rss feed reader. | `0.4` |
 | `lua-lgi` | Dynamic Lua binding to GObject libraries using GObject-Introspection | `0.9.2` |
