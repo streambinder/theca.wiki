@@ -203,7 +203,7 @@
 | `switchboard-plug-sharing` | Switchboard sharing plug | `2.1.4` |
 | `switchboard-plug-sound` | Switchboard sound plug | `2.2.3` |
 | `switchboard-plug-useraccounts` | Switchboard user accounts plug | `2.3.1` |
-| `thunar` | Thunar File Manager | `1.8.14` |
+| `thunar` | Thunar File Manager | `1.8.15` |
 | `timeshift` | System restore tool for Linux. | `20.03` |
 | `treefrog-framework` | High-speed C++ MVC Framework for Web Application | `1.29.0` |
 | `udisks2-qt5` | UDisks2 Library with Qt5 | `5.0.3` |
@@ -227,7 +227,6 @@
 | `xfce-default-settings` | XFCE Default Settings | `1` |
 | `xfce4-appfinder` | Xfce aplication launcher and finder | `4.14.0` |
 | `xfce4-dev-tools` | Xfce Developer Tools | `4.14.0` |
-| `xfce4-icon-theme` | Xfce Icon Theme | `4.4.3` |
 | `xfce4-notifyd` | XFCE4 Notification Daemon | `0.6.0` |
 | `xfce4-panel` | Xfce's panel | `4.15.2` |
 | `xfce4-power-manager` | Xfce Power Manager | `1.7.0` |
@@ -238,6 +237,5 @@
 | `xfconf` | Xfce configuration storage system | `4.14.3` |
 | `xfdesktop` | Xfce's desktop manager | `4.14.2` |
 | `xfwm4` | Xfce's window manager | `4.14.2` |
-| `xfwm4-themes` | Xfwm Themes | `4.10.0` |
 | `youtube-dlg` | youtube-dlg (or youtube-dl-gui), is a GUI of the popular youtube-dl. | `0.4` |
 | `zeus` | An electrifying build system | `0.8.6` |
