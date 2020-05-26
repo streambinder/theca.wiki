@@ -199,7 +199,7 @@
 | `switchboard-plug-parental-controls` | Switchboard parental controls plug | `3.0.0` |
 | `switchboard-plug-power` | Switchboard power plug | `2.4.2` |
 | `switchboard-plug-printers` | Switchboard printers plug | `2.1.8` |
-| `switchboard-plug-security-privacy` | Switchboard security and privacy plug | `2.2.3` |
+| `switchboard-plug-security-privacy` | Switchboard security and privacy plug | `2.2.4` |
 | `switchboard-plug-sharing` | Switchboard sharing plug | `2.1.4` |
 | `switchboard-plug-sound` | Switchboard sound plug | `2.2.3` |
 | `switchboard-plug-useraccounts` | Switchboard user accounts plug | `2.3.1` |
