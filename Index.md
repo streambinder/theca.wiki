@@ -4,7 +4,7 @@
  | ---- | ------- | :-----: |
 | `appstream` | Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.12.11` |
 | `arc-theme` | Arc GTK Theme | `20200513` |
-| `at-libxfce4util` | Xfce4 utility library | `4.15.0` |
+| `at-libxfce4util` | Xfce4 utility library | `4.14.0` |
 | `avfs` | AVFS enables all programs to access archived, compressed, or remote files transparently. | `1.1.2` |
 | `awesomewm` | Awesome window manager | `4.3` |
 | `bcc` | Tools for BPF-based Linux IO analysis, networking, monitoring, and more | `0.14.0` |
