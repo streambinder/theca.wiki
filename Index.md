@@ -229,7 +229,7 @@
 | `xfce4-dev-tools` | Xfce Developer Tools | `4.14.0` |
 | `xfce4-notifyd` | XFCE4 Notification Daemon | `0.6.0` |
 | `xfce4-panel` | Xfce's panel | `4.15.2` |
-| `xfce4-power-manager` | Xfce Power Manager | `1.7.0` |
+| `xfce4-power-manager` | Xfce Power Manager | `1.6.6` |
 | `xfce4-session` | Xfce Session Manager | `4.14.2` |
 | `xfce4-settings` | Xfce Settings | `4.15.0` |
 | `xfce4-terminal` | Xfce4 Terminal | `0.8.9` |
