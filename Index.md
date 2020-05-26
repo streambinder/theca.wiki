@@ -166,10 +166,16 @@
 | `perl-config-tiny` <br> Read/Write .ini style files with as little code as possible. | `2.24` |
 | `pocillo-gtk-theme` <br> Material Design GTK Theme | `0.6` |
 | `proxychains-ng` <br> A preloader which hooks calls to sockets in dynamically linked programs and redirects it through one or more socks/http proxies | `4.14` |
+| `pytest-isort` <br> py.test plugin to check import ordering using isort | `1.0.0` |
+| `python-cairocffi` <br> CFFI-based cairo bindings for Python | `1.1.0` |
+| `python-cairosvg` <br> CairoSVG is a SVG converter based on Cairo | `2.4.2` |
+| `python-cssselect2` <br> CSS selectors for Python ElementTree | `0.3.0` |
 | `python-pam` <br> Python PAM module | `1.8.4` |
 | `python-pikepdf` <br> A Python library for reading and writing PDF, powered by qpdf | `1.13.0` |
 | `python-setuptools-scm-git-archive` <br> setuptools_scm plugin for git archives | `1.1` |
+| `python-svgwrite` <br> Python Package to write SVG files | `1.4` |
 | `python-tinycss` <br> CSS parser for Python | `0.4` |
+| `python-tinycss2` <br> Low-level CSS parser for Python | `1.0.2` |
 | `qt5-xcb-private-headers` <br> Private headers for Qt5 Xcb | `5.13.2` |
 | `qterminal` <br> A lightweight Qt-based terminal emulator | `0.15.0` |
 | `qtermwidget` <br> The terminal widget for QTerminal | `0.15.0` |
@@ -206,6 +212,7 @@
 | `thunar` <br> Thunar File Manager | `1.8.15` |
 | `timeshift` <br> System restore tool for Linux. | `20.03` |
 | `treefrog-framework` <br> High-speed C++ MVC Framework for Web Application | `1.29.0` |
+| `ubuntu-budgie-extras` <br> ['Shared component of budgie-extras applets', {'^budgie-app-launcher-applet': 'Applet to provide an alternative means to launch applications'}, {'^budgie-applications-menu-applet': 'Stylish Applications Menu for Budgie-Desktop'}, {'^budgie-clockworks-applet': 'Applet to display clock across multiple time zones'}, {'^budgie-dropby-applet': 'Applet to popup when a USB device is connected'}, {'^budgie-fuzzyclock-applet': 'Shows the time in a Fuzzy Way'}, {'^budgie-hotcorners-applet': 'Applet providing hotcorners capabilities for the Budgie Desktop'}, {'^budgie-keyboard-autoswitch-applet': 'Applet adding the ability to set a different keyboard layout per application'}, {'^budgie-previews': 'Provides window previews capabilities for the Budgie Desktop'}, {'^budgie-quickchar': 'GUI to find and choose locale characters'}, {'^budgie-recentlyused-applet': 'Applet displays files recently accessed for the Budgie Desktop'}, {'^budgie-showtime-applet': 'Applet displaying date and time on the Budgie Desktop'}, {'^budgie-visualspace-applet': 'Show and manage windows in workspaces for the Budgie Desktop'}, {'^budgie-wallstreet': 'Change wallpaper from a folder on a schedule'}, {'^budgie-window-mover-applet': 'Applet allows moving windows between workspaces for the Budgie Desktop'}, {'^budgie-workspace-overview-applet': 'Applet providing quick access to workspaces for the Budgie Desktop'}, {'^budgie-workspace-stopwatch-applet': 'Workspace usage tracker for the budgie desktop'}, {'^budgie-workspace-wallpaper-applet': 'Applet providing per workspace wallpaper'}] | `1.0.1` |
 | `udisks2-qt5` <br> UDisks2 Library with Qt5 | `5.0.3` |
 | `variety-slideshow` <br> A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
 | `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.45.1` |
@@ -222,6 +229,7 @@
 | `wingpanel-indicator-privacy` <br> Wingpanel privacy indicator | `1` |
 | `wingpanel-indicator-session` <br> Wingpanel session indicator | `2.2.8` |
 | `wingpanel-indicator-sound` <br> Wingpanel sound indicator | `2.1.5` |
+| `wmctrl` <br> wmctrl is a UNIX/Linux command line tool to interact with an EWMH/NetWM compatible X Window Manager | `1.07` |
 | `xapps` <br> Cross-desktop libraries and common resources | `1.8.2` |
 | `xcur2png` <br> Converter from X cursor to PNG image. | `0.7.1` |
 | `xfce-default-settings` <br> XFCE Default Settings | `1` |
