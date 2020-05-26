@@ -232,7 +232,7 @@
 | `xfce4-power-manager` | Xfce Power Manager | `1.6.6` |
 | `xfce4-session` | Xfce Session Manager | `4.14.2` |
 | `xfce4-settings` | Xfce Settings | `4.15.0` |
-| `xfce4-terminal` | Xfce4 Terminal | `0.8.9` |
+| `xfce4-terminal` | Xfce4 Terminal | `0.8.9.2` |
 | `xfce4-whiskermenu-plugin` | Alternate Xfce menu | `2.4.4` |
 | `xfconf` | Xfce configuration storage system | `4.14.3` |
 | `xfdesktop` | Xfce's desktop manager | `4.14.2` |
