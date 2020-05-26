@@ -1,7 +1,7 @@
 # Index
 
  | Name | Version |
- | ---- | :-----: |
+ | :--- | ------: |
 | `appstream` <br> Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.12.11` |
 | `arc-theme` <br> Arc GTK Theme | `20200513` |
 | `at-libxfce4util` <br> Xfce4 utility library | `4.14.0` |
