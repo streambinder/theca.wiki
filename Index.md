@@ -235,7 +235,7 @@
 | `xfce4-settings` | Xfce Settings | `4.15.0` |
 | `xfce4-terminal` | Xfce4 Terminal | `0.8.9` |
 | `xfce4-whiskermenu-plugin` | Alternate Xfce menu | `2.4.4` |
-| `xfconf` | Xfce configuration storage system | `4.14.1` |
+| `xfconf` | Xfce configuration storage system | `4.14.3` |
 | `xfdesktop` | Xfce's desktop manager | `4.14.2` |
 | `xfwm4` | Xfce's window manager | `4.14.2` |
 | `xfwm4-themes` | Xfwm Themes | `4.10.0` |
