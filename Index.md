@@ -230,6 +230,7 @@
 | `xfce4-notifyd` | XFCE4 Notification Daemon | `0.6.1` |
 | `xfce4-panel` | Xfce's panel | `4.14.4` |
 | `xfce4-power-manager` | Xfce Power Manager | `1.6.6` |
+| `xfce4-pulseaudio-plugin` | XFCE Pulseaudio Plugin | `0.4.3` |
 | `xfce4-session` | Xfce Session Manager | `4.14.2` |
 | `xfce4-settings` | Xfce Settings | `4.14.3` |
 | `xfce4-terminal` | Xfce4 Terminal | `0.8.9.2` |
