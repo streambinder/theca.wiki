@@ -42,7 +42,7 @@
 | `deepin-desktop-schemas` <br> GSettings Deepin desktop-wide schemas | `5.5.0.0` |
 | `deepin-dock` <br> Deepin Dock is the dock of Deepin Desktop Environment. | `5.1.0.9` |
 | `deepin-editor` <br> Deepin Editor. | `5.6.9` |
-| `deepin-file-manager` <br> ['Deepin File Manager is a file management tool developed for Deepin'] | `5.1.1.25` |
+| `deepin-file-manager` <br> Deepin File Manager is a file management tool developed for Deepin | `5.1.1.25` |
 | `deepin-gettext-tools` <br> Deepin Gettext Tools | `1.0.8` |
 | `deepin-go-dbus-factory` <br> GO DBus factory for Deepin | `1.6.4` |
 | `deepin-go-gir-generator` <br> Static golang bindings for GObject. | `2.0.2` |
@@ -212,7 +212,7 @@
 | `thunar` <br> Thunar File Manager | `1.8.15` |
 | `timeshift` <br> System restore tool for Linux. | `20.03` |
 | `treefrog-framework` <br> High-speed C++ MVC Framework for Web Application | `1.29.0` |
-| `ubuntu-budgie-extras` <br> ['Shared component of budgie-extras applets', {'^budgie-app-launcher-applet': 'Applet to provide an alternative means to launch applications'}, {'^budgie-applications-menu-applet': 'Stylish Applications Menu for Budgie-Desktop'}, {'^budgie-clockworks-applet': 'Applet to display clock across multiple time zones'}, {'^budgie-dropby-applet': 'Applet to popup when a USB device is connected'}, {'^budgie-fuzzyclock-applet': 'Shows the time in a Fuzzy Way'}, {'^budgie-hotcorners-applet': 'Applet providing hotcorners capabilities for the Budgie Desktop'}, {'^budgie-keyboard-autoswitch-applet': 'Applet adding the ability to set a different keyboard layout per application'}, {'^budgie-previews': 'Provides window previews capabilities for the Budgie Desktop'}, {'^budgie-quickchar': 'GUI to find and choose locale characters'}, {'^budgie-recentlyused-applet': 'Applet displays files recently accessed for the Budgie Desktop'}, {'^budgie-showtime-applet': 'Applet displaying date and time on the Budgie Desktop'}, {'^budgie-visualspace-applet': 'Show and manage windows in workspaces for the Budgie Desktop'}, {'^budgie-wallstreet': 'Change wallpaper from a folder on a schedule'}, {'^budgie-window-mover-applet': 'Applet allows moving windows between workspaces for the Budgie Desktop'}, {'^budgie-workspace-overview-applet': 'Applet providing quick access to workspaces for the Budgie Desktop'}, {'^budgie-workspace-stopwatch-applet': 'Workspace usage tracker for the budgie desktop'}, {'^budgie-workspace-wallpaper-applet': 'Applet providing per workspace wallpaper'}] | `1.0.1` |
+| `ubuntu-budgie-extras` <br> Shared component of budgie-extras applets | `1.0.1` |
 | `udisks2-qt5` <br> UDisks2 Library with Qt5 | `5.0.3` |
 | `variety-slideshow` <br> A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
 | `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.45.1` |
