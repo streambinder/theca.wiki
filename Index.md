@@ -51,7 +51,7 @@
 | `pantheon-files` <br> The simple, powerful, and sexy file manager from elementary | `4.4.2` |
 | `pantheon-icons` <br> Named, vector icons for elementary OS | `5.3.1` |
 | `pantheon-music` <br> Pantheon music app | `5.0.5` |
-| `pantheon-onboarding` <br> Pantheon onboarding app | `1.2.0` |
+| `pantheon-onboarding` <br> Pantheon onboarding app | `1.2.1` |
 | `pantheon-photos` <br> Pantheon photos app | `2.7.0` |
 | `pantheon-print` <br> Contractor Print support plug | `0.1.3` |
 | `pantheon-screenshot` <br> Pantheon screenshot tool | `1.7.1` |
@@ -142,24 +142,24 @@
 | `qt5-xcb-private-headers` <br> Private headers for Qt5 Xcb | `5.13.2` |
 | `qterminal` <br> A lightweight Qt-based terminal emulator | `0.15.0` |
 | `switchboard-plug-a11y` <br> Switchboard Universal Access plug | `2.2.0` |
-| `switchboard-plug-about` <br> Switchboard about plug | `2.6.2` |
+| `switchboard-plug-about` <br> Switchboard about plug | `2.6.3` |
 | `switchboard-plug-applications` <br> Switchboard applications plug | `2.1.7` |
-| `switchboard-plug-bluetooth` <br> Switchboard bluetooth plug | `2.3.1` |
-| `switchboard-plug-datetime` <br> Switchboard date and time plug | `2.1.8` |
-| `switchboard-plug-display` <br> Switchboard display plug | `2.2.1` |
+| `switchboard-plug-bluetooth` <br> Switchboard bluetooth plug | `2.3.2` |
+| `switchboard-plug-datetime` <br> Switchboard date and time plug | `2.1.9` |
+| `switchboard-plug-display` <br> Switchboard display plug | `2.2.2` |
 | `switchboard-plug-keyboard` <br> Switchboard keyboard plug | `2.3.6` |
-| `switchboard-plug-locale` <br> Switchboard locale plug | `2.5.1` |
-| `switchboard-plug-mouse-touchpad` <br> Switchboard mouse and touchpad plug | `2.4.1` |
-| `switchboard-plug-network` <br> Switchboard network plug | `2.3.0` |
-| `switchboard-plug-notifications` <br> Switchboard notifications plug | `2.1.6` |
+| `switchboard-plug-locale` <br> Switchboard locale plug | `2.5.2` |
+| `switchboard-plug-mouse-touchpad` <br> Switchboard mouse and touchpad plug | `2.4.2` |
+| `switchboard-plug-network` <br> Switchboard network plug | `2.3.1` |
+| `switchboard-plug-notifications` <br> Switchboard notifications plug | `2.1.7` |
 | `switchboard-plug-onlineaccounts` <br> Switchboard online accounts plug | `2.0.1` |
 | `switchboard-plug-pantheon-shell` <br> Switchboard desktop plug | `2.8.4` |
-| `switchboard-plug-parental-controls` <br> Switchboard parental controls plug | `3.0.0` |
+| `switchboard-plug-parental-controls` <br> Switchboard parental controls plug | `3.0.1` |
 | `switchboard-plug-power` <br> Switchboard power plug | `2.4.2` |
-| `switchboard-plug-printers` <br> Switchboard printers plug | `2.1.8` |
+| `switchboard-plug-printers` <br> Switchboard printers plug | `2.1.9` |
 | `switchboard-plug-security-privacy` <br> Switchboard security and privacy plug | `2.2.4` |
 | `switchboard-plug-sharing` <br> Switchboard sharing plug | `2.1.4` |
-| `switchboard-plug-sound` <br> Switchboard sound plug | `2.2.3` |
+| `switchboard-plug-sound` <br> Switchboard sound plug | `2.2.4` |
 | `switchboard-plug-useraccounts` <br> Switchboard user accounts plug | `2.3.1` |
 | `ubuntu-budgie-extras` <br> Shared component of budgie-extras applets | `1.0.1` |
 | `udisks2-qt5` <br> UDisks2 Library with Qt5 | `5.0.3` |
@@ -183,17 +183,17 @@
 | `lxqt-policykit` <br> The LXQt PolicyKit agent | `0.15.0` |
 | `lxqt-powermanagement` <br> Power management module for LXQt | `0.15.0` |
 | `lxqt-session` <br> The LXQt session manager | `0.15.0` |
-| `pantheon-applications-menu` <br> Pantheon applications menu | `2.7.0` |
-| `pantheon-greeter` <br> LightDM Greeter for Pantheon | `5.0.3` |
+| `pantheon-applications-menu` <br> Pantheon applications menu | `2.7.1` |
+| `pantheon-greeter` <br> LightDM Greeter for Pantheon | `5.0.4` |
 | `pcmanfm-qt` <br> File manager and desktop icon manager (Qt port of PCManFM and libfm) | `0.15.1` |
 | `python-cairosvg` <br> CairoSVG is a SVG converter based on Cairo | `2.4.2` |
 | `thunar` <br> Thunar File Manager | `1.8.15` |
 | `treefrog-framework` <br> High-speed C++ MVC Framework for Web Application | `1.29.0` |
 | `wingpanel-indicator-a11y` <br> Wingpanel universal access indicator | `1` |
 | `wingpanel-indicator-bluetooth` <br> Wingpanel bluetooth indicator | `2.1.5` |
-| `wingpanel-indicator-datetime` <br> Wingpanel date and time indicator | `2.2.3` |
+| `wingpanel-indicator-datetime` <br> Wingpanel date and time indicator | `2.2.4` |
 | `wingpanel-indicator-keyboard` <br> Wingpanel keyboard indicator | `2.2.1` |
-| `wingpanel-indicator-network` <br> Wingpanel network indicator | `2.2.3` |
+| `wingpanel-indicator-network` <br> Wingpanel network indicator | `2.2.4` |
 | `wingpanel-indicator-nightlight` <br> Wingpanel nightlight indicator | `2.0.3` |
 | `wingpanel-indicator-notifications` <br> Wingpanel notifications indicator | `2.1.4` |
 | `wingpanel-indicator-power` <br> Wingpanel power indicator | `2.1.5` |
