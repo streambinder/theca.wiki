@@ -15,12 +15,11 @@ The repository offers a `zeus` configuration, used to batch _do things_, such as
 
 The build order is dictated by the `src/series` file: this is needed as several packages have build dependencies _inside_ the repository itself. Hence, the `series` file splits all the packages in several subsequent iteration groups, which assure that a specific `package-x` gets built and indexed on the local (in-build) repository before the depending `package-y` package.
 
-Also, in order to make the whole process work, `solbuild` (the tool used to build the package starting from a `package.yml` template) needs to be configured to treat the local build directory as a local repository. This can be done by creating the `/etc/solbuild/main-x86_64.profile` settings and adding the following lines:
+Also, in order to make the whole process work, `solbuild` (the tool used to build the package starting from a `package.yml` template) needs to be configured to treat the local build directory as a local repository. This can be done by creating the `/etc/solbuild/theca-x86_64.profile` settings and adding the following lines:
 
 ```go
 image = "main-x86_64"
 
-remove_repos = ["Solus"]
 add_repos = ["Theca-Local", "Theca-Upstream", "Solus"]
 
 [repo.Theca-Local]
