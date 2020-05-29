@@ -70,7 +70,7 @@
 | `python-svgwrite` <br> Python Package to write SVG files | `1.4` |
 | `python-tinycss` <br> CSS parser for Python | `0.4` |
 | `qview` <br> qView Image Viewer | `3.0` |
-| `sideload` <br> Sideload - Flatpak Installer | `1.1.0` |
+| `sideload` <br> Sideload - Flatpak Installer | `1.1.1` |
 | `skippy-xd` <br> Skippy-XD | `1` |
 | `sleuthkit` <br> The Sleuth Kit (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data. | `4.9.0` |
 | `solbump` <br> Automatic eopkg package files updating system | `3` |
