@@ -29,7 +29,7 @@ local = true
 autoindex = true
 
 [repo.Theca-Upstream]
-uri = "https://solus.davidepucci.it/eopkg-index.xml.xz"
+uri = "https://unstable.solus.davidepucci.it/eopkg-index.xml.xz"
 
 [repo.Solus]
 uri = "https://mirrors.rit.edu/solus/packages/shannon/eopkg-index.xml.xz"
