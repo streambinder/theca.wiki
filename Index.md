@@ -13,7 +13,7 @@
 | `cinnamon-translations` <br> Cinnamon Translations | `4.6.0` |
 | `conky-manager2` <br> Conky Manager 2 - a newer conky config manager | `2.7` |
 | `contractor` <br> A desktop-wide extension service | `0.3.4` |
-| `crond` <br> crond (Dillon's lightweight cron daemon) | `4.5` |
+| `cronie` <br> Cronie cron daemon project | `1.5.5` |
 | `dwm` <br> dwm is a dynamic window manager for X | `6.2` |
 | `figlet` <br> FIGlet - display large characters made up of ordinary screen characters | `2.2.5` |
 | `fondo` <br> Wallpaper app for Gnome | `1.3.9` |
