@@ -42,7 +42,7 @@
 | `pantheon-agent-geoclue2` <br> Pantheon Location Services Agent | `1.0.4` |
 | `pantheon-agent-polkit` <br> Pantheon Polkit Agent | `1.0.1` |
 | `pantheon-calculator` <br> Pantheon calculator app | `1.5.5` |
-| `pantheon-calendar` <br> Pantheon calendar app | `5.0.4` |
+| `pantheon-calendar` <br> Pantheon calendar app | `5.0.5` |
 | `pantheon-camera` <br> Pantheon camera app | `1.0.6` |
 | `pantheon-capnet-assist` <br> Pantheon Captive Portal Assistant | `2.2.5` |
 | `pantheon-code` <br> Pantheon code editor app | `3.4.0` |
