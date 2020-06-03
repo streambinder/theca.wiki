@@ -231,6 +231,7 @@
 | `deepin-session-ui` <br> Deepin desktop-environment - Session UI module | `5.1.0.7` |
 | `deepin-shortcut-viewer` <br> Deepin Shortcut Viewer | `5.0.2` |
 | `deepin-system-monitor` <br> A more user-friendly system monitor. | `5.6.2` |
+| `gio-qt` <br> Gio wrapper for Qt applications. | `0.0.9` |
 | `xfce4-whiskermenu-plugin` <br> Alternate Xfce menu | `2.4.4` |
 | `xfce-default-settings` <br> XFCE Default Settings | `1` |
 | `xfce4-notifyd` <br> XFCE4 Notification Daemon | `0.6.1` |
