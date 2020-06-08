@@ -218,7 +218,7 @@
 | `deepin-clutter-gtk` <br> Clutter GTK+ API, build for Deepin | `1.8.4` |
 | `deepin-control-center` <br> Control panel of the Deepin Desktop Environment. | `5.1.0.12` |
 | `deepin-dock` <br> Deepin Dock is the dock of Deepin Desktop Environment. | `5.1.0.9` |
-| `deepin-editor` <br> Deepin Editor. | `5.6.9` |
+| `deepin-editor` <br> Deepin Editor. | `5.6.11` |
 | `deepin-launcher` <br> Launcher for the Deepin Desktop Environment. | `5.2.0.0` |
 | `deepin-menu` <br> Deepin Menu is the unified menu service for Deepin Desktop Environment. | `5.0.1` |
 | `deepin-movie` <br> Deepin Movie Player. | `5.7.6.29` |
