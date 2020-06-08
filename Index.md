@@ -171,7 +171,7 @@
 | `deepin-network-utils` <br> Deepin network utilities | `5.1.0.0` |
 | `deepin-qt5dxcb-plugin` <br> Qt platform plugins for DDE | `5.0.11` |
 | `deepin-turbo` <br> deepin-trubo is a deepin project that derives from Applauncherd. | `0.0.3` |
-| `dtkcore` <br> Deepin Tool Kit (Dtk) is the base devlopment tool of all C++/Qt Developer work on Deepin. | `5.2.0` |
+| `dtkcore` <br> Deepin Tool Kit (Dtk) is the base devlopment tool of all C++/Qt Developer work on Deepin. | `5.2.2` |
 | `exo` <br> Application library for the Xfce desktop environment | `0.12.11` |
 | `garcon` <br> Xfce freedesktop.org compliant menu library | `0.7.0` |
 | `libsysstat` <br> Library used to query system info and statistics | `0.4.3` |
