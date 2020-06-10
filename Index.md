@@ -215,6 +215,7 @@
 | `xfce4-settings` <br> Xfce Settings | `4.14.3` |
 | `xfdesktop` <br> Xfce's desktop manager | `4.14.2` |
 | `deepin-calculator` <br> An easy to use calculator for ordinary users. | `5.5.10` |
+| `deepin-calendar` <br> Calendar for Deepin Desktop Environment. | `5.6.3` |
 | `deepin-clutter-gtk` <br> Clutter GTK+ API, build for Deepin | `1.8.4` |
 | `deepin-control-center` <br> Control panel of the Deepin Desktop Environment. | `5.1.0.12` |
 | `deepin-dock` <br> Deepin Dock is the dock of Deepin Desktop Environment. | `5.1.0.9` |
@@ -230,7 +231,7 @@
 | `deepin-screen-recorder` <br> Default screen recorder application for Deepin. | `5.8.0.11` |
 | `deepin-session-ui` <br> Deepin desktop-environment - Session UI module | `5.1.0.7` |
 | `deepin-shortcut-viewer` <br> Deepin Shortcut Viewer | `5.0.2` |
-| `deepin-system-monitor` <br> A more user-friendly system monitor. | `5.6.2` |
+| `deepin-system-monitor` <br> A more user-friendly system monitor. | `5.6.3.1` |
 | `gio-qt` <br> Gio wrapper for Qt applications. | `0.0.9` |
 | `xfce4-whiskermenu-plugin` <br> Alternate Xfce menu | `2.4.4` |
 | `xfce-default-settings` <br> XFCE Default Settings | `1` |
