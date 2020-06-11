@@ -45,7 +45,7 @@
 | `pantheon-calendar` <br> Pantheon calendar app | `5.0.5` |
 | `pantheon-camera` <br> Pantheon camera app | `1.0.6` |
 | `pantheon-capnet-assist` <br> Pantheon Captive Portal Assistant | `2.2.5` |
-| `pantheon-code` <br> Pantheon code editor app | `3.4.0` |
+| `pantheon-code` <br> Pantheon code editor app | `3.4.1` |
 | `pantheon-default-settings` <br> Pantheon default settings | `5.1.2` |
 | `pantheon-dpms-helper` <br> DPMS settings found in org.pantheon.dpms | `1.0` |
 | `pantheon-files` <br> The simple, powerful, and sexy file manager from elementary | `4.4.3` |
