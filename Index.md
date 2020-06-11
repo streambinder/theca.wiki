@@ -108,38 +108,14 @@
 | `python-tinycss2` <br> Low-level CSS parser for Python | `1.0.2` |
 | `qtermwidget` <br> The terminal widget for QTerminal | `0.15.0` |
 | `xfconf` <br> Xfce configuration storage system | `4.14.3` |
-| `avfs` <br> AVFS enables all programs to access archived, compressed, or remote files transparently. | `1.1.2` |
-| `blur-effect` <br> Offscreen image blurring tool | `1.1.3` |
 | `cinnamon-control-center` <br> A collection of configuration plugins used in cinnamon-settings | `4.6.0` |
 | `cjs` <br> The Cinnamon Javascript interpreter | `4.6.0` |
-| `deepin-cogl` <br> An object oriented GL/GLES Abstraction/Utility Layer for Deepin | `1.22.5` |
-| `deepin-default-settings` <br> Deepin default settings | `2020.04.18` |
-| `deepin-desktop-base` <br> Base component for Deepin. | `2020.04.12.2` |
-| `deepin-desktop-schemas` <br> GSettings Deepin desktop-wide schemas | `5.5.0.0` |
-| `deepin-gettext-tools` <br> Deepin Gettext Tools | `1.0.8` |
-| `deepin-go-gir-generator` <br> Static golang bindings for GObject. | `2.0.2` |
-| `deepin-go-lib` <br> A library containing many useful go routines for things such as glib, gettext, archive, graphic, etc. | `5.4.5` |
-| `deepin-gtk-theme` <br> Deepin GTK Theme. | `17.10.11` |
-| `deepin-metacity` <br> 2D window manager for Deepin | `3.22.24` |
-| `deepin-qt-dbus-factory` <br> Automatically storing of automatically generated Qt DBus code used by Deepin. | `5.1.0.1` |
-| `deepin-screensaver` <br> Deepin Screensaver | `5.0.3` |
-| `deepin-sound-theme` <br> The freedesktop sound theme for Deepin. | `15.10.6` |
-| `deepin-wm-switcher` <br> Deepin window manager monitoring and auto-switching service. | `1.1.9` |
-| `disomaster` <br> Library to manipulate DISC burning. | `5.0.1` |
-| `geoip` <br> Enables the user to find geographical and network information of an IP address. | `1.6.12` |
-| `gsettings-qt` <br> Qml bindings for GSettings. | `0.1.20170824` |
-| `imwheel` <br> A tool for tweaking mouse wheel behavior | `1.0.0_pre12` |
 | `libfm-qt` <br> Core library of PCManFM-Qt (Qt binding for libfm) | `0.15.1` |
-| `liblightdm-qt5` <br> LightDM Qt client library. | `1.30.0` |
 | `liblxqt` <br> Core utility library for all LXQt components | `0.15.0` |
-| `libmongoc` <br> A high-performance MongoDB driver for C | `1.16.2` |
 | `libxfce4ui` <br> Widgets library for the Xfce desktop environment | `4.14.1` |
 | `lxqt-qtplugin` <br> LXQt Qt platform integration plugin | `0.15.0` |
 | `pdfarranger` <br> Small application to merge or split pdf documents and rotate, crop and rearrange their pages using an interactive and intuitive graphical interface | `1.5.3` |
-| `perl-config-tiny` <br> Read/Write .ini style files with as little code as possible. | `2.24` |
-| `proxychains-ng` <br> A preloader which hooks calls to sockets in dynamically linked programs and redirects it through one or more socks/http proxies | `4.14` |
 | `python-cssselect2` <br> CSS selectors for Python ElementTree | `0.3.0` |
-| `qt5-xcb-private-headers` <br> Private headers for Qt5 Xcb | `5.13.2` |
 | `qterminal` <br> A lightweight Qt-based terminal emulator | `0.15.0` |
 | `switchboard-plug-a11y` <br> Switchboard Universal Access plug | `2.2.0` |
 | `switchboard-plug-about` <br> Switchboard about plug | `2.6.3` |
@@ -162,16 +138,8 @@
 | `switchboard-plug-sound` <br> Switchboard sound plug | `2.2.4` |
 | `switchboard-plug-useraccounts` <br> Switchboard user accounts plug | `2.3.1` |
 | `ubuntu-budgie-extras` <br> Shared component of budgie-extras applets | `1.0.1` |
-| `udisks2-qt5` <br> UDisks2 Library with Qt5 | `5.0.3` |
 | `wingpanel` <br> Stylish top panel that holds indicators and spawns the application launcher | `2.3.1` |
-| `xcur2png` <br> Converter from X cursor to PNG image. | `0.7.1` |
 | `cinnamon` <br> A Linux desktop featuring a traditional layout, built from modern technology and introducing brand new innovative features | `4.6.0` |
-| `deepin-clutter` <br> Deepin fork of clutter. | `1.26.2` |
-| `deepin-go-dbus-factory` <br> GO DBus factory for Deepin | `1.6.4` |
-| `deepin-network-utils` <br> Deepin network utilities | `5.1.0.0` |
-| `deepin-qt5dxcb-plugin` <br> Qt platform plugins for DDE | `5.0.11` |
-| `deepin-turbo` <br> deepin-trubo is a deepin project that derives from Applauncherd. | `0.0.3` |
-| `dtkcore` <br> Deepin Tool Kit (Dtk) is the base devlopment tool of all C++/Qt Developer work on Deepin. | `5.2.2` |
 | `exo` <br> Application library for the Xfce desktop environment | `0.12.11` |
 | `garcon` <br> Xfce freedesktop.org compliant menu library | `0.7.0` |
 | `libsysstat` <br> Library used to query system info and statistics | `0.4.3` |
@@ -188,7 +156,6 @@
 | `pcmanfm-qt` <br> File manager and desktop icon manager (Qt port of PCManFM and libfm) | `0.15.1` |
 | `python-cairosvg` <br> CairoSVG is a SVG converter based on Cairo | `2.4.2` |
 | `thunar` <br> Thunar File Manager | `1.8.15` |
-| `treefrog-framework` <br> High-speed C++ MVC Framework for Web Application | `1.29.0` |
 | `wingpanel-indicator-a11y` <br> Wingpanel universal access indicator | `1` |
 | `wingpanel-indicator-bluetooth` <br> Wingpanel bluetooth indicator | `2.1.5` |
 | `wingpanel-indicator-datetime` <br> Wingpanel date and time indicator | `2.2.4` |
@@ -204,49 +171,14 @@
 | `xfce4-session` <br> Xfce Session Manager | `4.14.2` |
 | `xfce4-terminal` <br> Xfce4 Terminal | `0.8.9.2` |
 | `xfwm4` <br> Xfce's window manager | `4.14.2` |
-| `deepin-anything` <br> Something like everything, but nothing is really like anything... | `5.0.1` |
-| `dtkgui` <br> Deepin Toolkit, gui module for DDE look and feel | `5.2.0` |
-| `dtkwidget` <br> Base development tool of all C++/Qt Developer work on Deepin. | `5.2.0` |
-| `dtkwm` <br> Deepin Tool Kit Wm. | `2.0.12` |
 | `lxqt-panel` <br> LXQt Panel | `0.15.0` |
 | `lxqt-runner` <br> Tool used to launch programs quickly by typing their names | `0.15.0` |
 | `xfce4-appfinder` <br> Xfce aplication launcher and finder | `4.14.0` |
 | `xfce4-panel` <br> Xfce's panel | `4.14.4` |
 | `xfce4-settings` <br> Xfce Settings | `4.14.3` |
 | `xfdesktop` <br> Xfce's desktop manager | `4.14.2` |
-| `deepin-calculator` <br> An easy to use calculator for ordinary users. | `5.5.10` |
-| `deepin-calendar` <br> Calendar for Deepin Desktop Environment. | `5.6.3` |
-| `deepin-clutter-gtk` <br> Clutter GTK+ API, build for Deepin | `1.8.4` |
-| `deepin-control-center` <br> Control panel of the Deepin Desktop Environment. | `5.1.0.12` |
-| `deepin-dock` <br> Deepin Dock is the dock of Deepin Desktop Environment. | `5.1.0.9` |
-| `deepin-editor` <br> Deepin Editor. | `5.6.11` |
-| `deepin-launcher` <br> Launcher for the Deepin Desktop Environment. | `5.2.0.0` |
-| `deepin-menu` <br> Deepin Menu is the unified menu service for Deepin Desktop Environment. | `5.0.1` |
-| `deepin-movie` <br> Deepin Movie Player. | `5.7.6.29` |
-| `deepin-music` <br> Music player for the Deepin DE | `6.0.1.8` |
-| `deepin-mutter` <br> Base window manager for Deepin, fork of Gnome Mutter | `3.20.38` |
-| `deepin-picker` <br> Simplest color picker. | `5.0.6` |
-| `deepin-polkit-agent` <br> Deepin Polkit Agent | `5.1.0` |
-| `deepin-qt5integration` <br> Qt platform theme integration plugins for DDE | `5.1.0.1` |
-| `deepin-screen-recorder` <br> Default screen recorder application for Deepin. | `5.8.0.11` |
-| `deepin-session-ui` <br> Deepin desktop-environment - Session UI module | `5.1.0.7` |
-| `deepin-shortcut-viewer` <br> Deepin Shortcut Viewer | `5.0.2` |
-| `deepin-system-monitor` <br> A more user-friendly system monitor. | `5.6.3.1` |
-| `gio-qt` <br> Gio wrapper for Qt applications. | `0.0.9` |
 | `xfce4-whiskermenu-plugin` <br> Alternate Xfce menu | `2.4.4` |
 | `xfce-default-settings` <br> XFCE Default Settings | `1` |
 | `xfce4-notifyd` <br> XFCE4 Notification Daemon | `0.6.1` |
 | `xfce4-pulseaudio-plugin` <br> XFCE Pulseaudio Plugin | `0.4.3` |
-| `deepin-dbus-factory` <br> GO DBus factory for Deepin | `3.1.17` |
-| `deepin-file-manager` <br> Deepin File Manager is a file management tool developed for Deepin | `5.1.1.25` |
-| `deepin-wm` <br> Deepin Window Manager | `1.9.38` |
-| `deepin-api` <br> Go-lang bindings for deepin-daemon | `5.1.11.1` |
-| `dde-account-faces` <br> Deepin User Account Icons | `1.0.11` |
-| `dde-session-shell` <br> dde-session-shell module | `5.0.0.5` |
-| `deepin-daemon` <br> Daemon handling the DDE session settings | `5.10.0.10` |
-| `deepin-icon-theme` <br> Deepin Icon Theme | `2020.05.21` |
-| `deepin-kwin` <br> Deepin Kwin | `5.0.14.1` |
-| `deepin-terminal` <br> This is default terminal emulation application for Deepin. | `5.0.4.1` |
-| `deepin-wallpapers` <br> Deepin Wallpapers | `1.6.14` |
-| `startdde` <br> Starter of deepin desktop environment | `5.3.0.1` |
 | `arc-theme` <br> Arc GTK Theme | `20200513` |
