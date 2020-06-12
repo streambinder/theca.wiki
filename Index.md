@@ -104,7 +104,7 @@
 | `nemo` <br> File browser for Cinnamon | `4.6.0` |
 | `pantheon-tweaks` <br> Pantheon customization tool | `0.0.1` |
 | `python-cairocffi` <br> CFFI-based cairo bindings for Python | `1.1.0` |
-| `python-pikepdf` <br> A Python library for reading and writing PDF, powered by qpdf | `1.13.0` |
+| `python-pikepdf` <br> A Python library for reading and writing PDF, powered by qpdf | `1.14.0` |
 | `python-tinycss2` <br> Low-level CSS parser for Python | `1.0.2` |
 | `qtermwidget` <br> The terminal widget for QTerminal | `0.15.0` |
 | `xfconf` <br> Xfce configuration storage system | `4.14.3` |
