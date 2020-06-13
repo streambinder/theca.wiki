@@ -66,7 +66,6 @@
 | `pocillo-gtk-theme` <br> Material Design GTK Theme | `0.6` |
 | `pytest-isort` <br> py.test plugin to check import ordering using isort | `1.0.0` |
 | `python-pam` <br> Python PAM module | `1.8.4` |
-| `python-setuptools-scm-git-archive` <br> setuptools_scm plugin for git archives | `1.1` |
 | `python-svgwrite` <br> Python Package to write SVG files | `1.4` |
 | `python-tinycss` <br> CSS parser for Python | `0.4` |
 | `qview` <br> qView Image Viewer | `3.0` |
@@ -103,7 +102,6 @@
 | `nemo` <br> File browser for Cinnamon | `4.6.0` |
 | `pantheon-tweaks` <br> Pantheon customization tool | `0.0.1` |
 | `python-cairocffi` <br> CFFI-based cairo bindings for Python | `1.1.0` |
-| `python-pikepdf` <br> A Python library for reading and writing PDF, powered by qpdf | `1.14.0` |
 | `python-tinycss2` <br> Low-level CSS parser for Python | `1.0.2` |
 | `qtermwidget` <br> The terminal widget for QTerminal | `0.15.0` |
 | `xfconf` <br> Xfce configuration storage system | `4.14.3` |
@@ -113,7 +111,6 @@
 | `liblxqt` <br> Core utility library for all LXQt components | `0.15.0` |
 | `libxfce4ui` <br> Widgets library for the Xfce desktop environment | `4.14.1` |
 | `lxqt-qtplugin` <br> LXQt Qt platform integration plugin | `0.15.0` |
-| `pdfarranger` <br> Small application to merge or split pdf documents and rotate, crop and rearrange their pages using an interactive and intuitive graphical interface | `1.5.3` |
 | `python-cssselect2` <br> CSS selectors for Python ElementTree | `0.3.0` |
 | `qterminal` <br> A lightweight Qt-based terminal emulator | `0.15.0` |
 | `switchboard-plug-a11y` <br> Switchboard Universal Access plug | `2.2.0` |
