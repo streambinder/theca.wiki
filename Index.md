@@ -86,7 +86,6 @@
 | `xapps` <br> Cross-desktop libraries and common resources | `1.8.2` |
 | `xfce4-dev-tools` <br> Xfce Developer Tools | `4.14.0` |
 | `youtube-dlg` <br> youtube-dlg (or youtube-dl-gui), is a GUI of the popular youtube-dl. | `0.4` |
-| `zeus` <br> An electrifying build system | `0.8.6` |
 | `appstream` <br> Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.12.11` |
 | `awesomewm` <br> Awesome window manager | `4.3` |
 | `binwalk` <br> Firmware Analysis Tool | `2.2.0` |
