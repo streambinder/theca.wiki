@@ -179,3 +179,4 @@
 | `xfce4-notifyd` <br> XFCE4 Notification Daemon | `0.6.1` |
 | `xfce4-pulseaudio-plugin` <br> XFCE Pulseaudio Plugin | `0.4.3` |
 | `arc-theme` <br> Arc GTK Theme | `20200513` |
+| `compton-conf` <br> Compton Configuration GUI | `0.15.0` |
