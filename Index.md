@@ -180,3 +180,5 @@
 | `xfce4-pulseaudio-plugin` <br> XFCE Pulseaudio Plugin | `0.4.3` |
 | `arc-theme` <br> Arc GTK Theme | `20200513` |
 | `compton-conf` <br> Compton Configuration GUI | `0.15.0` |
+| `featherpad` <br> FeatherPad is a lightweight Qt5 plain-text editor. | `0.14.2` |
+| `screengrab` <br> Crossplatform tool for fast making screenshots. | `2.0.1` |
