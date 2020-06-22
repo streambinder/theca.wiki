@@ -3,7 +3,7 @@
  | Name | Version |
  | :--- | ------: |
 | `at-libxfce4util` <br> Xfce4 utility library | `4.14.0` |
-| `bcc` <br> Tools for BPF-based Linux IO analysis, networking, monitoring, and more | `0.14.0` |
+| `bcc` <br> Tools for BPF-based Linux IO analysis, networking, monitoring, and more | `0.15.0` |
 | `blackbox` <br> An X11 Window manager | `0.70.1` |
 | `cerbere` <br> A simple service to ensure uptime of essential processes | `2.5.1` |
 | `cinnamon-applet-qredshift` <br> Redshift applet for Linux Cinnamon | `20190829` |
@@ -41,7 +41,7 @@
 | `notejot` <br> Notesjot Sticky Notes | `1.6.3` |
 | `numlockx` <br> Turns on the numlock key in X11 | `1.2` |
 | `pantheon-agent-geoclue2` <br> Pantheon Location Services Agent | `1.0.4` |
-| `pantheon-agent-polkit` <br> Pantheon Polkit Agent | `1.0.1` |
+| `pantheon-agent-polkit` <br> Pantheon Polkit Agent | `1.0.3` |
 | `pantheon-calculator` <br> Pantheon calculator app | `1.5.5` |
 | `pantheon-calendar` <br> Pantheon calendar app | `5.0.5` |
 | `pantheon-camera` <br> Pantheon camera app | `1.0.6` |
@@ -57,7 +57,7 @@
 | `pantheon-print` <br> Contractor Print support plug | `0.1.3` |
 | `pantheon-screenshot` <br> Pantheon screenshot tool | `1.7.1` |
 | `pantheon-session-settings` <br> Pantheon session settings | `5.0.3` |
-| `pantheon-shortcut-overlay` <br> A native and OS-wide shortcut overlay | `1.1.1` |
+| `pantheon-shortcut-overlay` <br> A native and OS-wide shortcut overlay | `1.1.2` |
 | `pantheon-sound-theme` <br> A bespoke sound for Pantheon theme | `1.0` |
 | `pantheon-stylesheet` <br> The Gtk+ Stylesheet for elementary OS | `5.4.2` |
 | `pantheon-terminal` <br> A super lightweight, beautiful, and simple terminal. | `5.5.2` |
@@ -77,10 +77,10 @@
 | `spotitube` <br> Shell application to incrementally download from Spotify into local folder | `27` |
 | `stemmer` <br> Snowball stemming algorithms, development kit | `2.0.0` |
 | `subnetcalc` <br> IP address calculator | `2.4.16` |
-| `switchboard` <br> Pantheon extensible System Settings app designed | `2.3.9` |
+| `switchboard` <br> Pantheon extensible System Settings app designed | `2.4.0` |
 | `timeshift` <br> System restore tool for Linux. | `20.03` |
 | `variety-slideshow` <br> A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
-| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.46.0` |
+| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.46.1` |
 | `webpin` <br> A simple app to pin websites on the desktop | `1.0.4` |
 | `wmctrl` <br> wmctrl is a UNIX/Linux command line tool to interact with an EWMH/NetWM compatible X Window Manager | `1.07` |
 | `xapps` <br> Cross-desktop libraries and common resources | `1.8.2` |
@@ -135,7 +135,7 @@
 | `switchboard-plug-sound` <br> Switchboard sound plug | `2.2.4` |
 | `switchboard-plug-useraccounts` <br> Switchboard user accounts plug | `2.3.1` |
 | `ubuntu-budgie-extras` <br> Shared component of budgie-extras applets | `1.0.2` |
-| `wingpanel` <br> Stylish top panel that holds indicators and spawns the application launcher | `2.3.1` |
+| `wingpanel` <br> Stylish top panel that holds indicators and spawns the application launcher | `2.3.2` |
 | `cinnamon` <br> A Linux desktop featuring a traditional layout, built from modern technology and introducing brand new innovative features | `4.6.0` |
 | `exo` <br> Application library for the Xfce desktop environment | `0.12.11` |
 | `garcon` <br> Xfce freedesktop.org compliant menu library | `0.7.0` |
