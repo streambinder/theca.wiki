@@ -43,7 +43,7 @@
 | `pantheon-agent-geoclue2` <br> Pantheon Location Services Agent | `1.0.4` |
 | `pantheon-agent-polkit` <br> Pantheon Polkit Agent | `1.0.3` |
 | `pantheon-calculator` <br> Pantheon calculator app | `1.5.5` |
-| `pantheon-calendar` <br> Pantheon calendar app | `5.0.5` |
+| `pantheon-calendar` <br> Pantheon calendar app | `5.0.6` |
 | `pantheon-camera` <br> Pantheon camera app | `1.0.6` |
 | `pantheon-capnet-assist` <br> Pantheon Captive Portal Assistant | `2.2.5` |
 | `pantheon-code` <br> Pantheon code editor app | `3.4.1` |
@@ -155,7 +155,7 @@
 | `thunar` <br> Thunar File Manager | `1.8.15` |
 | `wingpanel-indicator-a11y` <br> Wingpanel universal access indicator | `1` |
 | `wingpanel-indicator-bluetooth` <br> Wingpanel bluetooth indicator | `2.1.5` |
-| `wingpanel-indicator-datetime` <br> Wingpanel date and time indicator | `2.2.4` |
+| `wingpanel-indicator-datetime` <br> Wingpanel date and time indicator | `2.2.5` |
 | `wingpanel-indicator-keyboard` <br> Wingpanel keyboard indicator | `2.2.1` |
 | `wingpanel-indicator-network` <br> Wingpanel network indicator | `2.2.4` |
 | `wingpanel-indicator-nightlight` <br> Wingpanel nightlight indicator | `2.0.3` |
