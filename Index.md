@@ -49,7 +49,7 @@
 | `pantheon-code` <br> Pantheon code editor app | `3.4.1` |
 | `pantheon-default-settings` <br> Pantheon default settings | `5.1.2` |
 | `pantheon-dpms-helper` <br> DPMS settings found in org.pantheon.dpms | `1.0` |
-| `pantheon-files` <br> The simple, powerful, and sexy file manager from elementary | `4.4.3` |
+| `pantheon-files` <br> The simple, powerful, and sexy file manager from elementary | `4.4.4` |
 | `pantheon-icons` <br> Named, vector icons for elementary OS | `5.3.1` |
 | `pantheon-music` <br> Pantheon music app | `5.0.5` |
 | `pantheon-onboarding` <br> Pantheon onboarding app | `1.2.1` |
@@ -61,7 +61,7 @@
 | `pantheon-sound-theme` <br> A bespoke sound for Pantheon theme | `1.0` |
 | `pantheon-stylesheet` <br> The Gtk+ Stylesheet for elementary OS | `5.4.2` |
 | `pantheon-terminal` <br> A super lightweight, beautiful, and simple terminal. | `5.5.2` |
-| `pantheon-videos` <br> Pantheon video player app | `2.7.1` |
+| `pantheon-videos` <br> Pantheon video player app | `2.7.2` |
 | `pantheon-wallpapers` <br> Pantheon wallpapers | `5.5.0` |
 | `paperboy` <br> IMAP email checker and GTK notifier | `4` |
 | `pocillo-gtk-theme` <br> Material Design GTK Theme | `0.6` |
