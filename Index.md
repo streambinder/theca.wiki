@@ -74,7 +74,7 @@
 | `skippy-xd` <br> Skippy-XD | `1` |
 | `sleuthkit` <br> The Sleuth Kit (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data. | `4.9.0` |
 | `solbump` <br> Automatic eopkg package files updating system | `3` |
-| `spotitube` <br> Shell application to incrementally download from Spotify into local folder | `27` |
+| `spotitube` <br> Shell application to incrementally download from Spotify into local folder | `28` |
 | `stemmer` <br> Snowball stemming algorithms, development kit | `2.0.0` |
 | `subnetcalc` <br> IP address calculator | `2.4.16` |
 | `switchboard` <br> Pantheon extensible System Settings app designed | `2.4.0` |
