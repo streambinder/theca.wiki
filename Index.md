@@ -69,6 +69,7 @@
 | `python-pam` <br> Python PAM module | `1.8.4` |
 | `python-svgwrite` <br> Python Package to write SVG files | `1.4` |
 | `python-tinycss` <br> CSS parser for Python | `0.4` |
+| `python2-twodict` <br> Simple two way ordered dictionary for Python | `1.2` |
 | `qview` <br> qView Image Viewer | `3.0` |
 | `sideload` <br> Sideload - Flatpak Installer | `1.1.1` |
 | `skippy-xd` <br> Skippy-XD | `1` |
@@ -85,7 +86,6 @@
 | `wmctrl` <br> wmctrl is a UNIX/Linux command line tool to interact with an EWMH/NetWM compatible X Window Manager | `1.07` |
 | `xapps` <br> Cross-desktop libraries and common resources | `1.8.8` |
 | `xfce4-dev-tools` <br> Xfce Developer Tools | `4.14.0` |
-| `youtube-dlg` <br> youtube-dlg (or youtube-dl-gui), is a GUI of the popular youtube-dl. | `0.4` |
 | `appstream` <br> Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.12.11` |
 | `awesomewm` <br> Awesome window manager | `4.3` |
 | `binwalk` <br> Firmware Analysis Tool | `2.2.0` |
@@ -106,6 +106,7 @@
 | `python-tinycss2` <br> Low-level CSS parser for Python | `1.0.2` |
 | `qtermwidget` <br> The terminal widget for QTerminal | `0.15.0` |
 | `xfconf` <br> Xfce configuration storage system | `4.14.3` |
+| `youtube-dlg` <br> youtube-dlg (or youtube-dl-gui), is a GUI of the popular youtube-dl. | `0.4` |
 | `cinnamon-control-center` <br> A collection of configuration plugins used in cinnamon-settings | `4.6.1` |
 | `cjs` <br> The Cinnamon Javascript interpreter | `4.6.0` |
 | `libfm-qt` <br> Core library of PCManFM-Qt (Qt binding for libfm) | `0.15.1` |
