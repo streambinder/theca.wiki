@@ -63,7 +63,7 @@
 | `pantheon-terminal` <br> A super lightweight, beautiful, and simple terminal. | `5.5.2` |
 | `pantheon-videos` <br> Pantheon video player app | `2.7.2` |
 | `pantheon-wallpapers` <br> Pantheon wallpapers | `5.5.0` |
-| `paperboy` <br> IMAP email checker and GTK notifier | `4` |
+| `paperboy` <br> IMAP email checker and GTK notifier | `5` |
 | `pocillo-gtk-theme` <br> Material Design GTK Theme | `0.6` |
 | `pytest-isort` <br> py.test plugin to check import ordering using isort | `1.0.0` |
 | `python-pam` <br> Python PAM module | `1.8.4` |
