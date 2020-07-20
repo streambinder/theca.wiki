@@ -18,7 +18,7 @@
 | `figlet` <br> FIGlet - display large characters made up of ordinary screen characters | `2.2.5` |
 | `fondo` <br> Wallpaper app for Gnome | `1.3.9` |
 | `font-open-sans-ttf` <br> Google's sans-serif family Open Sans font | `20200115` |
-| `font-roboto-mono-ttf` <br> Google's signature family of fonts | `20200115` |
+| `font-roboto-mono-ttf` <br> Google's signature family of fonts | `20200720` |
 | `gsasl` <br> GNU SASL command line utility | `1.8.0` |
 | `gsignond` <br> SignOn Daemon (GLib) | `1.2.0` |
 | `hydra` <br> A very fast network logon cracker which support many different services | `9.0` |
