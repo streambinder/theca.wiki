@@ -175,7 +175,7 @@
 | `xfce4-panel` <br> Xfce's panel | `4.14.4` |
 | `xfce4-settings` <br> Xfce Settings | `4.14.3` |
 | `xfdesktop` <br> Xfce's desktop manager | `4.15.0` |
-| `xfce4-whiskermenu-plugin` <br> Alternate Xfce menu | `2.4.4` |
+| `xfce4-whiskermenu-plugin` <br> Alternate Xfce menu | `2.4.5` |
 | `xfce-default-settings` <br> XFCE Default Settings | `1` |
 | `xfce4-notifyd` <br> XFCE4 Notification Daemon | `0.6.1` |
 | `xfce4-pulseaudio-plugin` <br> XFCE Pulseaudio Plugin | `0.4.3` |
