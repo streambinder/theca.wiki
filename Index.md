@@ -6,6 +6,7 @@
 | `bcc` <br> Tools for BPF-based Linux IO analysis, networking, monitoring, and more | `0.15.0` |
 | `blackbox` <br> An X11 Window manager | `0.70.1` |
 | `cerbere` <br> A simple service to ensure uptime of essential processes | `2.5.1` |
+| `chopper` <br> Share all-sizes files using reconstructable manifests | `3` |
 | `cinnamon-applet-qredshift` <br> Redshift applet for Linux Cinnamon | `20190829` |
 | `cinnamon-applet-redshift` <br> Redshift applet for Linux Cinnamon | `20200404` |
 | `cinnamon-desktop` <br> The cinnamon-desktop library and common settings schemas for the cinnamon desktop | `4.6.3` |
