@@ -22,7 +22,7 @@
 | `font-roboto-mono-ttf` <br> Google's signature family of fonts | `20200720` |
 | `gsasl` <br> GNU SASL command line utility | `1.8.0` |
 | `gsignond` <br> SignOn Daemon (GLib) | `1.2.0` |
-| `hydra` <br> A very fast network logon cracker which support many different services | `9.0` |
+| `hydra` <br> A very fast network logon cracker which support many different services | `9.1` |
 | `iceauth` <br> ICE authority file utility | `1.0.8` |
 | `libfm-extra` <br> A glib/gio-based lib used to develop file managers | `1.3.1` |
 | `libgsignon-glib` <br> gSSO client library | `2.4.1` |
@@ -36,7 +36,7 @@
 | `megacmd` <br> Command-line interactive and scriptable application to access MEGA | `1.1.0` |
 | `melody` <br> A music player for listening to local music files, online radios and audio CDs | `2.2.1` |
 | `midori` <br> Midori Web Browser - a lightweight, fast and free web browser using WebKit and GTK+ | `9.0` |
-| `minify` <br> Go minifiers for web formats | `2.7.6` |
+| `minify` <br> Go minifiers for web formats | `2.8.0` |
 | `mozjs52` <br> JS is Mozilla's JavaScript engine written in C/C++ | `52.9.0` |
 | `nload` <br> Monitors network traffic and bandwidth usage. | `0.7.4` |
 | `notejot` <br> Notesjot Sticky Notes | `1.6.3` |
@@ -83,7 +83,7 @@
 | `timeshift` <br> System restore tool for Linux. | `20.03` |
 | `ungoogled-chromium` <br> Google Chromium, sans integration with Google | `83.0.4103.97` |
 | `variety-slideshow` <br> A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
-| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.47.2` |
+| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.47.3` |
 | `webpin` <br> A simple app to pin websites on the desktop | `1.0.4` |
 | `wmctrl` <br> wmctrl is a UNIX/Linux command line tool to interact with an EWMH/NetWM compatible X Window Manager | `1.07` |
 | `xapps` <br> Cross-desktop libraries and common resources | `1.8.8` |
@@ -170,7 +170,7 @@
 | `xfce4-power-manager` <br> Xfce Power Manager | `1.6.6` |
 | `xfce4-session` <br> Xfce Session Manager | `4.14.2` |
 | `xfce4-terminal` <br> Xfce4 Terminal | `0.8.9.2` |
-| `xfwm4` <br> Xfce's window manager | `4.14.2` |
+| `xfwm4` <br> Xfce's window manager | `4.14.3` |
 | `lxqt-panel` <br> LXQt Panel | `0.15.1` |
 | `lxqt-runner` <br> Tool used to launch programs quickly by typing their names | `0.15.0` |
 | `xfce4-appfinder` <br> Xfce aplication launcher and finder | `4.15.0` |
