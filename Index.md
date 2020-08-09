@@ -123,7 +123,7 @@
 | `switchboard-plug-bluetooth` <br> Switchboard bluetooth plug | `2.3.2` |
 | `switchboard-plug-datetime` <br> Switchboard date and time plug | `2.1.9` |
 | `switchboard-plug-display` <br> Switchboard display plug | `2.2.2` |
-| `switchboard-plug-keyboard` <br> Switchboard keyboard plug | `2.3.6` |
+| `switchboard-plug-keyboard` <br> Switchboard keyboard plug | `2.4.0` |
 | `switchboard-plug-locale` <br> Switchboard locale plug | `2.5.2` |
 | `switchboard-plug-mouse-touchpad` <br> Switchboard mouse and touchpad plug | `2.4.2` |
 | `switchboard-plug-network` <br> Switchboard network plug | `2.3.1` |
@@ -161,16 +161,16 @@
 | `wingpanel-indicator-datetime` <br> Wingpanel date and time indicator | `2.2.5` |
 | `wingpanel-indicator-keyboard` <br> Wingpanel keyboard indicator | `2.2.1` |
 | `wingpanel-indicator-network` <br> Wingpanel network indicator | `2.2.4` |
-| `wingpanel-indicator-nightlight` <br> Wingpanel nightlight indicator | `2.0.3` |
+| `wingpanel-indicator-nightlight` <br> Wingpanel nightlight indicator | `2.0.4` |
 | `wingpanel-indicator-notifications` <br> Wingpanel notifications indicator | `2.1.4` |
 | `wingpanel-indicator-power` <br> Wingpanel power indicator | `2.1.5` |
 | `wingpanel-indicator-privacy` <br> Wingpanel privacy indicator | `1` |
 | `wingpanel-indicator-session` <br> Wingpanel session indicator | `2.2.8` |
-| `wingpanel-indicator-sound` <br> Wingpanel sound indicator | `2.1.5` |
+| `wingpanel-indicator-sound` <br> Wingpanel sound indicator | `2.1.6` |
 | `xfce4-power-manager` <br> Xfce Power Manager | `1.6.6` |
 | `xfce4-session` <br> Xfce Session Manager | `4.14.2` |
 | `xfce4-terminal` <br> Xfce4 Terminal | `0.8.9.2` |
-| `xfwm4` <br> Xfce's window manager | `4.14.3` |
+| `xfwm4` <br> Xfce's window manager | `4.15.0` |
 | `lxqt-panel` <br> LXQt Panel | `0.15.1` |
 | `lxqt-runner` <br> Tool used to launch programs quickly by typing their names | `0.15.0` |
 | `xfce4-appfinder` <br> Xfce aplication launcher and finder | `4.15.0` |
