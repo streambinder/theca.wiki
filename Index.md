@@ -164,7 +164,6 @@
 | `wingpanel-indicator-nightlight` <br> Wingpanel nightlight indicator | `2.0.4` |
 | `wingpanel-indicator-notifications` <br> Wingpanel notifications indicator | `2.1.4` |
 | `wingpanel-indicator-power` <br> Wingpanel power indicator | `2.1.5` |
-| `wingpanel-indicator-privacy` <br> Wingpanel privacy indicator | `1` |
 | `wingpanel-indicator-session` <br> Wingpanel session indicator | `2.2.8` |
 | `wingpanel-indicator-sound` <br> Wingpanel sound indicator | `2.1.6` |
 | `xfce4-power-manager` <br> Xfce Power Manager | `1.6.6` |
