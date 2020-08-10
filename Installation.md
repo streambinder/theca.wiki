@@ -25,6 +25,10 @@ As switching between different Desktop Environments very easily leads to lot of 
 
 - Follow the standard procedure to install a fresh **Budgie-based** Solus installation.
 - Reboot and enter the terminal, adding the Theca repository as suggested above.
+- Update repositories indexes:
+```bash
+eopkg ur
+```
 - Install the desired DE (*e.g.*, Pantheon Desktop):
 ```bash
 eopkg it -y -c desktop.pantheon
