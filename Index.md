@@ -2,14 +2,14 @@
 
  | Name | Version |
  | :--- | ------: |
-| `at-libxfce4util` <br> Xfce4 utility library | `4.14.0` |
+| `at-libxfce4util` <br> Xfce4 utility library | `4.15.2` |
 | `bcc` <br> Tools for BPF-based Linux IO analysis, networking, monitoring, and more | `0.15.0` |
 | `blackbox` <br> An X11 Window manager | `0.70.1` |
 | `cerbere` <br> A simple service to ensure uptime of essential processes | `2.5.1` |
 | `chopper` <br> Share all-sizes files using reconstructable manifests | `3` |
 | `cinnamon-applet-qredshift` <br> Redshift applet for Linux Cinnamon | `20190829` |
 | `cinnamon-applet-redshift` <br> Redshift applet for Linux Cinnamon | `20200404` |
-| `cinnamon-desktop` <br> The cinnamon-desktop library and common settings schemas for the cinnamon desktop | `4.6.3` |
+| `cinnamon-desktop` <br> The cinnamon-desktop library and common settings schemas for the cinnamon desktop | `4.6.4` |
 | `cinnamon-menus` <br> The cinnamon-menu library | `4.6.1` |
 | `cinnamon-translations` <br> Cinnamon Translations | `4.6.2` |
 | `conky-manager2` <br> Conky Manager 2 - a newer conky config manager | `2.7` |
@@ -50,7 +50,7 @@
 | `pantheon-code` <br> Pantheon code editor app | `3.4.1` |
 | `pantheon-default-settings` <br> Pantheon default settings | `5.1.2` |
 | `pantheon-dpms-helper` <br> DPMS settings found in org.pantheon.dpms | `1.0` |
-| `pantheon-files` <br> The simple, powerful, and sexy file manager from elementary | `4.4.4` |
+| `pantheon-files` <br> The simple, powerful, and sexy file manager from elementary | `4.5.0` |
 | `pantheon-icons` <br> Named, vector icons for elementary OS | `5.3.1` |
 | `pantheon-music` <br> Pantheon music app | `5.0.5` |
 | `pantheon-onboarding` <br> Pantheon onboarding app | `1.2.1` |
@@ -83,16 +83,16 @@
 | `timeshift` <br> System restore tool for Linux. | `20.03` |
 | `ungoogled-chromium` <br> Google Chromium, sans integration with Google | `83.0.4103.97` |
 | `variety-slideshow` <br> A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
-| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.47.3` |
+| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.48.0` |
 | `webpin` <br> A simple app to pin websites on the desktop | `1.0.4` |
 | `wmctrl` <br> wmctrl is a UNIX/Linux command line tool to interact with an EWMH/NetWM compatible X Window Manager | `1.07` |
-| `xapps` <br> Cross-desktop libraries and common resources | `1.8.8` |
+| `xapps` <br> Cross-desktop libraries and common resources | `1.8.9` |
 | `xfce4-dev-tools` <br> Xfce Developer Tools | `4.14.0` |
 | `appstream` <br> Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.12.11` |
 | `awesomewm` <br> Awesome window manager | `4.3` |
 | `binwalk` <br> Firmware Analysis Tool | `2.2.0` |
 | `cinnamon-screensaver` <br> Cinnamon screensaver | `4.6.0` |
-| `cinnamon-session` <br> Cinnamon session | `4.6.1` |
+| `cinnamon-session` <br> Cinnamon session | `4.6.2` |
 | `cinnamon-settings-daemon` <br> The settings daemon for the Cinnamon desktop | `4.6.4` |
 | `gala` <br> Pantheon window and compositing manager | `3.3.2` |
 | `gsignond-plugin-lastfm` <br> LastFM plugin for gSSO | `0.2.0` |
@@ -101,19 +101,19 @@
 | `libqtxdg` <br> Qt implementation of freedesktop.org xdg specs | `3.5.0` |
 | `lxqt-themes` <br> Themes, graphics and icons for LXQt | `0.15.0` |
 | `menu-cache` <br> Library used to read freedesktop.org menus | `1.1.0` |
-| `muffin` <br> Cinnamon window manager based on Mutter | `4.6.2` |
-| `nemo` <br> File browser for Cinnamon | `4.6.4` |
+| `muffin` <br> Cinnamon window manager based on Mutter | `4.6.3` |
+| `nemo` <br> File browser for Cinnamon | `4.6.5` |
 | `pantheon-tweaks` <br> Pantheon customization tool | `0.0.1` |
 | `python-cairocffi` <br> CFFI-based cairo bindings for Python | `1.1.0` |
 | `python-tinycss2` <br> Low-level CSS parser for Python | `1.0.2` |
 | `qtermwidget` <br> The terminal widget for QTerminal | `0.15.0` |
 | `xfconf` <br> Xfce configuration storage system | `4.14.3` |
 | `youtube-dlg` <br> youtube-dlg (or youtube-dl-gui), is a GUI of the popular youtube-dl. | `0.4` |
-| `cinnamon-control-center` <br> A collection of configuration plugins used in cinnamon-settings | `4.6.1` |
+| `cinnamon-control-center` <br> A collection of configuration plugins used in cinnamon-settings | `4.6.2` |
 | `cjs` <br> The Cinnamon Javascript interpreter | `4.6.0` |
 | `libfm-qt` <br> Core library of PCManFM-Qt (Qt binding for libfm) | `0.15.1` |
 | `liblxqt` <br> Core utility library for all LXQt components | `0.15.1` |
-| `libxfce4ui` <br> Widgets library for the Xfce desktop environment | `4.14.1` |
+| `libxfce4ui` <br> Widgets library for the Xfce desktop environment | `4.15.3` |
 | `lxqt-qtplugin` <br> LXQt Qt platform integration plugin | `0.15.1` |
 | `python-cssselect2` <br> CSS selectors for Python ElementTree | `0.3.0` |
 | `qterminal` <br> A lightweight Qt-based terminal emulator | `0.15.0` |
@@ -139,7 +139,7 @@
 | `switchboard-plug-useraccounts` <br> Switchboard user accounts plug | `2.3.1` |
 | `ubuntu-budgie-extras` <br> Shared component of budgie-extras applets | `1.0.2` |
 | `wingpanel` <br> Stylish top panel that holds indicators and spawns the application launcher | `2.3.2` |
-| `cinnamon` <br> A Linux desktop featuring a traditional layout, built from modern technology and introducing brand new innovative features | `4.6.6` |
+| `cinnamon` <br> A Linux desktop featuring a traditional layout, built from modern technology and introducing brand new innovative features | `4.6.7` |
 | `exo` <br> Application library for the Xfce desktop environment | `0.12.11` |
 | `garcon` <br> Xfce freedesktop.org compliant menu library | `0.7.0` |
 | `libsysstat` <br> Library used to query system info and statistics | `0.4.3` |
@@ -167,9 +167,9 @@
 | `wingpanel-indicator-session` <br> Wingpanel session indicator | `2.2.8` |
 | `wingpanel-indicator-sound` <br> Wingpanel sound indicator | `2.1.6` |
 | `xfce4-power-manager` <br> Xfce Power Manager | `1.6.6` |
-| `xfce4-session` <br> Xfce Session Manager | `4.14.2` |
+| `xfce4-session` <br> Xfce Session Manager | `4.15.0` |
 | `xfce4-terminal` <br> Xfce4 Terminal | `0.8.9.2` |
-| `xfwm4` <br> Xfce's window manager | `4.15.0` |
+| `xfwm4` <br> Xfce's window manager | `4.15.1` |
 | `lxqt-panel` <br> LXQt Panel | `0.15.1` |
 | `lxqt-runner` <br> Tool used to launch programs quickly by typing their names | `0.15.0` |
 | `xfce4-appfinder` <br> Xfce aplication launcher and finder | `4.15.0` |
