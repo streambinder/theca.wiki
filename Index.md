@@ -3,7 +3,7 @@
  | Name | Version |
  | :--- | ------: |
 | `at-libxfce4util` <br> Xfce4 utility library | `4.15.2` |
-| `bcc` <br> Tools for BPF-based Linux IO analysis, networking, monitoring, and more | `0.15.0` |
+| `bcc` <br> Tools for BPF-based Linux IO analysis, networking, monitoring, and more | `0.16.0` |
 | `blackbox` <br> An X11 Window manager | `0.70.1` |
 | `cerbere` <br> A simple service to ensure uptime of essential processes | `2.5.1` |
 | `chopper` <br> Share all-sizes files using reconstructable manifests | `3` |
@@ -36,7 +36,7 @@
 | `megacmd` <br> Command-line interactive and scriptable application to access MEGA | `1.1.0` |
 | `melody` <br> A music player for listening to local music files, online radios and audio CDs | `2.2.1` |
 | `midori` <br> Midori Web Browser - a lightweight, fast and free web browser using WebKit and GTK+ | `9.0` |
-| `minify` <br> Go minifiers for web formats | `2.8.0` |
+| `minify` <br> Go minifiers for web formats | `2.9.0` |
 | `mozjs52` <br> JS is Mozilla's JavaScript engine written in C/C++ | `52.9.0` |
 | `nload` <br> Monitors network traffic and bandwidth usage. | `0.7.4` |
 | `notejot` <br> Notesjot Sticky Notes | `1.6.3` |
@@ -83,7 +83,7 @@
 | `timeshift` <br> System restore tool for Linux. | `20.03` |
 | `ungoogled-chromium` <br> Google Chromium, sans integration with Google | `83.0.4103.97` |
 | `variety-slideshow` <br> A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
-| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.48.0` |
+| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.48.2` |
 | `webpin` <br> A simple app to pin websites on the desktop | `1.0.4` |
 | `wmctrl` <br> wmctrl is a UNIX/Linux command line tool to interact with an EWMH/NetWM compatible X Window Manager | `1.07` |
 | `xapps` <br> Cross-desktop libraries and common resources | `1.8.9` |
@@ -141,7 +141,7 @@
 | `wingpanel` <br> Stylish top panel that holds indicators and spawns the application launcher | `2.3.2` |
 | `cinnamon` <br> A Linux desktop featuring a traditional layout, built from modern technology and introducing brand new innovative features | `4.6.7` |
 | `exo` <br> Application library for the Xfce desktop environment | `0.12.11` |
-| `garcon` <br> Xfce freedesktop.org compliant menu library | `0.7.0` |
+| `garcon` <br> Xfce freedesktop.org compliant menu library | `0.7.1` |
 | `libsysstat` <br> Library used to query system info and statistics | `0.4.3` |
 | `lxqt-about` <br> Dialogue window providing information about LXQt and the system it's running on | `0.15.0` |
 | `lxqt-admin` <br> LXQt system administration tool | `0.15.0` |
@@ -172,7 +172,7 @@
 | `xfwm4` <br> Xfce's window manager | `4.15.1` |
 | `lxqt-panel` <br> LXQt Panel | `0.15.1` |
 | `lxqt-runner` <br> Tool used to launch programs quickly by typing their names | `0.15.0` |
-| `xfce4-appfinder` <br> Xfce aplication launcher and finder | `4.15.0` |
+| `xfce4-appfinder` <br> Xfce aplication launcher and finder | `4.15.1` |
 | `xfce4-panel` <br> Xfce's panel | `4.14.4` |
 | `xfce4-settings` <br> Xfce Settings | `4.14.3` |
 | `xfdesktop` <br> Xfce's desktop manager | `4.15.0` |
@@ -180,7 +180,7 @@
 | `xfce-default-settings` <br> XFCE Default Settings | `1` |
 | `xfce4-notifyd` <br> XFCE4 Notification Daemon | `0.6.1` |
 | `xfce4-pulseaudio-plugin` <br> XFCE Pulseaudio Plugin | `0.4.3` |
-| `arc-theme` <br> Arc GTK Theme | `20200513` |
+| `arc-theme` <br> Arc GTK Theme | `20200819` |
 | `compton-conf` <br> Compton Configuration GUI | `0.15.0` |
-| `featherpad` <br> FeatherPad is a lightweight Qt5 plain-text editor. | `0.14.2` |
+| `featherpad` <br> FeatherPad is a lightweight Qt5 plain-text editor. | `0.15.0` |
 | `screengrab` <br> Crossplatform tool for fast making screenshots. | `2.0.1` |
