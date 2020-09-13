@@ -66,7 +66,7 @@
 | `pantheon-wallpapers` <br> Pantheon wallpapers | `5.5.0` |
 | `paperboy` <br> IMAP email checker and GTK notifier | `6` |
 | `pocillo-gtk-theme` <br> Material Design GTK Theme | `0.6` |
-| `pytest-isort` <br> py.test plugin to check import ordering using isort | `1.1.0` |
+| `pytest-isort` <br> py.test plugin to check import ordering using isort | `1.2.0` |
 | `python-pam` <br> Python PAM module | `1.8.4` |
 | `python-svgwrite` <br> Python Package to write SVG files | `1.4` |
 | `python-tinycss` <br> CSS parser for Python | `0.4` |
