@@ -36,7 +36,7 @@
 | `megacmd` <br> Command-line interactive and scriptable application to access MEGA | `1.1.0` |
 | `melody` <br> A music player for listening to local music files, online radios and audio CDs | `2.2.1` |
 | `midori` <br> Midori Web Browser - a lightweight, fast and free web browser using WebKit and GTK+ | `9.0` |
-| `minify` <br> Go minifiers for web formats | `2.9.0` |
+| `minify` <br> Go minifiers for web formats | `2.9.4` |
 | `mozjs52` <br> JS is Mozilla's JavaScript engine written in C/C++ | `52.9.0` |
 | `nload` <br> Monitors network traffic and bandwidth usage. | `0.7.4` |
 | `notejot` <br> Notesjot Sticky Notes | `1.6.3` |
@@ -44,7 +44,7 @@
 | `pantheon-agent-geoclue2` <br> Pantheon Location Services Agent | `1.0.4` |
 | `pantheon-agent-polkit` <br> Pantheon Polkit Agent | `1.0.3` |
 | `pantheon-calculator` <br> Pantheon calculator app | `1.5.5` |
-| `pantheon-calendar` <br> Pantheon calendar app | `5.0.6` |
+| `pantheon-calendar` <br> Pantheon calendar app | `5.1.0` |
 | `pantheon-camera` <br> Pantheon camera app | `1.0.6` |
 | `pantheon-capnet-assist` <br> Pantheon Captive Portal Assistant | `2.2.5` |
 | `pantheon-code` <br> Pantheon code editor app | `3.4.1` |
@@ -74,7 +74,7 @@
 | `qview` <br> qView Image Viewer | `3.0` |
 | `sideload` <br> Sideload - Flatpak Installer | `1.1.1` |
 | `skippy-xd` <br> Skippy-XD | `1` |
-| `sleuthkit` <br> The Sleuth Kit (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data. | `4.9.0` |
+| `sleuthkit` <br> The Sleuth Kit (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data. | `4.10.0` |
 | `solbump` <br> Automatic eopkg package files updating system | `3` |
 | `spotitube` <br> Shell application to incrementally download from Spotify into local folder | `28` |
 | `stemmer` <br> Snowball stemming algorithms, development kit | `2.0.0` |
@@ -83,10 +83,10 @@
 | `timeshift` <br> System restore tool for Linux. | `20.03` |
 | `ungoogled-chromium` <br> Google Chromium, sans integration with Google | `83.0.4103.97` |
 | `variety-slideshow` <br> A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
-| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.48.2` |
+| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.49.0` |
 | `webpin` <br> A simple app to pin websites on the desktop | `1.0.4` |
 | `wmctrl` <br> wmctrl is a UNIX/Linux command line tool to interact with an EWMH/NetWM compatible X Window Manager | `1.07` |
-| `xapps` <br> Cross-desktop libraries and common resources | `1.8.9` |
+| `xapps` <br> Cross-desktop libraries and common resources | `1.8.10` |
 | `xfce4-dev-tools` <br> Xfce Developer Tools | `4.14.0` |
 | `appstream` <br> Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.12.11` |
 | `awesomewm` <br> Awesome window manager | `4.3` |
@@ -123,10 +123,10 @@
 | `switchboard-plug-bluetooth` <br> Switchboard bluetooth plug | `2.3.2` |
 | `switchboard-plug-datetime` <br> Switchboard date and time plug | `2.1.9` |
 | `switchboard-plug-display` <br> Switchboard display plug | `2.2.2` |
-| `switchboard-plug-keyboard` <br> Switchboard keyboard plug | `2.4.0` |
+| `switchboard-plug-keyboard` <br> Switchboard keyboard plug | `2.4.1` |
 | `switchboard-plug-locale` <br> Switchboard locale plug | `2.5.2` |
 | `switchboard-plug-mouse-touchpad` <br> Switchboard mouse and touchpad plug | `2.4.2` |
-| `switchboard-plug-network` <br> Switchboard network plug | `2.3.1` |
+| `switchboard-plug-network` <br> Switchboard network plug | `2.3.2` |
 | `switchboard-plug-notifications` <br> Switchboard notifications plug | `2.1.7` |
 | `switchboard-plug-onlineaccounts` <br> Switchboard online accounts plug | `2.0.1` |
 | `switchboard-plug-pantheon-shell` <br> Switchboard desktop plug | `2.8.4` |
@@ -135,8 +135,8 @@
 | `switchboard-plug-printers` <br> Switchboard printers plug | `2.1.9` |
 | `switchboard-plug-security-privacy` <br> Switchboard security and privacy plug | `2.2.4` |
 | `switchboard-plug-sharing` <br> Switchboard sharing plug | `2.1.4` |
-| `switchboard-plug-sound` <br> Switchboard sound plug | `2.2.4` |
-| `switchboard-plug-useraccounts` <br> Switchboard user accounts plug | `2.3.1` |
+| `switchboard-plug-sound` <br> Switchboard sound plug | `2.2.5` |
+| `switchboard-plug-useraccounts` <br> Switchboard user accounts plug | `2.3.2` |
 | `ubuntu-budgie-extras` <br> Shared component of budgie-extras applets | `1.0.2` |
 | `wingpanel` <br> Stylish top panel that holds indicators and spawns the application launcher | `2.3.2` |
 | `cinnamon` <br> A Linux desktop featuring a traditional layout, built from modern technology and introducing brand new innovative features | `4.6.7` |
@@ -163,7 +163,7 @@
 | `wingpanel-indicator-network` <br> Wingpanel network indicator | `2.2.4` |
 | `wingpanel-indicator-nightlight` <br> Wingpanel nightlight indicator | `2.0.4` |
 | `wingpanel-indicator-notifications` <br> Wingpanel notifications indicator | `2.1.4` |
-| `wingpanel-indicator-power` <br> Wingpanel power indicator | `2.1.5` |
+| `wingpanel-indicator-power` <br> Wingpanel power indicator | `2.2.0` |
 | `wingpanel-indicator-session` <br> Wingpanel session indicator | `2.2.8` |
 | `wingpanel-indicator-sound` <br> Wingpanel sound indicator | `2.1.6` |
 | `xfce4-power-manager` <br> Xfce Power Manager | `1.6.6` |
