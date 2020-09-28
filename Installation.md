@@ -6,13 +6,6 @@ The enablement is done using the `eopkg` toolset:
 eopkg add-repo Theca https://solus.davidepucci.it/eopkg-index.xml.xz
 ```
 
-If getting a specific repository release is desired instead:
-
-```bash
-tag="https://github.com/streambinder/theca/releases/download/v1"
-eopkg add-repo Theca "${tag}/eopkg-index.xml.xz
-```
-
 ### Use unstable version
 
 ```bash
