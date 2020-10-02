@@ -137,7 +137,7 @@
 | `switchboard-plug-sharing` <br> Switchboard sharing plug | `2.1.4` |
 | `switchboard-plug-sound` <br> Switchboard sound plug | `2.2.5` |
 | `switchboard-plug-useraccounts` <br> Switchboard user accounts plug | `2.3.2` |
-| `ubuntu-budgie-extras` <br> Shared component of budgie-extras applets | `1.0.2` |
+| `ubuntu-budgie-extras` <br> Shared component of budgie-extras applets | `1.1.0` |
 | `wingpanel` <br> Stylish top panel that holds indicators and spawns the application launcher | `2.3.2` |
 | `cinnamon` <br> A Linux desktop featuring a traditional layout, built from modern technology and introducing brand new innovative features | `4.6.7` |
 | `exo` <br> Application library for the Xfce desktop environment | `0.12.11` |
