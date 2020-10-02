@@ -36,7 +36,7 @@
 | `megacmd` <br> Command-line interactive and scriptable application to access MEGA | `1.1.0` |
 | `melody` <br> A music player for listening to local music files, online radios and audio CDs | `2.2.1` |
 | `midori` <br> Midori Web Browser - a lightweight, fast and free web browser using WebKit and GTK+ | `9.0` |
-| `minify` <br> Go minifiers for web formats | `2.9.5` |
+| `minify` <br> Go minifiers for web formats | `2.9.7` |
 | `mozjs52` <br> JS is Mozilla's JavaScript engine written in C/C++ | `52.9.0` |
 | `nload` <br> Monitors network traffic and bandwidth usage. | `0.7.4` |
 | `notejot` <br> Notesjot Sticky Notes | `1.6.3` |
@@ -76,7 +76,7 @@
 | `skippy-xd` <br> Skippy-XD | `1` |
 | `sleuthkit` <br> The Sleuth Kit (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data. | `4.10.0` |
 | `solbump` <br> Automatic eopkg package files updating system | `3` |
-| `spotitube` <br> Shell application to incrementally download from Spotify into local folder | `28` |
+| `spotitube` <br> Synchronize your Spotify collections downloading from external providers | `28` |
 | `stemmer` <br> Snowball stemming algorithms, development kit | `2.0.0` |
 | `subnetcalc` <br> IP address calculator | `2.4.16` |
 | `switchboard` <br> Pantheon extensible System Settings app designed | `2.4.0` |
