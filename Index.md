@@ -75,7 +75,7 @@
 | `sideload` <br> Sideload - Flatpak Installer | `1.1.1` |
 | `skippy-xd` <br> Skippy-XD | `1` |
 | `sleuthkit` <br> The Sleuth Kit (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data. | `4.10.0` |
-| `solbump` <br> Automatic eopkg package files updating system | `3` |
+| `solbump` <br> Automatic eopkg package files updating system | `4` |
 | `spotitube` <br> Synchronize your Spotify collections downloading from external providers | `28` |
 | `stemmer` <br> Snowball stemming algorithms, development kit | `2.0.0` |
 | `subnetcalc` <br> IP address calculator | `2.4.16` |
