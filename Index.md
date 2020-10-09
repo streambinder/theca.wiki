@@ -44,7 +44,7 @@
 | `pantheon-agent-geoclue2` <br> Pantheon Location Services Agent | `1.0.4` |
 | `pantheon-agent-polkit` <br> Pantheon Polkit Agent | `1.0.3` |
 | `pantheon-calculator` <br> Pantheon calculator app | `1.5.5` |
-| `pantheon-calendar` <br> Pantheon calendar app | `5.1.0` |
+| `pantheon-calendar` <br> Pantheon calendar app | `5.1.1` |
 | `pantheon-camera` <br> Pantheon camera app | `1.0.6` |
 | `pantheon-capnet-assist` <br> Pantheon Captive Portal Assistant | `2.2.5` |
 | `pantheon-code` <br> Pantheon code editor app | `3.4.1` |
@@ -75,7 +75,7 @@
 | `sideload` <br> Sideload - Flatpak Installer | `1.1.1` |
 | `skippy-xd` <br> Skippy-XD | `1` |
 | `sleuthkit` <br> The Sleuth Kit (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data. | `4.10.0` |
-| `solbump` <br> Automatic eopkg package files updating system | `4` |
+| `solbump` <br> Automatic eopkg package files updating system | `5` |
 | `spotitube` <br> Synchronize your Spotify collections downloading from external providers | `28` |
 | `stemmer` <br> Snowball stemming algorithms, development kit | `2.0.0` |
 | `subnetcalc` <br> IP address calculator | `2.4.16` |
@@ -83,7 +83,7 @@
 | `timeshift` <br> System restore tool for Linux. | `20.03` |
 | `ungoogled-chromium` <br> Google Chromium, sans integration with Google | `83.0.4103.97` |
 | `variety-slideshow` <br> A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
-| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.49.3` |
+| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.50.0` |
 | `webpin` <br> A simple app to pin websites on the desktop | `1.0.4` |
 | `wmctrl` <br> wmctrl is a UNIX/Linux command line tool to interact with an EWMH/NetWM compatible X Window Manager | `1.07` |
 | `xapps` <br> Cross-desktop libraries and common resources | `1.8.10` |
@@ -120,13 +120,13 @@
 | `switchboard-plug-a11y` <br> Switchboard Universal Access plug | `2.2.0` |
 | `switchboard-plug-about` <br> Switchboard about plug | `2.6.3` |
 | `switchboard-plug-applications` <br> Switchboard applications plug | `2.1.7` |
-| `switchboard-plug-bluetooth` <br> Switchboard bluetooth plug | `2.3.2` |
+| `switchboard-plug-bluetooth` <br> Switchboard bluetooth plug | `2.3.3` |
 | `switchboard-plug-datetime` <br> Switchboard date and time plug | `2.1.9` |
 | `switchboard-plug-display` <br> Switchboard display plug | `2.2.2` |
 | `switchboard-plug-keyboard` <br> Switchboard keyboard plug | `2.4.1` |
 | `switchboard-plug-locale` <br> Switchboard locale plug | `2.5.2` |
 | `switchboard-plug-mouse-touchpad` <br> Switchboard mouse and touchpad plug | `2.4.2` |
-| `switchboard-plug-network` <br> Switchboard network plug | `2.3.2` |
+| `switchboard-plug-network` <br> Switchboard network plug | `2.3.3` |
 | `switchboard-plug-notifications` <br> Switchboard notifications plug | `2.1.7` |
 | `switchboard-plug-onlineaccounts` <br> Switchboard online accounts plug | `2.0.1` |
 | `switchboard-plug-pantheon-shell` <br> Switchboard desktop plug | `2.8.4` |
@@ -165,7 +165,7 @@
 | `wingpanel-indicator-notifications` <br> Wingpanel notifications indicator | `2.1.4` |
 | `wingpanel-indicator-power` <br> Wingpanel power indicator | `2.2.0` |
 | `wingpanel-indicator-session` <br> Wingpanel session indicator | `2.2.8` |
-| `wingpanel-indicator-sound` <br> Wingpanel sound indicator | `2.1.6` |
+| `wingpanel-indicator-sound` <br> Wingpanel sound indicator | `2.1.7` |
 | `xfce4-power-manager` <br> Xfce Power Manager | `1.6.6` |
 | `xfce4-session` <br> Xfce Session Manager | `4.15.0` |
 | `xfce4-terminal` <br> Xfce4 Terminal | `0.8.9.2` |
