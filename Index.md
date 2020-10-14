@@ -17,7 +17,7 @@
 | `cronie` <br> Cronie cron daemon project | `1.5.5` |
 | `dwm` <br> dwm is a dynamic window manager for X | `6.2` |
 | `figlet` <br> FIGlet - display large characters made up of ordinary screen characters | `2.2.5` |
-| `fondo` <br> Wallpaper app for Gnome | `1.3.9` |
+| `fondo` <br> Wallpaper app for Gnome | `1.3.10` |
 | `font-open-sans-ttf` <br> Google's sans-serif family Open Sans font | `20200720` |
 | `font-roboto-mono-ttf` <br> Google's signature family of fonts | `20200720` |
 | `gsasl` <br> GNU SASL command line utility | `1.8.0` |
@@ -180,7 +180,7 @@
 | `xfce-default-settings` <br> XFCE Default Settings | `1` |
 | `xfce4-notifyd` <br> XFCE4 Notification Daemon | `0.6.1` |
 | `xfce4-pulseaudio-plugin` <br> XFCE Pulseaudio Plugin | `0.4.3` |
-| `arc-theme` <br> Arc GTK Theme | `20200819` |
+| `arc-theme` <br> Arc GTK Theme | `20201013` |
 | `compton-conf` <br> Compton Configuration GUI | `0.15.0` |
 | `featherpad` <br> FeatherPad is a lightweight Qt5 plain-text editor. | `0.15.0` |
 | `screengrab` <br> Crossplatform tool for fast making screenshots. | `2.0.1` |
