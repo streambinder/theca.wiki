@@ -36,7 +36,7 @@
 | `megacmd` <br> Command-line interactive and scriptable application to access MEGA | `1.1.0` |
 | `melody` <br> A music player for listening to local music files, online radios and audio CDs | `2.2.1` |
 | `midori` <br> Midori Web Browser - a lightweight, fast and free web browser using WebKit and GTK+ | `9.0` |
-| `minify` <br> Go minifiers for web formats | `2.9.7` |
+| `minify` <br> Go minifiers for web formats | `2.9.9` |
 | `mozjs52` <br> JS is Mozilla's JavaScript engine written in C/C++ | `52.9.0` |
 | `nload` <br> Monitors network traffic and bandwidth usage. | `0.7.4` |
 | `notejot` <br> Notesjot Sticky Notes | `1.6.3` |
@@ -83,7 +83,7 @@
 | `timeshift` <br> System restore tool for Linux. | `20.03` |
 | `ungoogled-chromium` <br> Google Chromium, sans integration with Google | `83.0.4103.97` |
 | `variety-slideshow` <br> A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
-| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.50.0` |
+| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.50.1` |
 | `webpin` <br> A simple app to pin websites on the desktop | `1.0.4` |
 | `wmctrl` <br> wmctrl is a UNIX/Linux command line tool to interact with an EWMH/NetWM compatible X Window Manager | `1.07` |
 | `xapps` <br> Cross-desktop libraries and common resources | `1.8.10` |
@@ -172,7 +172,7 @@
 | `xfwm4` <br> Xfce's window manager | `4.15.1` |
 | `lxqt-panel` <br> LXQt Panel | `0.15.1` |
 | `lxqt-runner` <br> Tool used to launch programs quickly by typing their names | `0.15.0` |
-| `xfce4-appfinder` <br> Xfce aplication launcher and finder | `4.15.1` |
+| `xfce4-appfinder` <br> Xfce aplication launcher and finder | `4.15.2` |
 | `xfce4-panel` <br> Xfce's panel | `4.14.4` |
 | `xfce4-settings` <br> Xfce Settings | `4.14.3` |
 | `xfdesktop` <br> Xfce's desktop manager | `4.15.0` |
