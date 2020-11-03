@@ -22,6 +22,7 @@
 | `font-roboto-mono-ttf` <br> Google's signature family of fonts | `20200720` |
 | `gsasl` <br> GNU SASL command line utility | `1.8.0` |
 | `gsignond` <br> SignOn Daemon (GLib) | `1.2.0` |
+| `hardinfo` <br> System profiler and benchmark tool for Linux systems | `0.6` |
 | `hydra` <br> A very fast network logon cracker which support many different services | `9.1` |
 | `iceauth` <br> ICE authority file utility | `1.0.8` |
 | `libfm-extra` <br> A glib/gio-based lib used to develop file managers | `1.3.1` |
@@ -81,6 +82,7 @@
 | `subnetcalc` <br> IP address calculator | `2.4.16` |
 | `switchboard` <br> Pantheon extensible System Settings app designed | `2.4.0` |
 | `timeshift` <br> System restore tool for Linux. | `20.03` |
+| `uget-integrator` <br> Integrate uGet Download Manager with web browsers | `1.0.0` |
 | `ungoogled-chromium` <br> Google Chromium, sans integration with Google | `83.0.4103.97` |
 | `variety-slideshow` <br> A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
 | `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.50.1` |
