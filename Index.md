@@ -42,7 +42,7 @@
 | `nload` <br> Monitors network traffic and bandwidth usage. | `0.7.4` |
 | `notejot` <br> Notesjot Sticky Notes | `1.6.3` |
 | `numlockx` <br> Turns on the numlock key in X11 | `1.2` |
-| `nuntius` <br> IMAP email checker and GTK notifier | `6` |
+| `nuntius` <br> IMAP email checker and GTK notifier | `7` |
 | `pantheon-agent-geoclue2` <br> Pantheon Location Services Agent | `1.0.4` |
 | `pantheon-agent-polkit` <br> Pantheon Polkit Agent | `1.0.3` |
 | `pantheon-calculator` <br> Pantheon calculator app | `1.5.5` |
