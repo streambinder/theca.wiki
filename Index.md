@@ -42,6 +42,7 @@
 | `nload` <br> Monitors network traffic and bandwidth usage. | `0.7.4` |
 | `notejot` <br> Notesjot Sticky Notes | `1.6.3` |
 | `numlockx` <br> Turns on the numlock key in X11 | `1.2` |
+| `nuntius` <br> IMAP email checker and GTK notifier | `6` |
 | `pantheon-agent-geoclue2` <br> Pantheon Location Services Agent | `1.0.4` |
 | `pantheon-agent-polkit` <br> Pantheon Polkit Agent | `1.0.3` |
 | `pantheon-calculator` <br> Pantheon calculator app | `1.5.5` |
@@ -65,7 +66,6 @@
 | `pantheon-terminal` <br> A super lightweight, beautiful, and simple terminal. | `5.5.2` |
 | `pantheon-videos` <br> Pantheon video player app | `2.7.2` |
 | `pantheon-wallpapers` <br> Pantheon wallpapers | `5.5.0` |
-| `paperboy` <br> IMAP email checker and GTK notifier | `6` |
 | `pocillo-gtk-theme` <br> Material Design GTK Theme | `0.6` |
 | `pytest-isort` <br> py.test plugin to check import ordering using isort | `1.2.0` |
 | `python-pam` <br> Python PAM module | `1.8.4` |
