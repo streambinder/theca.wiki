@@ -1,5 +1,5 @@
 1. [About](About)
 2. [Installation](Installation)
 3. [Infrastructure](Infrastructure)
-4. [Solbump](Solbump)
+4. [Traho](Traho)
 5. [Index](Index)
