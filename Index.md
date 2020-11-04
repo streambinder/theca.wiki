@@ -76,12 +76,12 @@
 | `sideload` <br> Sideload - Flatpak Installer | `1.1.1` |
 | `skippy-xd` <br> Skippy-XD | `1` |
 | `sleuthkit` <br> The Sleuth Kit (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data. | `4.10.0` |
-| `solbump` <br> Automatic eopkg package files updating system | `5` |
 | `spotitube` <br> Synchronize your Spotify collections downloading from external providers | `30` |
 | `stemmer` <br> Snowball stemming algorithms, development kit | `2.0.0` |
 | `subnetcalc` <br> IP address calculator | `2.4.16` |
 | `switchboard` <br> Pantheon extensible System Settings app designed | `2.4.0` |
 | `timeshift` <br> System restore tool for Linux. | `20.03` |
+| `traho` <br> Automatic eopkg package files updating system | `6` |
 | `uget-integrator` <br> Integrate uGet Download Manager with web browsers | `1.0.0` |
 | `ungoogled-chromium` <br> Google Chromium, sans integration with Google | `83.0.4103.97` |
 | `variety-slideshow` <br> A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
