@@ -143,7 +143,7 @@
 | `wingpanel` <br> Stylish top panel that holds indicators and spawns the application launcher | `2.3.2` |
 | `cinnamon` <br> A Linux desktop featuring a traditional layout, built from modern technology and introducing brand new innovative features | `4.6.7` |
 | `exo` <br> Application library for the Xfce desktop environment | `0.12.11` |
-| `garcon` <br> Xfce freedesktop.org compliant menu library | `0.7.1` |
+| `garcon` <br> Xfce freedesktop.org compliant menu library | `0.7.2` |
 | `libsysstat` <br> Library used to query system info and statistics | `0.4.3` |
 | `lxqt-about` <br> Dialogue window providing information about LXQt and the system it's running on | `0.15.0` |
 | `lxqt-admin` <br> LXQt system administration tool | `0.15.0` |
@@ -169,15 +169,15 @@
 | `wingpanel-indicator-session` <br> Wingpanel session indicator | `2.2.8` |
 | `wingpanel-indicator-sound` <br> Wingpanel sound indicator | `2.1.7` |
 | `xfce4-power-manager` <br> Xfce Power Manager | `1.6.6` |
-| `xfce4-session` <br> Xfce Session Manager | `4.15.0` |
+| `xfce4-session` <br> Xfce Session Manager | `4.15.1` |
 | `xfce4-terminal` <br> Xfce4 Terminal | `0.8.9.2` |
-| `xfwm4` <br> Xfce's window manager | `4.15.1` |
+| `xfwm4` <br> Xfce's window manager | `4.15.3` |
 | `lxqt-panel` <br> LXQt Panel | `0.15.1` |
 | `lxqt-runner` <br> Tool used to launch programs quickly by typing their names | `0.15.0` |
 | `xfce4-appfinder` <br> Xfce aplication launcher and finder | `4.15.2` |
 | `xfce4-panel` <br> Xfce's panel | `4.14.4` |
 | `xfce4-settings` <br> Xfce Settings | `4.14.3` |
-| `xfdesktop` <br> Xfce's desktop manager | `4.15.0` |
+| `xfdesktop` <br> Xfce's desktop manager | `4.15.1` |
 | `xfce4-whiskermenu-plugin` <br> Alternate Xfce menu | `2.4.6` |
 | `xfce-default-settings` <br> XFCE Default Settings | `1` |
 | `xfce4-notifyd` <br> XFCE4 Notification Daemon | `0.6.1` |
