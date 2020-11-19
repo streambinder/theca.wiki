@@ -151,7 +151,6 @@
 | `lxqt-globalkeys` <br> Daemon used to register global keyboard shortcuts | `0.16.0` |
 | `lxqt-notificationd` <br> The LXQt notification daemon | `0.16.0` |
 | `lxqt-policykit` <br> The LXQt PolicyKit agent | `0.16.0` |
-| `lxqt-powermanagement` <br> Power management module for LXQt | `0.16.0` |
 | `lxqt-session` <br> The LXQt session manager | `0.16.0` |
 | `pantheon-applications-menu` <br> Pantheon applications menu | `2.7.1` |
 | `pantheon-greeter` <br> LightDM Greeter for Pantheon | `5.0.4` |
@@ -173,6 +172,7 @@
 | `xfce4-terminal` <br> Xfce4 Terminal | `0.8.9.2` |
 | `xfwm4` <br> Xfce's window manager | `4.15.3` |
 | `lxqt-panel` <br> LXQt Panel | `0.16.1` |
+| `lxqt-powermanagement` <br> Power management module for LXQt | `0.16.0` |
 | `lxqt-runner` <br> Tool used to launch programs quickly by typing their names | `0.16.0` |
 | `xfce4-appfinder` <br> Xfce aplication launcher and finder | `4.15.2` |
 | `xfce4-panel` <br> Xfce's panel | `4.14.4` |
