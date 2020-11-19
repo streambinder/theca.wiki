@@ -3,7 +3,7 @@
  | Name | Version |
  | :--- | ------: |
 | `at-libxfce4util` <br> Xfce4 utility library | `4.15.2` |
-| `bcc` <br> Tools for BPF-based Linux IO analysis, networking, monitoring, and more | `0.16.0` |
+| `bcc` <br> Tools for BPF-based Linux IO analysis, networking, monitoring, and more | `0.17.0` |
 | `blackbox` <br> An X11 Window manager | `0.70.1` |
 | `cerbere` <br> A simple service to ensure uptime of essential processes | `2.5.1` |
 | `cinnamon-applet-qredshift` <br> Redshift applet for Linux Cinnamon | `20190829` |
@@ -17,7 +17,7 @@
 | `discindo` <br> Share all-sizes files using reconstructable manifests | `4` |
 | `dwm` <br> dwm is a dynamic window manager for X | `6.2` |
 | `figlet` <br> FIGlet - display large characters made up of ordinary screen characters | `2.2.5` |
-| `fondo` <br> Wallpaper app for Gnome | `1.3.10` |
+| `fondo` <br> Wallpaper app for Gnome | `1.4.0` |
 | `font-open-sans-ttf` <br> Google's sans-serif family Open Sans font | `20200720` |
 | `font-roboto-mono-ttf` <br> Google's signature family of fonts | `20200720` |
 | `gsasl` <br> GNU SASL command line utility | `1.8.0` |
@@ -33,7 +33,7 @@
 | `light-locker` <br> A simple session-locker for LightDM | `1.8.0` |
 | `lightrss` <br> A simple qt based rss feed reader. | `0.4` |
 | `lua-lgi` <br> Dynamic Lua binding to GObject libraries using GObject-Introspection | `0.9.2` |
-| `lxqt-build-tools` <br> Various packaging tools and scripts for LXQt applications | `0.7.0` |
+| `lxqt-build-tools` <br> Various packaging tools and scripts for LXQt applications | `0.8.0` |
 | `megacmd` <br> Command-line interactive and scriptable application to access MEGA | `1.1.0` |
 | `melody` <br> A music player for listening to local music files, online radios and audio CDs | `2.2.1` |
 | `midori` <br> Midori Web Browser - a lightweight, fast and free web browser using WebKit and GTK+ | `9.0` |
@@ -72,20 +72,20 @@
 | `python-svgwrite` <br> Python Package to write SVG files | `1.4` |
 | `python-tinycss` <br> CSS parser for Python | `0.4` |
 | `python2-twodict` <br> Simple two way ordered dictionary for Python | `1.2` |
-| `qview` <br> qView Image Viewer | `3.0` |
+| `qview` <br> qView Image Viewer | `4.0` |
 | `sideload` <br> Sideload - Flatpak Installer | `1.1.1` |
 | `skippy-xd` <br> Skippy-XD | `1` |
-| `sleuthkit` <br> The Sleuth Kit (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data. | `4.10.0` |
+| `sleuthkit` <br> The Sleuth Kit (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data. | `4.10.1` |
 | `spotitube` <br> Synchronize your Spotify collections downloading from external providers | `30` |
 | `stemmer` <br> Snowball stemming algorithms, development kit | `2.0.0` |
-| `subnetcalc` <br> IP address calculator | `2.4.16` |
+| `subnetcalc` <br> IP address calculator | `2.4.17` |
 | `switchboard` <br> Pantheon extensible System Settings app designed | `2.4.0` |
 | `timeshift` <br> System restore tool for Linux. | `20.03` |
 | `traho` <br> Automatic eopkg package files updating system | `6` |
 | `uget-integrator` <br> Integrate uGet Download Manager with web browsers | `1.0.0` |
 | `ungoogled-chromium` <br> Google Chromium, sans integration with Google | `83.0.4103.97` |
 | `variety-slideshow` <br> A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
-| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.50.1` |
+| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.51.1` |
 | `webpin` <br> A simple app to pin websites on the desktop | `1.0.4` |
 | `wmctrl` <br> wmctrl is a UNIX/Linux command line tool to interact with an EWMH/NetWM compatible X Window Manager | `1.07` |
 | `xapps` <br> Cross-desktop libraries and common resources | `1.8.10` |
@@ -100,25 +100,25 @@
 | `gsignond-plugin-lastfm` <br> LastFM plugin for gSSO | `0.2.0` |
 | `gsignond-plugin-oauth` <br> OAuth plugin for gSSO | `1` |
 | `gsignond-plugin-sasl` <br> SASL plugin for gSSO | `1` |
-| `libqtxdg` <br> Qt implementation of freedesktop.org xdg specs | `3.5.0` |
-| `lxqt-themes` <br> Themes, graphics and icons for LXQt | `0.15.0` |
+| `libqtxdg` <br> Qt implementation of freedesktop.org xdg specs | `3.6.0` |
+| `lxqt-themes` <br> Themes, graphics and icons for LXQt | `0.16.0` |
 | `menu-cache` <br> Library used to read freedesktop.org menus | `1.1.0` |
 | `muffin` <br> Cinnamon window manager based on Mutter | `4.6.3` |
 | `nemo` <br> File browser for Cinnamon | `4.6.5` |
 | `pantheon-tweaks` <br> Pantheon customization tool | `0.0.1` |
 | `python-cairocffi` <br> CFFI-based cairo bindings for Python | `1.1.0` |
 | `python-tinycss2` <br> Low-level CSS parser for Python | `1.0.2` |
-| `qtermwidget` <br> The terminal widget for QTerminal | `0.15.0` |
+| `qtermwidget` <br> The terminal widget for QTerminal | `0.16.1` |
 | `xfconf` <br> Xfce configuration storage system | `4.14.3` |
 | `youtube-dlg` <br> youtube-dlg (or youtube-dl-gui), is a GUI of the popular youtube-dl. | `0.4` |
 | `cinnamon-control-center` <br> A collection of configuration plugins used in cinnamon-settings | `4.6.2` |
 | `cjs` <br> The Cinnamon Javascript interpreter | `4.6.0` |
-| `libfm-qt` <br> Core library of PCManFM-Qt (Qt binding for libfm) | `0.15.1` |
-| `liblxqt` <br> Core utility library for all LXQt components | `0.15.1` |
+| `libfm-qt` <br> Core library of PCManFM-Qt (Qt binding for libfm) | `0.16.0` |
+| `liblxqt` <br> Core utility library for all LXQt components | `0.16.0` |
 | `libxfce4ui` <br> Widgets library for the Xfce desktop environment | `4.15.3` |
-| `lxqt-qtplugin` <br> LXQt Qt platform integration plugin | `0.15.1` |
+| `lxqt-qtplugin` <br> LXQt Qt platform integration plugin | `0.16.0` |
 | `python-cssselect2` <br> CSS selectors for Python ElementTree | `0.3.0` |
-| `qterminal` <br> A lightweight Qt-based terminal emulator | `0.15.0` |
+| `qterminal` <br> A lightweight Qt-based terminal emulator | `0.16.1` |
 | `switchboard-plug-a11y` <br> Switchboard Universal Access plug | `2.2.0` |
 | `switchboard-plug-about` <br> Switchboard about plug | `2.6.3` |
 | `switchboard-plug-applications` <br> Switchboard applications plug | `2.1.7` |
@@ -144,18 +144,18 @@
 | `cinnamon` <br> A Linux desktop featuring a traditional layout, built from modern technology and introducing brand new innovative features | `4.6.7` |
 | `exo` <br> Application library for the Xfce desktop environment | `0.12.11` |
 | `garcon` <br> Xfce freedesktop.org compliant menu library | `0.7.2` |
-| `libsysstat` <br> Library used to query system info and statistics | `0.4.3` |
-| `lxqt-about` <br> Dialogue window providing information about LXQt and the system it's running on | `0.15.0` |
-| `lxqt-admin` <br> LXQt system administration tool | `0.15.0` |
-| `lxqt-config` <br> Tools to configure LXQt and the underlying operating system | `0.15.0` |
-| `lxqt-globalkeys` <br> Daemon used to register global keyboard shortcuts | `0.15.0` |
-| `lxqt-notificationd` <br> The LXQt notification daemon | `0.15.0` |
-| `lxqt-policykit` <br> The LXQt PolicyKit agent | `0.15.0` |
-| `lxqt-powermanagement` <br> Power management module for LXQt | `0.15.0` |
-| `lxqt-session` <br> The LXQt session manager | `0.15.0` |
+| `libsysstat` <br> Library used to query system info and statistics | `0.4.4` |
+| `lxqt-about` <br> Dialogue window providing information about LXQt and the system it's running on | `0.16.0` |
+| `lxqt-admin` <br> LXQt system administration tool | `0.16.0` |
+| `lxqt-config` <br> Tools to configure LXQt and the underlying operating system | `0.16.1` |
+| `lxqt-globalkeys` <br> Daemon used to register global keyboard shortcuts | `0.16.0` |
+| `lxqt-notificationd` <br> The LXQt notification daemon | `0.16.0` |
+| `lxqt-policykit` <br> The LXQt PolicyKit agent | `0.16.0` |
+| `lxqt-powermanagement` <br> Power management module for LXQt | `0.16.0` |
+| `lxqt-session` <br> The LXQt session manager | `0.16.0` |
 | `pantheon-applications-menu` <br> Pantheon applications menu | `2.7.1` |
 | `pantheon-greeter` <br> LightDM Greeter for Pantheon | `5.0.4` |
-| `pcmanfm-qt` <br> File manager and desktop icon manager (Qt port of PCManFM and libfm) | `0.15.1` |
+| `pcmanfm-qt` <br> File manager and desktop icon manager (Qt port of PCManFM and libfm) | `0.16.0` |
 | `python-cairosvg` <br> CairoSVG is a SVG converter based on Cairo | `2.4.2` |
 | `thunar` <br> Thunar File Manager | `1.8.15` |
 | `wingpanel-indicator-a11y` <br> Wingpanel universal access indicator | `1` |
@@ -172,8 +172,8 @@
 | `xfce4-session` <br> Xfce Session Manager | `4.15.1` |
 | `xfce4-terminal` <br> Xfce4 Terminal | `0.8.9.2` |
 | `xfwm4` <br> Xfce's window manager | `4.15.3` |
-| `lxqt-panel` <br> LXQt Panel | `0.15.1` |
-| `lxqt-runner` <br> Tool used to launch programs quickly by typing their names | `0.15.0` |
+| `lxqt-panel` <br> LXQt Panel | `0.16.1` |
+| `lxqt-runner` <br> Tool used to launch programs quickly by typing their names | `0.16.0` |
 | `xfce4-appfinder` <br> Xfce aplication launcher and finder | `4.15.2` |
 | `xfce4-panel` <br> Xfce's panel | `4.14.4` |
 | `xfce4-settings` <br> Xfce Settings | `4.14.3` |
@@ -183,6 +183,6 @@
 | `xfce4-notifyd` <br> XFCE4 Notification Daemon | `0.6.1` |
 | `xfce4-pulseaudio-plugin` <br> XFCE Pulseaudio Plugin | `0.4.3` |
 | `arc-theme` <br> Arc GTK Theme | `20201013` |
-| `compton-conf` <br> Compton Configuration GUI | `0.15.0` |
-| `featherpad` <br> FeatherPad is a lightweight Qt5 plain-text editor. | `0.15.0` |
-| `screengrab` <br> Crossplatform tool for fast making screenshots. | `2.0.1` |
+| `compton-conf` <br> Compton Configuration GUI | `0.16.0` |
+| `featherpad` <br> FeatherPad is a lightweight Qt5 plain-text editor. | `0.16.0` |
+| `screengrab` <br> Crossplatform tool for fast making screenshots. | `2.1.0` |
