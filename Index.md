@@ -81,7 +81,7 @@
 | `subnetcalc` <br> IP address calculator | `2.4.17` |
 | `switchboard` <br> Pantheon extensible System Settings app designed | `2.4.0` |
 | `timeshift` <br> System restore tool for Linux. | `20.11.1` |
-| `traho` <br> Automatic eopkg package files updating system | `6` |
+| `traho` <br> Automatic eopkg package files updating system | `7` |
 | `uget-integrator` <br> Integrate uGet Download Manager with web browsers | `1.0.0` |
 | `ungoogled-chromium` <br> Google Chromium, sans integration with Google | `83.0.4103.97` |
 | `variety-slideshow` <br> A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
