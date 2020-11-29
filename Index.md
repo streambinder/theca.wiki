@@ -106,8 +106,8 @@
 | `muffin` <br> Cinnamon window manager based on Mutter | `4.6.3` |
 | `nemo` <br> File browser for Cinnamon | `4.6.5` |
 | `pantheon-tweaks` <br> Pantheon customization tool | `0.0.1` |
-| `python-cairocffi` <br> CFFI-based cairo bindings for Python | `1.1.0` |
-| `python-tinycss2` <br> Low-level CSS parser for Python | `1.0.2` |
+| `python-cairocffi` <br> CFFI-based cairo bindings for Python | `1.2.0` |
+| `python-tinycss2` <br> Low-level CSS parser for Python | `1.1.0` |
 | `qtermwidget` <br> The terminal widget for QTerminal | `0.16.1` |
 | `xfconf` <br> Xfce configuration storage system | `4.14.3` |
 | `youtube-dlg` <br> youtube-dlg (or youtube-dl-gui), is a GUI of the popular youtube-dl. | `0.4` |
@@ -117,7 +117,7 @@
 | `liblxqt` <br> Core utility library for all LXQt components | `0.16.0` |
 | `libxfce4ui` <br> Widgets library for the Xfce desktop environment | `4.15.3` |
 | `lxqt-qtplugin` <br> LXQt Qt platform integration plugin | `0.16.0` |
-| `python-cssselect2` <br> CSS selectors for Python ElementTree | `0.3.0` |
+| `python-cssselect2` <br> CSS selectors for Python ElementTree | `0.4.1` |
 | `qterminal` <br> A lightweight Qt-based terminal emulator | `0.16.1` |
 | `switchboard-plug-a11y` <br> Switchboard Universal Access plug | `2.2.0` |
 | `switchboard-plug-about` <br> Switchboard about plug | `2.6.3` |
@@ -155,7 +155,7 @@
 | `pantheon-applications-menu` <br> Pantheon applications menu | `2.7.1` |
 | `pantheon-greeter` <br> LightDM Greeter for Pantheon | `5.0.4` |
 | `pcmanfm-qt` <br> File manager and desktop icon manager (Qt port of PCManFM and libfm) | `0.16.0` |
-| `python-cairosvg` <br> CairoSVG is a SVG converter based on Cairo | `2.4.2` |
+| `python-cairosvg` <br> CairoSVG is a SVG converter based on Cairo | `2.5.0` |
 | `thunar` <br> Thunar File Manager | `1.8.15` |
 | `wingpanel-indicator-a11y` <br> Wingpanel universal access indicator | `1` |
 | `wingpanel-indicator-bluetooth` <br> Wingpanel bluetooth indicator | `2.1.5` |
