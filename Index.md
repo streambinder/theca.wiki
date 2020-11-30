@@ -38,7 +38,6 @@
 | `melody` <br> A music player for listening to local music files, online radios and audio CDs | `2.2.1` |
 | `midori` <br> Midori Web Browser - a lightweight, fast and free web browser using WebKit and GTK+ | `9.0` |
 | `minify` <br> Go minifiers for web formats | `2.9.10` |
-| `mozjs52` <br> JS is Mozilla's JavaScript engine written in C/C++ | `52.9.0` |
 | `nload` <br> Monitors network traffic and bandwidth usage. | `0.7.4` |
 | `notejot` <br> Notesjot Sticky Notes | `1.6.3` |
 | `numlockx` <br> Turns on the numlock key in X11 | `1.2` |
