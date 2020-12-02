@@ -89,7 +89,7 @@
 | `wmctrl` <br> wmctrl is a UNIX/Linux command line tool to interact with an EWMH/NetWM compatible X Window Manager | `1.07` |
 | `xapps` <br> Cross-desktop libraries and common resources | `2.0.0` |
 | `xfce4-dev-tools` <br> Xfce Developer Tools | `4.14.0` |
-| `appstream` <br> Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.12.11` |
+| `appstream` <br> Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.13.1` |
 | `awesomewm` <br> Awesome window manager | `4.3` |
 | `binwalk` <br> Firmware Analysis Tool | `2.2.0` |
 | `cinnamon-screensaver` <br> Cinnamon screensaver | `4.8.0` |
