@@ -17,7 +17,7 @@
 | `discindo` <br> Share all-sizes files using reconstructable manifests | `4` |
 | `dwm` <br> dwm is a dynamic window manager for X | `6.2` |
 | `figlet` <br> FIGlet - display large characters made up of ordinary screen characters | `2.2.5` |
-| `fondo` <br> Wallpaper app for Gnome | `1.4.0` |
+| `fondo` <br> Wallpaper app for Gnome | `1.5.0` |
 | `font-open-sans-ttf` <br> Google's sans-serif family Open Sans font | `20200720` |
 | `font-roboto-mono-ttf` <br> Google's signature family of fonts | `20200720` |
 | `gsasl` <br> GNU SASL command line utility | `1.8.0` |
@@ -94,7 +94,7 @@
 | `binwalk` <br> Firmware Analysis Tool | `2.2.0` |
 | `cinnamon-screensaver` <br> Cinnamon screensaver | `4.8.0` |
 | `cinnamon-session` <br> Cinnamon session | `4.8.0` |
-| `cinnamon-settings-daemon` <br> The settings daemon for the Cinnamon desktop | `4.8.1` |
+| `cinnamon-settings-daemon` <br> The settings daemon for the Cinnamon desktop | `4.8.2` |
 | `gala` <br> Pantheon window and compositing manager | `3.3.2` |
 | `gsignond-plugin-lastfm` <br> LastFM plugin for gSSO | `0.2.0` |
 | `gsignond-plugin-oauth` <br> OAuth plugin for gSSO | `1` |
