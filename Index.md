@@ -8,9 +8,9 @@
 | `cerbere` <br> A simple service to ensure uptime of essential processes | `2.5.1` |
 | `cinnamon-applet-qredshift` <br> Redshift applet for Linux Cinnamon | `20190829` |
 | `cinnamon-applet-redshift` <br> Redshift applet for Linux Cinnamon | `20200404` |
-| `cinnamon-desktop` <br> The cinnamon-desktop library and common settings schemas for the cinnamon desktop | `4.8.0` |
-| `cinnamon-menus` <br> The cinnamon-menu library | `4.8.1` |
-| `cinnamon-translations` <br> Cinnamon Translations | `4.8.0` |
+| `cinnamon-desktop` <br> The cinnamon-desktop library and common settings schemas for the cinnamon desktop | `4.8.1` |
+| `cinnamon-menus` <br> The cinnamon-menu library | `4.8.2` |
+| `cinnamon-translations` <br> Cinnamon Translations | `4.8.1` |
 | `conky-manager2` <br> Conky Manager 2 - a newer conky config manager | `2.7` |
 | `contractor` <br> A desktop-wide extension service | `0.3.4` |
 | `cronie` <br> Cronie cron daemon project | `1.5.5` |
@@ -87,12 +87,12 @@
 | `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.51.1` |
 | `webpin` <br> A simple app to pin websites on the desktop | `1.0.4` |
 | `wmctrl` <br> wmctrl is a UNIX/Linux command line tool to interact with an EWMH/NetWM compatible X Window Manager | `1.07` |
-| `xapps` <br> Cross-desktop libraries and common resources | `2.0.0` |
+| `xapps` <br> Cross-desktop libraries and common resources | `2.0.3` |
 | `xfce4-dev-tools` <br> Xfce Developer Tools | `4.14.0` |
 | `appstream` <br> Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.13.1` |
 | `awesomewm` <br> Awesome window manager | `4.3` |
 | `binwalk` <br> Firmware Analysis Tool | `2.2.0` |
-| `cinnamon-screensaver` <br> Cinnamon screensaver | `4.8.0` |
+| `cinnamon-screensaver` <br> Cinnamon screensaver | `4.8.1` |
 | `cinnamon-session` <br> Cinnamon session | `4.8.0` |
 | `cinnamon-settings-daemon` <br> The settings daemon for the Cinnamon desktop | `4.8.2` |
 | `gala` <br> Pantheon window and compositing manager | `3.3.2` |
@@ -103,15 +103,15 @@
 | `lxqt-themes` <br> Themes, graphics and icons for LXQt | `0.16.0` |
 | `menu-cache` <br> Library used to read freedesktop.org menus | `1.1.0` |
 | `muffin` <br> Cinnamon window manager based on Mutter | `4.8.0` |
-| `nemo` <br> File browser for Cinnamon | `4.8.0` |
+| `nemo` <br> File browser for Cinnamon | `4.8.2` |
 | `pantheon-tweaks` <br> Pantheon customization tool | `0.0.1` |
 | `python-cairocffi` <br> CFFI-based cairo bindings for Python | `1.2.0` |
 | `python-tinycss2` <br> Low-level CSS parser for Python | `1.1.0` |
 | `qtermwidget` <br> The terminal widget for QTerminal | `0.16.1` |
 | `xfconf` <br> Xfce configuration storage system | `4.14.3` |
 | `youtube-dlg` <br> youtube-dlg (or youtube-dl-gui), is a GUI of the popular youtube-dl. | `0.4` |
-| `cinnamon-control-center` <br> A collection of configuration plugins used in cinnamon-settings | `4.8.0` |
-| `cjs` <br> The Cinnamon Javascript interpreter | `4.8.0` |
+| `cinnamon-control-center` <br> A collection of configuration plugins used in cinnamon-settings | `4.8.1` |
+| `cjs` <br> The Cinnamon Javascript interpreter | `4.8.1` |
 | `libfm-qt` <br> Core library of PCManFM-Qt (Qt binding for libfm) | `0.16.0` |
 | `liblxqt` <br> Core utility library for all LXQt components | `0.16.0` |
 | `libxfce4ui` <br> Widgets library for the Xfce desktop environment | `4.15.3` |
@@ -140,7 +140,7 @@
 | `switchboard-plug-useraccounts` <br> Switchboard user accounts plug | `2.3.2` |
 | `ubuntu-budgie-extras` <br> Shared component of budgie-extras applets | `1.1.0` |
 | `wingpanel` <br> Stylish top panel that holds indicators and spawns the application launcher | `2.3.2` |
-| `cinnamon` <br> A Linux desktop featuring a traditional layout, built from modern technology and introducing brand new innovative features | `4.8.0` |
+| `cinnamon` <br> A Linux desktop featuring a traditional layout, built from modern technology and introducing brand new innovative features | `4.8.2` |
 | `exo` <br> Application library for the Xfce desktop environment | `0.12.11` |
 | `garcon` <br> Xfce freedesktop.org compliant menu library | `0.7.2` |
 | `libsysstat` <br> Library used to query system info and statistics | `0.4.4` |
