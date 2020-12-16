@@ -10,14 +10,14 @@
 | `cinnamon-applet-redshift` <br> Redshift applet for Linux Cinnamon | `20200404` |
 | `cinnamon-desktop` <br> The cinnamon-desktop library and common settings schemas for the cinnamon desktop | `4.8.1` |
 | `cinnamon-menus` <br> The cinnamon-menu library | `4.8.2` |
-| `cinnamon-translations` <br> Cinnamon Translations | `4.8.1` |
+| `cinnamon-translations` <br> Cinnamon Translations | `4.8.2` |
 | `conky-manager2` <br> Conky Manager 2 - a newer conky config manager | `2.7` |
 | `contractor` <br> A desktop-wide extension service | `0.3.4` |
 | `cronie` <br> Cronie cron daemon project | `1.5.5` |
 | `discindo` <br> Share all-sizes files using reconstructable manifests | `4` |
 | `dwm` <br> dwm is a dynamic window manager for X | `6.2` |
 | `figlet` <br> FIGlet - display large characters made up of ordinary screen characters | `2.2.5` |
-| `fondo` <br> Wallpaper app for Gnome | `1.5.0` |
+| `fondo` <br> Wallpaper app for Gnome | `1.5.1` |
 | `font-open-sans-ttf` <br> Google's sans-serif family Open Sans font | `20200720` |
 | `font-roboto-mono-ttf` <br> Google's signature family of fonts | `20200720` |
 | `gsasl` <br> GNU SASL command line utility | `1.8.0` |
@@ -84,10 +84,10 @@
 | `uget-integrator` <br> Integrate uGet Download Manager with web browsers | `1.0.0` |
 | `ungoogled-chromium` <br> Google Chromium, sans integration with Google | `83.0.4103.97` |
 | `variety-slideshow` <br> A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
-| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.51.1` |
+| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.52.0` |
 | `webpin` <br> A simple app to pin websites on the desktop | `1.0.4` |
 | `wmctrl` <br> wmctrl is a UNIX/Linux command line tool to interact with an EWMH/NetWM compatible X Window Manager | `1.07` |
-| `xapps` <br> Cross-desktop libraries and common resources | `2.0.3` |
+| `xapps` <br> Cross-desktop libraries and common resources | `2.0.4` |
 | `xfce4-dev-tools` <br> Xfce Developer Tools | `4.14.0` |
 | `appstream` <br> Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.13.1` |
 | `awesomewm` <br> Awesome window manager | `4.3` |
@@ -140,9 +140,9 @@
 | `switchboard-plug-useraccounts` <br> Switchboard user accounts plug | `2.3.2` |
 | `ubuntu-budgie-extras` <br> Shared component of budgie-extras applets | `1.1.0` |
 | `wingpanel` <br> Stylish top panel that holds indicators and spawns the application launcher | `2.3.2` |
-| `cinnamon` <br> A Linux desktop featuring a traditional layout, built from modern technology and introducing brand new innovative features | `4.8.2` |
+| `cinnamon` <br> A Linux desktop featuring a traditional layout, built from modern technology and introducing brand new innovative features | `4.8.3` |
 | `exo` <br> Application library for the Xfce desktop environment | `0.12.11` |
-| `garcon` <br> Xfce freedesktop.org compliant menu library | `0.7.2` |
+| `garcon` <br> Xfce freedesktop.org compliant menu library | `0.7.3` |
 | `libsysstat` <br> Library used to query system info and statistics | `0.4.4` |
 | `lxqt-about` <br> Dialogue window providing information about LXQt and the system it's running on | `0.16.0` |
 | `lxqt-admin` <br> LXQt system administration tool | `0.16.0` |
