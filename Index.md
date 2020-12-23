@@ -84,7 +84,7 @@
 | `uget-integrator` <br> Integrate uGet Download Manager with web browsers | `1.0.0` |
 | `ungoogled-chromium` <br> Google Chromium, sans integration with Google | `83.0.4103.97` |
 | `variety-slideshow` <br> A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
-| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.52.0` |
+| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.52.1` |
 | `webpin` <br> A simple app to pin websites on the desktop | `1.0.4` |
 | `wmctrl` <br> wmctrl is a UNIX/Linux command line tool to interact with an EWMH/NetWM compatible X Window Manager | `1.07` |
 | `xapps` <br> Cross-desktop libraries and common resources | `2.0.4` |
@@ -167,16 +167,16 @@
 | `wingpanel-indicator-session` <br> Wingpanel session indicator | `2.2.8` |
 | `wingpanel-indicator-sound` <br> Wingpanel sound indicator | `2.1.7` |
 | `xfce4-power-manager` <br> Xfce Power Manager | `1.6.6` |
-| `xfce4-session` <br> Xfce Session Manager | `4.15.1` |
+| `xfce4-session` <br> Xfce Session Manager | `4.16.0` |
 | `xfce4-terminal` <br> Xfce4 Terminal | `0.8.9.2` |
-| `xfwm4` <br> Xfce's window manager | `4.15.3` |
+| `xfwm4` <br> Xfce's window manager | `4.16.0` |
 | `lxqt-panel` <br> LXQt Panel | `0.16.1` |
 | `lxqt-powermanagement` <br> Power management module for LXQt | `0.16.0` |
 | `lxqt-runner` <br> Tool used to launch programs quickly by typing their names | `0.16.0` |
-| `xfce4-appfinder` <br> Xfce aplication launcher and finder | `4.15.2` |
+| `xfce4-appfinder` <br> Xfce aplication launcher and finder | `4.16.0` |
 | `xfce4-panel` <br> Xfce's panel | `4.14.4` |
 | `xfce4-settings` <br> Xfce Settings | `4.14.3` |
-| `xfdesktop` <br> Xfce's desktop manager | `4.15.1` |
+| `xfdesktop` <br> Xfce's desktop manager | `4.16.0` |
 | `xfce4-whiskermenu-plugin` <br> Alternate Xfce menu | `2.4.6` |
 | `xfce-default-settings` <br> XFCE Default Settings | `1` |
 | `xfce4-notifyd` <br> XFCE4 Notification Daemon | `0.6.1` |
