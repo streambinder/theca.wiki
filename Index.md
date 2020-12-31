@@ -25,6 +25,7 @@
 | `hardinfo` <br> System profiler and benchmark tool for Linux systems | `0.6` |
 | `hydra` <br> A very fast network logon cracker which support many different services | `9.1` |
 | `iceauth` <br> ICE authority file utility | `1.0.8` |
+| `komorebi` <br> A beautiful and customizable wallpapers manager for Linux | `2.2.1` |
 | `libfm-extra` <br> A glib/gio-based lib used to develop file managers | `1.3.1` |
 | `libgsignon-glib` <br> gSSO client library | `2.4.1` |
 | `libhandy` <br> A library full of GTK+ widgets for mobile phones | `0.0.13` |
