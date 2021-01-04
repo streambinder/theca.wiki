@@ -143,7 +143,7 @@
 | `wingpanel` <br> Stylish top panel that holds indicators and spawns the application launcher | `2.3.2` |
 | `cinnamon` <br> A Linux desktop featuring a traditional layout, built from modern technology and introducing brand new innovative features | `4.8.5` |
 | `exo` <br> Application library for the Xfce desktop environment | `0.12.11` |
-| `garcon` <br> Xfce freedesktop.org compliant menu library | `0.8.0` |
+| `garcon` <br> Xfce freedesktop.org compliant menu library | `0.7.2` |
 | `libsysstat` <br> Library used to query system info and statistics | `0.4.4` |
 | `lxqt-about` <br> Dialogue window providing information about LXQt and the system it's running on | `0.16.0` |
 | `lxqt-admin` <br> LXQt system administration tool | `0.16.0` |
