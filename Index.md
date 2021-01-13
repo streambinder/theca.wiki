@@ -3,7 +3,7 @@
  | Name | Version |
  | :--- | ------: |
 | `at-libxfce4util` <br> Xfce4 utility library | `4.16.0` |
-| `bcc` <br> Tools for BPF-based Linux IO analysis, networking, monitoring, and more | `0.17.0` |
+| `bcc` <br> Tools for BPF-based Linux IO analysis, networking, monitoring, and more | `0.18.0` |
 | `blackbox` <br> An X11 Window manager | `0.70.1` |
 | `cerbere` <br> A simple service to ensure uptime of essential processes | `2.5.1` |
 | `cinnamon-applet-qredshift` <br> Redshift applet for Linux Cinnamon | `20190829` |
@@ -88,14 +88,14 @@
 | `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.52.1` |
 | `webpin` <br> A simple app to pin websites on the desktop | `1.0.4` |
 | `wmctrl` <br> wmctrl is a UNIX/Linux command line tool to interact with an EWMH/NetWM compatible X Window Manager | `1.07` |
-| `xapps` <br> Cross-desktop libraries and common resources | `2.0.5` |
+| `xapps` <br> Cross-desktop libraries and common resources | `2.0.6` |
 | `xfce4-dev-tools` <br> Xfce Developer Tools | `4.16.0` |
 | `appstream` <br> Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.13.1` |
 | `awesomewm` <br> Awesome window manager | `4.3` |
 | `binwalk` <br> Firmware Analysis Tool | `2.2.0` |
 | `cinnamon-screensaver` <br> Cinnamon screensaver | `4.8.1` |
 | `cinnamon-session` <br> Cinnamon session | `4.8.0` |
-| `cinnamon-settings-daemon` <br> The settings daemon for the Cinnamon desktop | `4.8.3` |
+| `cinnamon-settings-daemon` <br> The settings daemon for the Cinnamon desktop | `4.8.4` |
 | `gala` <br> Pantheon window and compositing manager | `3.3.2` |
 | `gsignond-plugin-lastfm` <br> LastFM plugin for gSSO | `0.2.0` |
 | `gsignond-plugin-oauth` <br> OAuth plugin for gSSO | `1` |
@@ -112,7 +112,7 @@
 | `xfconf` <br> Xfce configuration storage system | `4.16.0` |
 | `youtube-dlg` <br> youtube-dlg (or youtube-dl-gui), is a GUI of the popular youtube-dl. | `0.4` |
 | `cinnamon-control-center` <br> A collection of configuration plugins used in cinnamon-settings | `4.8.2` |
-| `cjs` <br> The Cinnamon Javascript interpreter | `4.8.1` |
+| `cjs` <br> The Cinnamon Javascript interpreter | `4.8.2` |
 | `libfm-qt` <br> Core library of PCManFM-Qt (Qt binding for libfm) | `0.16.0` |
 | `liblxqt` <br> Core utility library for all LXQt components | `0.16.0` |
 | `libxfce4ui` <br> Widgets library for the Xfce desktop environment | `4.16.0` |
@@ -122,11 +122,11 @@
 | `switchboard-plug-a11y` <br> Switchboard Universal Access plug | `2.2.0` |
 | `switchboard-plug-about` <br> Switchboard about plug | `2.6.3` |
 | `switchboard-plug-applications` <br> Switchboard applications plug | `2.1.7` |
-| `switchboard-plug-bluetooth` <br> Switchboard bluetooth plug | `2.3.3` |
+| `switchboard-plug-bluetooth` <br> Switchboard bluetooth plug | `2.3.4` |
 | `switchboard-plug-datetime` <br> Switchboard date and time plug | `2.1.9` |
 | `switchboard-plug-display` <br> Switchboard display plug | `2.2.2` |
 | `switchboard-plug-keyboard` <br> Switchboard keyboard plug | `2.4.1` |
-| `switchboard-plug-locale` <br> Switchboard locale plug | `2.5.2` |
+| `switchboard-plug-locale` <br> Switchboard locale plug | `2.5.3` |
 | `switchboard-plug-mouse-touchpad` <br> Switchboard mouse and touchpad plug | `2.4.2` |
 | `switchboard-plug-network` <br> Switchboard network plug | `2.3.3` |
 | `switchboard-plug-notifications` <br> Switchboard notifications plug | `2.1.7` |
@@ -137,7 +137,7 @@
 | `switchboard-plug-printers` <br> Switchboard printers plug | `2.1.9` |
 | `switchboard-plug-security-privacy` <br> Switchboard security and privacy plug | `2.2.4` |
 | `switchboard-plug-sharing` <br> Switchboard sharing plug | `2.1.4` |
-| `switchboard-plug-sound` <br> Switchboard sound plug | `2.2.5` |
+| `switchboard-plug-sound` <br> Switchboard sound plug | `2.2.6` |
 | `switchboard-plug-useraccounts` <br> Switchboard user accounts plug | `2.3.2` |
 | `ubuntu-budgie-extras` <br> Shared component of budgie-extras applets | `1.1.0` |
 | `wingpanel` <br> Stylish top panel that holds indicators and spawns the application launcher | `2.3.2` |
@@ -156,21 +156,21 @@
 | `pantheon-greeter` <br> LightDM Greeter for Pantheon | `5.0.4` |
 | `pcmanfm-qt` <br> File manager and desktop icon manager (Qt port of PCManFM and libfm) | `0.16.0` |
 | `python-cairosvg` <br> CairoSVG is a SVG converter based on Cairo | `2.5.0` |
-| `thunar` <br> Thunar File Manager | `4.16.1` |
+| `thunar` <br> Thunar File Manager | `4.16.2` |
 | `wingpanel-indicator-a11y` <br> Wingpanel universal access indicator | `1` |
-| `wingpanel-indicator-bluetooth` <br> Wingpanel bluetooth indicator | `2.1.5` |
+| `wingpanel-indicator-bluetooth` <br> Wingpanel bluetooth indicator | `2.1.6` |
 | `wingpanel-indicator-datetime` <br> Wingpanel date and time indicator | `2.2.5` |
-| `wingpanel-indicator-keyboard` <br> Wingpanel keyboard indicator | `2.2.1` |
+| `wingpanel-indicator-keyboard` <br> Wingpanel keyboard indicator | `2.3.0` |
 | `wingpanel-indicator-network` <br> Wingpanel network indicator | `2.2.4` |
 | `wingpanel-indicator-nightlight` <br> Wingpanel nightlight indicator | `2.0.4` |
 | `wingpanel-indicator-notifications` <br> Wingpanel notifications indicator | `2.1.4` |
 | `wingpanel-indicator-power` <br> Wingpanel power indicator | `2.2.0` |
 | `wingpanel-indicator-session` <br> Wingpanel session indicator | `2.2.8` |
-| `wingpanel-indicator-sound` <br> Wingpanel sound indicator | `2.1.7` |
+| `wingpanel-indicator-sound` <br> Wingpanel sound indicator | `2.1.8` |
 | `xfce4-power-manager` <br> Xfce Power Manager | `4.16.0` |
 | `xfce4-session` <br> Xfce Session Manager | `4.16.0` |
 | `xfce4-terminal` <br> Xfce4 Terminal | `0.8.10` |
-| `xfwm4` <br> Xfce's window manager | `4.16.0` |
+| `xfwm4` <br> Xfce's window manager | `4.16.1` |
 | `lxqt-panel` <br> LXQt Panel | `0.16.1` |
 | `lxqt-powermanagement` <br> Power management module for LXQt | `0.16.0` |
 | `lxqt-runner` <br> Tool used to launch programs quickly by typing their names | `0.16.0` |
@@ -184,5 +184,5 @@
 | `xfce4-pulseaudio-plugin` <br> XFCE Pulseaudio Plugin | `0.4.3` |
 | `arc-theme` <br> Arc GTK Theme | `20201013` |
 | `compton-conf` <br> Compton Configuration GUI | `0.16.0` |
-| `featherpad` <br> FeatherPad is a lightweight Qt5 plain-text editor. | `0.16.0` |
+| `featherpad` <br> FeatherPad is a lightweight Qt5 plain-text editor. | `0.17.2` |
 | `screengrab` <br> Crossplatform tool for fast making screenshots. | `2.1.0` |
