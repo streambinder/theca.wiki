@@ -38,7 +38,7 @@
 | `megacmd` <br> Command-line interactive and scriptable application to access MEGA | `1.1.0` |
 | `melody` <br> A music player for listening to local music files, online radios and audio CDs | `2.2.1` |
 | `midori` <br> Midori Web Browser - a lightweight, fast and free web browser using WebKit and GTK+ | `9.0` |
-| `minify` <br> Go minifiers for web formats | `2.9.10` |
+| `minify` <br> Go minifiers for web formats | `2.9.11` |
 | `nload` <br> Monitors network traffic and bandwidth usage. | `0.7.4` |
 | `notejot` <br> Notesjot Sticky Notes | `1.6.3` |
 | `numlockx` <br> Turns on the numlock key in X11 | `1.2` |
@@ -95,7 +95,7 @@
 | `binwalk` <br> Firmware Analysis Tool | `2.2.0` |
 | `cinnamon-screensaver` <br> Cinnamon screensaver | `4.8.1` |
 | `cinnamon-session` <br> Cinnamon session | `4.8.0` |
-| `cinnamon-settings-daemon` <br> The settings daemon for the Cinnamon desktop | `4.8.4` |
+| `cinnamon-settings-daemon` <br> The settings daemon for the Cinnamon desktop | `4.8.5` |
 | `gala` <br> Pantheon window and compositing manager | `3.3.2` |
 | `gsignond-plugin-lastfm` <br> LastFM plugin for gSSO | `0.2.0` |
 | `gsignond-plugin-oauth` <br> OAuth plugin for gSSO | `1` |
@@ -103,7 +103,7 @@
 | `libqtxdg` <br> Qt implementation of freedesktop.org xdg specs | `3.6.0` |
 | `lxqt-themes` <br> Themes, graphics and icons for LXQt | `0.16.0` |
 | `menu-cache` <br> Library used to read freedesktop.org menus | `1.1.0` |
-| `muffin` <br> Cinnamon window manager based on Mutter | `4.8.0` |
+| `muffin` <br> Cinnamon window manager based on Mutter | `4.8.1` |
 | `nemo` <br> File browser for Cinnamon | `4.8.4` |
 | `pantheon-tweaks` <br> Pantheon customization tool | `0.0.1` |
 | `python-cairocffi` <br> CFFI-based cairo bindings for Python | `1.2.0` |
@@ -141,9 +141,9 @@
 | `switchboard-plug-useraccounts` <br> Switchboard user accounts plug | `2.3.2` |
 | `ubuntu-budgie-extras` <br> Shared component of budgie-extras applets | `1.1.0` |
 | `wingpanel` <br> Stylish top panel that holds indicators and spawns the application launcher | `2.3.2` |
-| `cinnamon` <br> A Linux desktop featuring a traditional layout, built from modern technology and introducing brand new innovative features | `4.8.5` |
+| `cinnamon` <br> A Linux desktop featuring a traditional layout, built from modern technology and introducing brand new innovative features | `4.8.6` |
 | `exo` <br> Application library for the Xfce desktop environment | `4.16.0` |
-| `garcon` <br> Xfce freedesktop.org compliant menu library | `0.8.0` |
+| `garcon` <br> Xfce freedesktop.org compliant menu library | `4.16.1` |
 | `libsysstat` <br> Library used to query system info and statistics | `0.4.4` |
 | `lxqt-about` <br> Dialogue window providing information about LXQt and the system it's running on | `0.16.0` |
 | `lxqt-admin` <br> LXQt system administration tool | `0.16.0` |
@@ -174,11 +174,11 @@
 | `lxqt-panel` <br> LXQt Panel | `0.16.1` |
 | `lxqt-powermanagement` <br> Power management module for LXQt | `0.16.0` |
 | `lxqt-runner` <br> Tool used to launch programs quickly by typing their names | `0.16.0` |
-| `xfce4-appfinder` <br> Xfce aplication launcher and finder | `4.16.0` |
+| `xfce4-appfinder` <br> Xfce aplication launcher and finder | `4.16.1` |
 | `xfce4-panel` <br> Xfce's panel | `4.16.0` |
 | `xfce4-settings` <br> Xfce Settings | `4.16.0` |
 | `xfdesktop` <br> Xfce's desktop manager | `4.16.0` |
-| `xfce4-whiskermenu-plugin` <br> Alternate Xfce menu | `2.5.1` |
+| `xfce4-whiskermenu-plugin` <br> Alternate Xfce menu | `2.5.2` |
 | `xfce-default-settings` <br> XFCE Default Settings | `1` |
 | `xfce4-notifyd` <br> XFCE4 Notification Daemon | `0.6.2` |
 | `xfce4-pulseaudio-plugin` <br> XFCE Pulseaudio Plugin | `0.4.3` |
