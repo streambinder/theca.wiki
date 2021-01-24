@@ -40,7 +40,7 @@
 | `midori` <br> Midori Web Browser - a lightweight, fast and free web browser using WebKit and GTK+ | `9.0` |
 | `minify` <br> Go minifiers for web formats | `2.9.11` |
 | `nload` <br> Monitors network traffic and bandwidth usage. | `0.7.4` |
-| `notejot` <br> Notesjot Sticky Notes | `1.6.3` |
+| `notejot` <br> Notesjot Sticky Notes | `2.0.0` |
 | `numlockx` <br> Turns on the numlock key in X11 | `1.2` |
 | `nuntius` <br> IMAP email checker and GTK notifier | `7` |
 | `pantheon-agent-geoclue2` <br> Pantheon Location Services Agent | `1.0.4` |
@@ -77,7 +77,7 @@
 | `skippy-xd` <br> Skippy-XD | `1` |
 | `sleuthkit` <br> The Sleuth Kit (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data. | `4.10.1` |
 | `spotitube` <br> Synchronize your Spotify collections downloading from external providers | `31` |
-| `stemmer` <br> Snowball stemming algorithms, development kit | `2.0.0` |
+| `stemmer` <br> Snowball stemming algorithms, development kit | `2.1.0` |
 | `subnetcalc` <br> IP address calculator | `2.4.17` |
 | `switchboard` <br> Pantheon extensible System Settings app designed | `2.4.0` |
 | `timeshift` <br> System restore tool for Linux. | `20.11.1` |
@@ -156,7 +156,7 @@
 | `pantheon-greeter` <br> LightDM Greeter for Pantheon | `5.0.4` |
 | `pcmanfm-qt` <br> File manager and desktop icon manager (Qt port of PCManFM and libfm) | `0.16.0` |
 | `python-cairosvg` <br> CairoSVG is a SVG converter based on Cairo | `2.5.0` |
-| `thunar` <br> Thunar File Manager | `4.16.2` |
+| `thunar` <br> Thunar File Manager | `4.17.0` |
 | `wingpanel-indicator-a11y` <br> Wingpanel universal access indicator | `1` |
 | `wingpanel-indicator-bluetooth` <br> Wingpanel bluetooth indicator | `2.1.6` |
 | `wingpanel-indicator-datetime` <br> Wingpanel date and time indicator | `2.2.5` |
@@ -178,7 +178,7 @@
 | `xfce4-panel` <br> Xfce's panel | `4.16.0` |
 | `xfce4-settings` <br> Xfce Settings | `4.16.0` |
 | `xfdesktop` <br> Xfce's desktop manager | `4.16.0` |
-| `xfce4-whiskermenu-plugin` <br> Alternate Xfce menu | `2.5.2` |
+| `xfce4-whiskermenu-plugin` <br> Alternate Xfce menu | `2.5.3` |
 | `xfce-default-settings` <br> XFCE Default Settings | `1` |
 | `xfce4-notifyd` <br> XFCE4 Notification Daemon | `0.6.2` |
 | `xfce4-pulseaudio-plugin` <br> XFCE Pulseaudio Plugin | `0.4.3` |
