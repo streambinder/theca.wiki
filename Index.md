@@ -40,7 +40,7 @@
 | `midori` <br> Midori Web Browser - a lightweight, fast and free web browser using WebKit and GTK+ | `9.0` |
 | `minify` <br> Go minifiers for web formats | `2.9.11` |
 | `nload` <br> Monitors network traffic and bandwidth usage. | `0.7.4` |
-| `notejot` <br> Notesjot Sticky Notes | `2.0.0` |
+| `notejot` <br> Notesjot Sticky Notes | `1.6.3` |
 | `numlockx` <br> Turns on the numlock key in X11 | `1.2` |
 | `nuntius` <br> IMAP email checker and GTK notifier | `7` |
 | `pantheon-agent-geoclue2` <br> Pantheon Location Services Agent | `1.0.4` |
