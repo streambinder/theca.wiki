@@ -2,7 +2,6 @@
 
  | Name | Version |
  | :--- | ------: |
-| `at-libxfce4util` <br> Xfce4 utility library | `4.16.0` |
 | `bcc` <br> Tools for BPF-based Linux IO analysis, networking, monitoring, and more | `0.18.0` |
 | `blackbox` <br> An X11 Window manager | `0.70.1` |
 | `cerbere` <br> A simple service to ensure uptime of essential processes | `2.5.1` |
@@ -109,7 +108,6 @@
 | `python-cairocffi` <br> CFFI-based cairo bindings for Python | `1.2.0` |
 | `python-tinycss2` <br> Low-level CSS parser for Python | `1.1.0` |
 | `qtermwidget` <br> The terminal widget for QTerminal | `0.16.1` |
-| `xfconf` <br> Xfce configuration storage system | `4.16.0` |
 | `youtube-dlg` <br> youtube-dlg (or youtube-dl-gui), is a GUI of the popular youtube-dl. | `0.4` |
 | `cinnamon-control-center` <br> A collection of configuration plugins used in cinnamon-settings | `4.8.2` |
 | `cjs` <br> The Cinnamon Javascript interpreter | `4.8.2` |
