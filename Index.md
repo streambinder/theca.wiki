@@ -27,7 +27,7 @@
 | `komorebi` <br> A beautiful and customizable wallpapers manager for Linux | `2.2.1` |
 | `libfm-extra` <br> A glib/gio-based lib used to develop file managers | `1.3.1` |
 | `libgsignon-glib` <br> gSSO client library | `2.4.1` |
-| `libhandy` <br> A library full of GTK+ widgets for mobile phones | `0.0.13` |
+| `libhandy` <br> A library full of GTK+ widgets for mobile phones | `0.80.0` |
 | `libsignon-glib` <br> GLib library to interface with the Signon Daemon | `2.1` |
 | `libstatgrab` <br> A cross platform library for accessing system statistics | `0.92` |
 | `libxfce4util` <br> Xfce4 utility library Vala bindings | `4.16.0` |
@@ -83,7 +83,6 @@
 | `timeshift` <br> System restore tool for Linux. | `20.11.1` |
 | `traho` <br> Automatic eopkg package files updating system | `9` |
 | `uget-integrator` <br> Integrate uGet Download Manager with web browsers | `1.0.0` |
-| `ungoogled-chromium` <br> Google Chromium, sans integration with Google | `83.0.4103.97` |
 | `variety-slideshow` <br> A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
 | `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.52.1` |
 | `webpin` <br> A simple app to pin websites on the desktop | `1.0.4` |
@@ -174,14 +173,14 @@
 | `lxqt-powermanagement` <br> Power management module for LXQt | `0.16.0` |
 | `lxqt-runner` <br> Tool used to launch programs quickly by typing their names | `0.16.0` |
 | `xfce4-appfinder` <br> Xfce aplication launcher and finder | `4.16.1` |
-| `xfce4-panel` <br> Xfce's panel | `4.16.0` |
+| `xfce4-panel` <br> Xfce's panel | `4.16.1` |
 | `xfce4-settings` <br> Xfce Settings | `4.16.0` |
 | `xfdesktop` <br> Xfce's desktop manager | `4.16.0` |
 | `xfce4-whiskermenu-plugin` <br> Alternate Xfce menu | `2.5.3` |
 | `xfce-default-settings` <br> XFCE Default Settings | `1` |
 | `xfce4-notifyd` <br> XFCE4 Notification Daemon | `0.6.2` |
 | `xfce4-pulseaudio-plugin` <br> XFCE Pulseaudio Plugin | `0.4.3` |
-| `arc-theme` <br> Arc GTK Theme | `20201013` |
+| `arc-theme` <br> Arc GTK Theme | `20210127` |
 | `compton-conf` <br> Compton Configuration GUI | `0.16.0` |
 | `featherpad` <br> FeatherPad is a lightweight Qt5 plain-text editor. | `0.17.2` |
 | `screengrab` <br> Crossplatform tool for fast making screenshots. | `2.1.0` |
