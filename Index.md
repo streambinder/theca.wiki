@@ -27,7 +27,7 @@
 | `komorebi` <br> A beautiful and customizable wallpapers manager for Linux | `2.2.1` |
 | `libfm-extra` <br> A glib/gio-based lib used to develop file managers | `1.3.1` |
 | `libgsignon-glib` <br> gSSO client library | `2.4.1` |
-| `libhandy` <br> A library full of GTK+ widgets for mobile phones | `0.80.0` |
+| `libhandy` <br> A library full of GTK+ widgets for mobile phones | `1.0.3` |
 | `libsignon-glib` <br> GLib library to interface with the Signon Daemon | `2.1` |
 | `libstatgrab` <br> A cross platform library for accessing system statistics | `0.92` |
 | `libxfce4util` <br> Xfce4 utility library Vala bindings | `4.16.0` |
@@ -40,7 +40,7 @@
 | `midori` <br> Midori Web Browser - a lightweight, fast and free web browser using WebKit and GTK+ | `9.0` |
 | `minify` <br> Go minifiers for web formats | `2.9.11` |
 | `nload` <br> Monitors network traffic and bandwidth usage. | `0.7.4` |
-| `notejot` <br> Notesjot Sticky Notes | `1.6.3` |
+| `notejot` <br> Notesjot Sticky Notes | `2.5.2` |
 | `numlockx` <br> Turns on the numlock key in X11 | `1.2` |
 | `nuntius` <br> IMAP email checker and GTK notifier | `7` |
 | `pantheon-agent-geoclue2` <br> Pantheon Location Services Agent | `1.0.4` |
