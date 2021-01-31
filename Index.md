@@ -30,6 +30,7 @@
 | `libhandy` <br> A library full of GTK+ widgets for mobile phones | `0.0.13` |
 | `libsignon-glib` <br> GLib library to interface with the Signon Daemon | `2.1` |
 | `libstatgrab` <br> A cross platform library for accessing system statistics | `0.92` |
+| `libxfce4util` <br> Xfce4 utility library Vala bindings | `4.16.0` |
 | `light-locker` <br> A simple session-locker for LightDM | `1.8.0` |
 | `lightrss` <br> A simple qt based rss feed reader. | `0.4` |
 | `lua-lgi` <br> Dynamic Lua binding to GObject libraries using GObject-Introspection | `0.9.2` |
