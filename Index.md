@@ -67,6 +67,7 @@
 | `pantheon-videos` <br> Pantheon video player app | `2.7.2` |
 | `pantheon-wallpapers` <br> Pantheon wallpapers | `5.5.0` |
 | `pocillo-gtk-theme` <br> Material Design GTK Theme | `0.6` |
+| `procs` <br> A modern replacement for ps written in Rust | `0.11.3` |
 | `pytest-isort` <br> py.test plugin to check import ordering using isort | `1.2.0` |
 | `python-pam` <br> Python PAM module | `1.8.4` |
 | `python-svgwrite` <br> Python Package to write SVG files | `1.4` |
