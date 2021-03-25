@@ -102,7 +102,7 @@
 | `switchboard-plug-sharing` <br> Switchboard sharing plug | `2.1.4` |
 | `switchboard-plug-sound` <br> Switchboard sound plug | `2.2.6` |
 | `switchboard-plug-useraccounts` <br> Switchboard user accounts plug | `2.3.2` |
-| `ubuntu-budgie-extras` <br> Shared component of budgie-extras applets | `1.1.0` |
+| `ubuntu-budgie-extras` <br> Shared component of budgie-extras applets | `1.2.0` |
 | `wingpanel` <br> Stylish top panel that holds indicators and spawns the application launcher | `2.3.2` |
 | `pantheon-applications-menu` <br> Pantheon applications menu | `2.7.1` |
 | `pantheon-greeter` <br> LightDM Greeter for Pantheon | `5.0.4` |
