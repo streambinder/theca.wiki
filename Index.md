@@ -2,7 +2,7 @@
 
  | Name | Version |
  | :--- | ------: |
-| `bcc` <br> Tools for BPF-based Linux IO analysis, networking, monitoring, and more | `0.18.0` |
+| `bcc` <br> Tools for BPF-based Linux IO analysis, networking, monitoring, and more | `0.19.0` |
 | `blackbox` <br> An X11 Window manager | `0.70.1` |
 | `cerbere` <br> A simple service to ensure uptime of essential processes | `2.5.1` |
 | `conky-manager2` <br> Conky Manager 2 - a newer conky config manager | `2.7` |
@@ -11,29 +11,28 @@
 | `discindo` <br> Share all-sizes files using reconstructable manifests | `4` |
 | `dwm` <br> dwm is a dynamic window manager for X | `6.2` |
 | `figlet` <br> FIGlet - display large characters made up of ordinary screen characters | `2.2.5` |
-| `fondo` <br> Wallpaper app for Gnome | `1.5.1` |
+| `fondo` <br> Wallpaper app for Gnome | `1.5.2` |
 | `font-open-sans-ttf` <br> Google's sans-serif family Open Sans font | `20200720` |
 | `font-roboto-mono-ttf` <br> Google's signature family of fonts | `20200720` |
 | `gsasl` <br> GNU SASL command line utility | `1.8.0` |
 | `gsignond` <br> SignOn Daemon (GLib) | `1.2.0` |
 | `hardinfo` <br> System profiler and benchmark tool for Linux systems | `0.6` |
-| `hydra` <br> A very fast network logon cracker which support many different services | `9.1` |
+| `hydra` <br> A very fast network logon cracker which support many different services | `9.2` |
 | `komorebi` <br> A beautiful and customizable wallpapers manager for Linux | `2.2.1` |
 | `libgsignon-glib` <br> gSSO client library | `2.4.1` |
 | `libhandy` <br> A library full of GTK+ widgets for mobile phones | `1.0.3` |
 | `libsignon-glib` <br> GLib library to interface with the Signon Daemon | `2.1` |
 | `light-locker` <br> A simple session-locker for LightDM | `1.8.0` |
 | `lua-lgi` <br> Dynamic Lua binding to GObject libraries using GObject-Introspection | `0.9.2` |
-| `megacmd` <br> Command-line interactive and scriptable application to access MEGA | `1.1.0` |
+| `megacmd` <br> Command-line interactive and scriptable application to access MEGA | `1.4.0` |
 | `melody` <br> A music player for listening to local music files, online radios and audio CDs | `2.2.1` |
-| `minify` <br> Go minifiers for web formats | `2.9.11` |
+| `minify` <br> Go minifiers for web formats | `2.9.15` |
 | `numlockx` <br> Turns on the numlock key in X11 | `1.2` |
 | `nuntius` <br> IMAP email checker and GTK notifier | `7` |
 | `pantheon-agent-geoclue2` <br> Pantheon Location Services Agent | `1.0.4` |
 | `pantheon-agent-polkit` <br> Pantheon Polkit Agent | `1.0.3` |
 | `pantheon-calculator` <br> Pantheon calculator app | `1.6.0` |
 | `pantheon-calendar` <br> Pantheon calendar app | `5.1.1` |
-| `pantheon-camera` <br> Pantheon camera app | `1.0.6` |
 | `pantheon-capnet-assist` <br> Pantheon Captive Portal Assistant | `2.2.5` |
 | `pantheon-code` <br> Pantheon code editor app | `3.4.1` |
 | `pantheon-default-settings` <br> Pantheon default settings | `5.1.2` |
@@ -54,29 +53,30 @@
 | `pantheon-wallpapers` <br> Pantheon wallpapers | `5.5.0` |
 | `pocillo-gtk-theme` <br> Material Design GTK Theme | `0.6` |
 | `procs` <br> A modern replacement for ps written in Rust | `0.11.4` |
-| `pytest-isort` <br> py.test plugin to check import ordering using isort | `1.2.0` |
+| `pytest-isort` <br> py.test plugin to check import ordering using isort | `1.3.0` |
 | `python-pam` <br> Python PAM module | `1.8.4` |
-| `python-svgwrite` <br> Python Package to write SVG files | `1.4` |
+| `python-svgwrite` <br> Python Package to write SVG files | `1.4.1` |
 | `python-tinycss` <br> CSS parser for Python | `0.4` |
 | `python2-twodict` <br> Simple two way ordered dictionary for Python | `1.2` |
-| `sleuthkit` <br> The Sleuth Kit (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data. | `4.10.1` |
+| `sleuthkit` <br> The Sleuth Kit (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data. | `4.10.2` |
 | `spotitube` <br> Synchronize your Spotify collections downloading from external providers | `31` |
 | `stemmer` <br> Snowball stemming algorithms, development kit | `2.1.0` |
-| `subnetcalc` <br> IP address calculator | `2.4.17` |
+| `subnetcalc` <br> IP address calculator | `2.4.18` |
 | `switchboard` <br> Pantheon extensible System Settings app designed | `2.4.0` |
 | `timeshift` <br> System restore tool for Linux. | `20.11.1` |
 | `traho` <br> Automatic eopkg package files updating system | `9` |
 | `uget-integrator` <br> Integrate uGet Download Manager with web browsers | `1.0.0` |
 | `variety-slideshow` <br> A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
-| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.52.1` |
+| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.54.3` |
 | `wmctrl` <br> wmctrl is a UNIX/Linux command line tool to interact with an EWMH/NetWM compatible X Window Manager | `1.07` |
-| `appstream` <br> Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.13.1` |
+| `appstream` <br> Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.14.3` |
 | `awesomewm` <br> Awesome window manager | `4.3` |
-| `binwalk` <br> Firmware Analysis Tool | `2.2.0` |
+| `binwalk` <br> Firmware Analysis Tool | `2.3.1` |
 | `gala` <br> Pantheon window and compositing manager | `3.3.2` |
 | `gsignond-plugin-lastfm` <br> LastFM plugin for gSSO | `0.2.0` |
 | `gsignond-plugin-oauth` <br> OAuth plugin for gSSO | `1` |
 | `gsignond-plugin-sasl` <br> SASL plugin for gSSO | `1` |
+| `pantheon-camera` <br> Pantheon camera app | `1.0.6` |
 | `pantheon-tweaks` <br> Pantheon customization tool | `0.0.1` |
 | `python-cairocffi` <br> CFFI-based cairo bindings for Python | `1.2.0` |
 | `python-tinycss2` <br> Low-level CSS parser for Python | `1.1.0` |
@@ -85,7 +85,7 @@
 | `switchboard-plug-a11y` <br> Switchboard Universal Access plug | `2.2.0` |
 | `switchboard-plug-about` <br> Switchboard about plug | `2.6.3` |
 | `switchboard-plug-applications` <br> Switchboard applications plug | `2.1.7` |
-| `switchboard-plug-bluetooth` <br> Switchboard bluetooth plug | `2.3.4` |
+| `switchboard-plug-bluetooth` <br> Switchboard bluetooth plug | `2.3.5` |
 | `switchboard-plug-datetime` <br> Switchboard date and time plug | `2.1.9` |
 | `switchboard-plug-display` <br> Switchboard display plug | `2.2.2` |
 | `switchboard-plug-keyboard` <br> Switchboard keyboard plug | `2.4.1` |
@@ -106,7 +106,7 @@
 | `wingpanel` <br> Stylish top panel that holds indicators and spawns the application launcher | `2.3.2` |
 | `pantheon-applications-menu` <br> Pantheon applications menu | `2.7.1` |
 | `pantheon-greeter` <br> LightDM Greeter for Pantheon | `5.0.4` |
-| `python-cairosvg` <br> CairoSVG is a SVG converter based on Cairo | `2.5.0` |
+| `python-cairosvg` <br> CairoSVG is a SVG converter based on Cairo | `2.5.2` |
 | `wingpanel-indicator-a11y` <br> Wingpanel universal access indicator | `1` |
 | `wingpanel-indicator-bluetooth` <br> Wingpanel bluetooth indicator | `2.1.6` |
 | `wingpanel-indicator-datetime` <br> Wingpanel date and time indicator | `2.2.5` |
