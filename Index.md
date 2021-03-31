@@ -7,7 +7,7 @@
 | `cerbere` <br> A simple service to ensure uptime of essential processes | `2.5.1` |
 | `conky-manager2` <br> Conky Manager 2 - a newer conky config manager | `2.7` |
 | `contractor` <br> A desktop-wide extension service | `0.3.4` |
-| `cronie` <br> Cronie cron daemon project | `1.5.6` |
+| `cronie` <br> Cronie cron daemon project | `1.5.7` |
 | `discindo` <br> Share all-sizes files using reconstructable manifests | `4` |
 | `dwm` <br> dwm is a dynamic window manager for X | `6.2` |
 | `figlet` <br> FIGlet - display large characters made up of ordinary screen characters | `2.2.5` |
