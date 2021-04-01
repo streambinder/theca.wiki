@@ -28,7 +28,7 @@ eopkg it -y -c desktop.pantheon
 ```
 - Purge the systems from Budgie related packages:
 ```bash
-eopkg rm -y baobab budgie-desktop-branding eog gedit \
+eopkg rm -y baobab budgie-desktop-branding eog \
     gnome-calculator gnome-calendar gnome-disk-utility \
     gnome-doc-utils gnome-mpv gnome-photos gnome-screenshot \
     gnome-system-monitor gnome-terminal gnome-themes-extra \
