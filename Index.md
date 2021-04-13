@@ -26,7 +26,7 @@
 | `lua-lgi` <br> Dynamic Lua binding to GObject libraries using GObject-Introspection | `0.9.2` |
 | `megacmd` <br> Command-line interactive and scriptable application to access MEGA | `1.4.0` |
 | `melody` <br> A music player for listening to local music files, online radios and audio CDs | `2.2.1` |
-| `minify` <br> Go minifiers for web formats | `2.9.15` |
+| `minify` <br> Go minifiers for web formats | `2.9.16` |
 | `numlockx` <br> Turns on the numlock key in X11 | `1.2` |
 | `nuntius` <br> IMAP email checker and GTK notifier | `7` |
 | `pantheon-agent-geoclue2` <br> Pantheon Location Services Agent | `1.0.4` |
