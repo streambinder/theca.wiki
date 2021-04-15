@@ -68,7 +68,7 @@
 | `traho` <br> Automatic eopkg package files updating system | `9` |
 | `uget-integrator` <br> Integrate uGet Download Manager with web browsers | `1.0.0` |
 | `variety-slideshow` <br> A pan-and-zoom image slideshow in Python, using Clutter | `0.1.1` |
-| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.55.1` |
+| `vscodium` <br> Visual Studio Code without MS branding, telemetry and licensing | `1.55.2` |
 | `wmctrl` <br> wmctrl is a UNIX/Linux command line tool to interact with an EWMH/NetWM compatible X Window Manager | `1.07` |
 | `appstream` <br> Infrastructure for distro-agnostic software-centers and universal software component metadata | `0.14.3` |
 | `awesomewm` <br> Awesome window manager | `4.3` |
