@@ -49,7 +49,7 @@
 | `pantheon-shortcut-overlay` <br> A native and OS-wide shortcut overlay | `1.1.2` |
 | `pantheon-sound-theme` <br> A bespoke sound for Pantheon theme | `1.0` |
 | `pantheon-stylesheet` <br> The Gtk+ Stylesheet for elementary OS | `5.4.2` |
-| `pantheon-term` <br> A super lightweight, beautiful, and simple terminal. | `5.5.2` |
+| `pantheon-term` <br> A super lightweight, beautiful, and simple terminal | `5.5.2` |
 | `pantheon-videos` <br> Pantheon video player app | `2.7.2` |
 | `pantheon-wallpapers` <br> Pantheon wallpapers | `5.5.0` |
 | `pocillo-gtk-theme` <br> Material Design GTK Theme | `0.7` |
