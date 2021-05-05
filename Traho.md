@@ -20,6 +20,9 @@ github:
 # Traho requires only the API access scope enablement.
 gitlab:
     api: hmlhnbzndrogcifs-akb
+    domains:
+        - name: gitlab.xfce.org
+          api: zzDkdnNCq9JaX5UfZJZC
 ```
 
 Using the tool is pretty straightforward:
